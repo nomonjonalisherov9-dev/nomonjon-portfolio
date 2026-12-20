@@ -63,7 +63,7 @@ export async function fetchProjectBySlug(slug: string): Promise<Project | null> 
   };
 }
 
-/** Client-side API helper with credentials (HttpOnly cookies) & auto-refresh */
+/** Client-side API helper using same-origin /backend proxy so HttpOnly cookies work on Vercel & localhost */
 export async function apiFetch<T>(
   path: string,
   options: RequestInit = {},
@@ -77,19 +77,19 @@ export async function apiFetch<T>(
 
   let res: Response;
   try {
-    res = await fetch(`${API_BASE}${path}`, {
+    res = await fetch(`/backend${path}`, {
       ...options,
       headers,
       credentials: 'include',
     });
   } catch {
     throw new Error(
-      "Backend server (4000-port) ishga tushmagan. backend/.env ga Supabase DB parolini qo'yib backend'ni yoqing.",
+      "Backend server bilan bog'lanib bo'lmadi. Internet yoki server holatini tekshiring.",
     );
   }
 
   if (res.status === 401 && retry && !path.startsWith('/auth/')) {
-    const refreshRes = await fetch(`${API_BASE}/auth/refresh`, {
+    const refreshRes = await fetch('/backend/auth/refresh', {
       method: 'POST',
       credentials: 'include',
     });

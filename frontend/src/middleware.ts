@@ -10,6 +10,7 @@ export function middleware(req: NextRequest) {
     pathname.startsWith('/_next') ||
     pathname.startsWith('/images') ||
     pathname.startsWith('/api') ||
+    pathname.startsWith('/backend') ||
     pathname.includes('.')
   ) {
     return NextResponse.next();
