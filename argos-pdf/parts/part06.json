@@ -1,0 +1,1005 @@
+{
+  "moduleTitle": "6-bo‘lim. Davlat boshqaruvi, normativ-huquqiy hujjatlar va ish yuritish",
+  "questions": [
+    {
+      "q": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi O‘zbekiston Respublikasi Qonunining yangi tahriri qachon qabul qilingan?",
+      "options": [
+        "2021-yil 20-aprelda",
+        "2012-yil 24-dekabrda",
+        "2018-yil 8-yanvarda",
+        "2020-yil 15-oktabrda"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Normativ-huquqiy hujjat tushunchasining to‘g‘ri ta’rifi qaysi javobda berilgan?",
+      "options": [
+        "Faqat muayyan bir tashkilotning ichki tartibini belgilovchi va vaqtinchalik xarakterga ega xat",
+        "Belgilangan shaklda qabul qilingan, umummajburiy davlat ko‘rsatmalari sifatida huquqiy normalarni belgilashga, o‘zgartirishga yoki bekor qilishga qaratilgan rasmiy hujjat",
+        "Sud organlari tomonidan aniq bir nizo yuzasidan chiqariladigan yakuniy qaror",
+        "Rahbar tomonidan xodimni lavozimga tayinlash haqida qabul qilinadigan individual hujjat"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri normativ-huquqiy hujjatlar turiga kirmaydi?",
+      "options": [
+        "O‘zbekiston Respublikasi Vazirlar Mahkamasining qarori",
+        "O‘zbekiston Respublikasi Oliy Majlisi palatalarining qarori",
+        "O‘zbekiston Respublikasi Prezidentining farmoyishi",
+        "Vazirliklar va idoralarning buyruqlari hamda qarorlari"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qonunchilik tizimida eng oliy yuridik kuchga ega bo‘lgan normativ-huquqiy hujjat qaysi?",
+      "options": [
+        "O‘zbekiston Respublikasi Oliy Majlisi qarorlari",
+        "O‘zbekiston Respublikasining kodekslari",
+        "O‘zbekiston Respublikasi Prezidentining farmonlari",
+        "O‘zbekiston Respublikasi Konstitutsiyasi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Turli yuridik kuchga ega bo‘lgan normativ-huquqiy hujjatlar o‘rtasida tafovut (kolliziya) mavjud bo‘lgan taqdirda qaysi hujjat qo‘llaniladi?",
+      "options": [
+        "Keyinroq qabul qilingan normativ-huquqiy hujjat",
+        "Yuqori yuridik kuchga ega bo‘lgan normativ-huquqiy hujjat",
+        "Oldinroq e’lon qilingan normativ-huquqiy hujjat",
+        "Vazirlar Mahkamasi tomonidan tavsiya etilgan hujjat"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Teng yuridik kuchga ega bo‘lgan normativ-huquqiy hujjatlar o‘rtasida tafovut bo‘lgan taqdirda qanday yo‘l tutiladi?",
+      "options": [
+        "Oldinroq qabul qilingan hujjat qoidalari amal qiladi",
+        "Har ikki hujjat ham o‘z kuchini yo‘qotadi",
+        "Adliya vazirligi xulosasi chiqquniga qadar ijro to‘xtatiladi",
+        "Keyinroq qabul qilingan hujjat qoidalari amal qiladi, agar hujjatning o‘zida boshqacha qoida belgilanmagan bo‘lsa"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Vazirliklar va idoralarning normativ-huquqiy hujjatlarini davlat ro‘yxatidan o‘tkazish qaysi organ tomonidan amalga oshiriladi?",
+      "options": [
+        "O‘zbekiston Respublikasi Adliya vazirligi",
+        "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+        "O‘zbekiston Respublikasi Oliy sudi",
+        "O‘zbekiston Respublikasi Bosh prokuraturasi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat ro‘yxatidan o‘tkazilmagan idoraviy normativ-huquqiy hujjatning huquqiy oqibati qanday?",
+      "options": [
+        "Faqat vazirlik tizimi ichida vaqtincha amal qiladi",
+        "Rasmiy gazetada e’lon qilinganidan keyin kuchga kiradi",
+        "Yuridik kuchga ega bo‘lmaydi va ijroga qabul qilinmaydi",
+        "Hokimliklar tomonidan tasdiqlansa amal qiladi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Tadbirkorlik faoliyatini amalga oshirish tartib-taomillarini murakkablashtiradigan va tadbirkorlik subyektlariga yangi majburiyatlar yuklaydigan normativ-huquqiy hujjatlar qachon kuchga kiradi?",
+      "options": [
+        "Imzolangan kunning ertasidan boshlab",
+        "Keyingi moliya yilining 1-yanvaridan boshlab",
+        "Davlat ro‘yxatidan o‘tkazilganidan 15 kun o‘tgach",
+        "Rasmiy e’lon qilingan kundan e’tiboran kamida uch oydan keyin"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Qonunchilikka ko‘ra, normativ-huquqiy hujjatlar loyihalari jamoatchilik muhokamasi uchun qaysi portalda joylashtiriladi?",
+      "options": [
+        "my.gov.uz portalida",
+        "regulation.gov.uz portalida",
+        "ijro.gov.uz tizimida",
+        "argos.uz platformasida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Normativ-huquqiy hujjatlar loyihalari jamoatchilik muhokamasi uchun portalda qoida tariqasida kamida necha kun muddatga joylashtiriladi?",
+      "options": [
+        "5 kun",
+        "10 kun",
+        "15 kun",
+        "30 kun"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Normativ-huquqiy hujjatning orqaga qaytish kuchi (retroaktivligi) bo‘yicha umumiy qoida qanday?",
+      "options": [
+        "Normativ-huquqiy hujjatlar orqaga qaytish kuchiga ega emas, qonunda nazarda tutilgan hollar bundan mustasno",
+        "Barcha qonunlar orqaga qaytish kuchiga ega",
+        "Faqat mahalliy hokimlik qarorlari orqaga qaytish kuchiga ega",
+        "Orqaga qaytish kuchi Vazirlar Mahkamasi qarori bilan belgilanadi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Qaysi soha qonun hujjatlarida qonun yoki huquq analogiyasi qo‘llanilishiga yo‘l qo‘yilmaydi?",
+      "options": [
+        "Fuqarolik va oila huquqida",
+        "Mehnat va xo‘jalik huquqida",
+        "Jinoyat va ma’muriy javobgarlik to‘g‘risidagi qonun hujjatlarida",
+        "Yer va ekologiya huquqida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Qonunchilik ma’lumotlari milliy bazasi — Lex.uz qanday maqomga ega?",
+      "options": [
+        "Normativ-huquqiy hujjatlar e’lon qilinadigan rasmiy manba",
+        "Faqat ilmiy-ma’rifiy ma’lumotnoma sayti",
+        "Faqat arxiv hujjatlari saqlanadigan yopiq baza",
+        "Xususiy yuridik konsalting portali"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Rasmiy e’lon qilinmagan normativ-huquqiy hujjat asosida fuqarolarning huquq va erkinliklarini cheklash yoki ularga majburiyat yuklash mumkinmi?",
+      "options": [
+        "Faqat favqulodda holatlarda ruxsat etiladi",
+        "Hujjat qabul qilingan kundan 10 kun ichida mumkin",
+        "Agar tashkilot rahbari buyruq chiqarsa, mumkin",
+        "Mumkin emas, rasmiy e’lon qilinmagan hujjat asosida bunday choralar qo‘llanilmaydi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Normativ-huquqiy hujjat loyihasini korrupsiyaga qarshi ekspertizadan o‘tkazishdan asosiy maqsad nima?",
+      "options": [
+        "Hujjatning imlo va uslubiy xatolarini tekshirish",
+        "Hujjatda korrupsiyani keltirib chiqaruvchi omillarni aniqlash va bartaraf etish",
+        "Hujjatni amalga oshirish uchun budjet mablag‘larini hisoblash",
+        "Hujjatning ekologik xavfsizligini baholash"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Qonunchilik hujjatlarining ijro etilishini va qo‘llanilishi samaradorligini doimiy o‘rganish hamda baholash jarayoni nima deb ataladi?",
+      "options": [
+        "Huquqiy monitoring",
+        "Huquqiy kodifikatsiya",
+        "Huquqiy inkorporatsiya",
+        "Huquqiy analogiya"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Normativ-huquqiy hujjatlarning tartibga solish ta’sirini baholash (TSTB) nimaga xizmat qiladi?",
+      "options": [
+        "Faqat jinoiy jazolarni og‘irlashtirishga",
+        "Xodimlarning ish haqini avtomatik oshirishga",
+        "Qonunlarni xorijiy tillarga tarjima qilishga",
+        "Loyiha yoki amaldagi hujjatning ijtimoiy-iqtisodiy oqibatlari, xarajatlari va foydasini tahlil qilishga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Qonunlar va kodekslar qabul qilish vakolati qaysi organga tegishli?",
+      "options": [
+        "O‘zbekiston Respublikasi Vazirlar Mahkamasiga",
+        "O‘zbekiston Respublikasi Oliy Majlisiga",
+        "O‘zbekiston Respublikasi Adliya vazirligiga",
+        "O‘zbekiston Respublikasi Konstitutsiyaviy sudiga"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Mahalliy davlat hokimiyati organlarining normativ-huquqiy hujjatlari qaysilar?",
+      "options": [
+        "Mahalla fuqarolar yig‘inlari raislarining xatlari",
+        "Hokimlarning farmoyishlari va yig‘ilish bayonnomalari",
+        "Xalq deputatlari Kengashlari va hokimlarning qarorlari",
+        "Viloyat boshqarmalari boshliqlarining buyruqlari"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Normativ-huquqiy hujjat qabul qilinishi munosabati bilan ilgarigi normativ-huquqiy hujjatni o‘z kuchini yo‘qotgan deb topish qay tarzda rasmiylashtiriladi?",
+      "options": [
+        "Og‘zaki ko‘rsatma bilan",
+        "Xizmat xati yuborish orqali",
+        "Faqat arxiv mudiri xulosasi bilan",
+        "Yangi normativ-huquqiy hujjatda yoki maxsus ro‘yxat bilan alohida ko‘rsatish orqali"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Agar normativ-huquqiy hujjatning o‘zida kuchga kirishning boshqa muddati ko‘rsatilmagan bo‘lsa, u qachondan kuchga kiradi?",
+      "options": [
+        "Imzolangan kundan bir oy o‘tgach",
+        "Vazirlar Mahkamasi tasdiqlagan kundan",
+        "Rasmiy e’lon qilingan kundan e’tiboran",
+        "Adliya vazirligi arxiviga topshirilgan kundan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida»gi Qonunga ko‘ra murojaatlarning shakllari qaysilar?",
+      "options": [
+        "Og‘zaki, yozma yoxud elektron shaklda",
+        "Faqat yozma va elektron",
+        "Faqat ariza va shikoyat shaklida",
+        "Yakka tartibda va anonim shaklda"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida»gi Qonun bo‘yicha murojaatlarning turlari to‘g‘ri ko‘rsatilgan qatorni toping.",
+      "options": [
+        "Buyruq, farmoyish, xat",
+        "Ariza, taklif, shikoyat",
+        "Bildirishnoma, dalolatnoma, ariza",
+        "So‘rov, bayonnoma, shikoyat"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Buzilgan huquqlar va erkinliklarni tiklash hamda qonuniy manfaatlarni himoya qilish to‘g‘risidagi talab bayon etilgan murojaat turi nima deyiladi?",
+      "options": [
+        "Taklif",
+        "Ariza",
+        "Shikoyat",
+        "Bildirishnoma"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat va jamiyat faoliyatini takomillashtirishga doir tavsiyalarni o‘z ichiga olgan murojaat turi qaysi?",
+      "options": [
+        "Taklif",
+        "Ariza",
+        "Shikoyat",
+        "Tushuntirish xati"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ariza yoki shikoyat masalani mazmunan hal etishi shart bo‘lgan davlat organiga kelib tushgan kundan e’tiboran qancha muddatda ko‘rib chiqiladi?",
+      "options": [
+        "5 kun ichida",
+        "15 kun ichida",
+        "10 kun ichida",
+        "30 kun ichida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Qo‘shimcha o‘rganish va (yoki) tekshirish, qo‘shimcha hujjatlar so‘rab olish talab etilganda ariza va shikoyatlar qancha muddatgacha ko‘rib chiqiladi?",
+      "options": [
+        "20 kungacha",
+        "2 oygacha",
+        "45 kungacha",
+        "1 oygacha"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Ariza va shikoyatlarni ko‘rib chiqish muddati davlat organi rahbari tomonidan istisno tariqasida ko‘pi bilan qancha muddatga uzaytirilishi mumkin?",
+      "options": [
+        "1 oyga",
+        "15 kunga",
+        "2 oyga",
+        "3 oyga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Murojaatni ko‘rib chiqish muddati uzaytirilganda davlat organi qanday harakatni amalga oshirishi shart?",
+      "options": [
+        "Murojaatni arxivga topshirishi shart",
+        "Murojaatni sudga oshirishi shart",
+        "Bu haqda murojaat etuvchiga xabar qilishi shart",
+        "Yangi ariza yozdirib olishi shart"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Taklif davlat organiga kelib tushgan kundan e’tiboran qancha muddatda ko‘rib chiqiladi?",
+      "options": [
+        "7 kungacha",
+        "15 kungacha",
+        "3 oygacha",
+        "1 oygacha"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Qo‘shimcha o‘rganishni talab etadigan takliflarni ko‘rib chiqishda murojaat etuvchiga bu haqda necha kun ichida yozma shaklda xabar beriladi?",
+      "options": [
+        "3 kun ichida",
+        "10 kun ichida",
+        "5 kun ichida",
+        "15 kun ichida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat organiga kelib tushgan murojaatda qo‘yilgan masalalar ushbu organ vakolatiga kirmasa, murojaat necha kundan kechiktirmay tegishli organlarga yuboriladi?",
+      "options": [
+        "3 kundan kechiktirmay",
+        "7 kundan kechiktirmay",
+        "5 kundan kechiktirmay",
+        "10 kundan kechiktirmay"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qarori yoki harakati (harakatsizligi) ustidan shikoyat qilinayotgan davlat organiga yoxud mansabdor shaxsga shikoyatni yuborishga ruxsat etiladimi?",
+      "options": [
+        "Ha, birinchi navbatda o‘sha organga yuboriladi",
+        "Elektron shakldagi shikoyatlar bundan mustasno",
+        "Faqat rahbarning roziligi bilan ruxsat etiladi",
+        "Yo‘q, qonun bilan qat’iyan taqiqlanadi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Anonim murojaat deganda nima tushuniladi?",
+      "options": [
+        "Elektron pochtadan yuborilgan har qanday murojaat",
+        "Jismoniy shaxsning F.I.O., yashash joyi (yuridik shaxs nomi, manzili) ko‘rsatilmagan yoxud yolg‘on ma’lumotlar ko‘rsatilgan yoki imzo (ERI) bilan tasdiqlanmagan murojaat",
+        "Bir necha fuqarolar tomonidan birgalikda imzolangan murojaat",
+        "Og‘zaki qabulda bildirilgan murojaat"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Anonim murojaatlar bo‘yicha davlat organi qanday qaror qabul qiladi?",
+      "options": [
+        "Ko‘rib chiqilmaydi",
+        "15 kun ichida majburiy tartibda ko‘rib chiqadi",
+        "Prokuraturaga yuboriladi",
+        "Sayyor qabulga qo‘yiladi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat organiga kelib tushgan murojaatlar qachon ro‘yxatga olinishi shart?",
+      "options": [
+        "Kelib tushgan kundan boshlab 3 kun ichida",
+        "Kelib tushgan kunning o‘zida (ish vaqtidan keyin tushsa, keyingi ish kunida)",
+        "Hafta oxirida jamlangan holda",
+        "Faqat rahbar rezolyutsiyasidan keyin"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Qaysi holatda takroriy murojaatni ko‘rib chiqish tugatilishi mumkin?",
+      "options": [
+        "Takroriy murojaatda yangi vajlar yoki yangi ochilgan holatlar keltirilmasa va avvalgi murojaat materiallarida tekshiruvning to‘la-to‘kis materiallari mavjud bo‘lsa",
+        "Murojaat etuvchi bir yil davomida ikki marta ariza yozsa",
+        "Murojaat elektron shaklda yuborilgan bo‘lsa",
+        "Murojaatchi shaxsiy qabulga kelmasa"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Murojaatni ko‘rib chiqishni tugatish to‘g‘risidagi qaror kim tomonidan qabul qilinadi?",
+      "options": [
+        "Devonxona kotibi tomonidan",
+        "Mahalla raisi tomonidan",
+        "Murojaat etuvchining o‘zi tomonidan",
+        "Davlat organi rahbari yoki vakolatli mansabdor shaxs tomonidan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Murojaat etuvchi murojaatiga javob qabul qilinguniga qadar qanday huquqqa ega?",
+      "options": [
+        "Davlat siriga oid hujjatlarni nusxalash huquqiga",
+        "Xodimni ishdan bo‘shatishni talab qilish huquqiga",
+        "O‘z murojaatini qaytarib olish to‘g‘risida ariza berish huquqiga",
+        "Jarima undirish huquqiga"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Jismoniy shaxsni yoki yuridik shaxsning vakilini murojaat qilganligi munosabati bilan ta’qib qilishga yo‘l qo‘yiladimi?",
+      "options": [
+        "Asossiz shikoyat bo‘lsa, yo‘l qo‘yiladi",
+        "Qonun bilan qat’iyan taqiqlanadi",
+        "Faqat xizmat tekshiruvi doirasida mumkin",
+        "Qonunda bu haqda norma mavjud emas"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Murojaatni qabul qilishni rad etishga yo‘l qo‘yiladimi?",
+      "options": [
+        "Agar murojaat qog‘ozi chiroyli rasmiylashtirilmagan bo‘lsa, mumkin",
+        "Takroriy murojaatlarni qabul qilish rad etiladi",
+        "Faqat juma kunlari rad etish mumkin",
+        "Murojaatni qabul qilishni rad etishga yo‘l qo‘yilmaydi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Ma’muriy tartib-taomillar to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni qachon qabul qilingan?",
+      "options": [
+        "2018-yil 8-yanvarda",
+        "2017-yil 11-sentabrda",
+        "2019-yil 29-avgustda",
+        "2021-yil 20-aprelda"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun munosabatlarning qaysi sohasini tartibga soladi?",
+      "options": [
+        "Jinoyat ishlarini tergov qilish tartibini",
+        "Fuqarolar o‘rtasidagi oldi-sotdi shartnomalarini",
+        "Ma’muriy organlarning manfaatdor shaxslarga nisbatan ma’muriy-huquqiy faoliyatini",
+        "Saylov komissiyalarini shakllantirish tartibini"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunning asosiy prinsiplariga kirmaydi?",
+      "options": [
+        "Mutanosiblik (proporsionallik)",
+        "Aybsizlik prezumpsiyasi jinoiy jazo tayinlashda",
+        "Ishonchni himoya qilish",
+        "Tinglanish huquqi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Ma’muriy tartib-taomillarda «bir darcha» prinsipi nimani anglatadi?",
+      "options": [
+        "Barcha xizmatlar faqat bitta xodim tomonidan ko‘rsatilishini",
+        "Hujjatlar faqat bitta tilda qabul qilinishini",
+        "Fuqarolar haftada faqat bir kun qabul qilinishini",
+        "Ma’muriy organ boshqa davlat organlarida mavjud hujjat va ma’lumotlarni arizachidan talab qilmasdan, ularni o‘zi mustaqil olishini"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Ma’muriy tartib-taomillarda «mutanosiblik» prinsipi nimani talab qiladi?",
+      "options": [
+        "Barcha jarimalar bir xil miqdorda bo‘lishini",
+        "Har bir xodim teng ish haqi olishini",
+        "Ma’muriy organning ta’sir choralari qonunda ko‘zlangan maqsadga erishish uchun mos, yetarli va manfaatdor shaxsga eng kam og‘irlik keltiradigan bo‘lishini",
+        "Qarorlar faqat ko‘pchilik ovozi bilan qabul qilinishini"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Tinglanish huquqi» prinsipiga ko‘ra ma’muriy organ nima qilishga majbur?",
+      "options": [
+        "Ma’muriy hujjatni qabul qilishdan oldin manfaatdor shaxsga o‘z fikrini (pozitsiyasini) bildirish imkoniyatini berishga",
+        "Har bir majlisni televideniyeda translyatsiya qilishga",
+        "Faqat og‘zaki arizalarni ko‘rib chiqishga",
+        "Qarorni qabul qilgandan so‘ng uch oydan keyin tushuntirish berishga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ma’muriy hujjat tushunchasining ta’rifi qaysi javobda to‘g‘ri berilgan?",
+      "options": [
+        "Barcha fuqarolar uchun umummajburiy xulq-atvor qoidasi",
+        "Deputatlar so‘roviga berilgan javob xati",
+        "Tashkilot ichki mehnat tartib qoidalari to‘plami",
+        "Ma’muriy organning ommaviy huquqiy munosabatlarni vujudga keltirishga, o‘zgartirishga yoki tugatishga qaratilgan hamda alohida shaxslar uchun muayyan huquqiy oqibatlar keltirib chiqaruvchi ta’sir chorasi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Ma’muriy ixtiyoriylik (diskretsion vakolat) deganda nima tushuniladi?",
+      "options": [
+        "Mansabdor shaxsning qonunga zid ravishda qaror chiqarish huquqi",
+        "Ma’muriy organning qonun hujjatlarida belgilangan doirada qonuniy qaror turlaridan birini o‘z xohishiga ko‘ra tanlash vakolati",
+        "Fuqaroning soliq to‘lashdan bosh tortish huquqi",
+        "Sud qarorini ijro etmaslik huquqi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Ma’muriy hujjat qanday shakllarda qabul qilinishi mumkin?",
+      "options": [
+        "Faqat qog‘oz shaklda",
+        "Faqat notarial tasdiqlangan shaklda",
+        "Yozma (qog‘oz yoki elektron), og‘zaki yoxud konkludent (xatti-harakat) shaklida",
+        "Faqat audioyozuv shaklida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qonunda boshqacha muddat belgilanmagan bo‘lsa, manfaatdor shaxs ma’muriy hujjat qabul qilinganligi to‘g‘risida xabardor qilingan kundan e’tiboran necha kun ichida ma’muriy shikoyat berishga haqli?",
+      "options": [
+        "30 kun ichida",
+        "15 kun ichida",
+        "10 kun ichida",
+        "60 kun ichida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ma’muriy tartib-taomillarda «ishonchni himoya qilish» prinsipi nimani anglatadi?",
+      "options": [
+        "Arizachi ma’lumotlari tekshirilmasdan qabul qilinishini",
+        "Ma’muriy organ xodimlarining sirlari oshkor etilmasligini",
+        "Har qanday noqonuniy hujjat ham doim o‘z kuchida qolishini",
+        "Manfaatdor shaxs ma’muriy organning qonuniy ma’muriy hujjati kuchiga ishonib harakat qilgan hollarda uning ishonchi qonun bilan himoya qilinishini"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Manfaatdor shaxslar huquqlarining ustunligi» prinsipi nimani bildiradi?",
+      "options": [
+        "Manfaatdor shaxs har doim davlat organidan ustun turadi",
+        "Ma’muriy organ qonunga amal qilmasdan fuqaro istagini bajaradi",
+        "Qonun hujjatlaridagi bartaraf etib bo‘lmaydigan barcha ziddiyatlar va noaniqliklar manfaatdor shaxs foydasiga talqin etiladi",
+        "Davlat boji undirish bekor qilinadi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Byurokratik rasmiyatchilikka yo‘l qo‘yilmasligi» prinsipi qanday talabni qo‘yadi?",
+      "options": [
+        "Hujjatlar ro‘yxatga olinmasdan ko‘rib chiqilishini",
+        "Qonunda to‘g‘ridan-to‘g‘ri nazarda tutilmagan majburiyatlarni manfaatdor shaxs zimmasiga yuklash va ortiqcha hujjat talab qilish taqiqlanishini",
+        "Davlat organlarida elektron tizimlardan voz kechishni",
+        "Yozma murojaatlarni qabul qilmaslikni"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Yozma ma’muriy hujjatda qaysi tarkibiy qismlar bo‘lishi lozim?",
+      "options": [
+        "Kirish, bayon qilish (asoslantiruvchi) va xulosa (qaror) qismlari, shuningdek shikoyat qilish tartibi",
+        "Faqat rahbar imzosi va muhr",
+        "Faqat sarlavha va sana",
+        "Faqat ilova ro‘yxati"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ma’muriy protsessual vakolatlarga ko‘ra ma’muriy shikoyat qayerga beriladi?",
+      "options": [
+        "Faqat mahalla fuqarolar yig‘iniga",
+        "Yuqori turuvchi ma’muriy organga (yoxud qonunda belgilangan hollarda sudga)",
+        "Ma’muriy hujjatni chiqargan xodimning shaxsiy pochtasiga",
+        "Davlat arxiviga"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Ma’muriy ish yuritishda manfaatdor shaxslarning ishtirokiga oid qaysi javob to‘g‘ri?",
+      "options": [
+        "Manfaatdor shaxs ma’muriy ish materiallari bilan tanishishga haqli emas",
+        "Ish natijasini bilish uchun alohida sud qarori talab etiladi",
+        "Faqat advokat orqali ariza topshirishi shart",
+        "Manfaatdor shaxs ma’muriy ish materiallari bilan tanishish, tushuntirish va dalillar taqdim etish huquqiga ega"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun bo‘yicha «ishonchlilik» prinsipi nimani anglatadi?",
+      "options": [
+        "Ma’muriy ish yuritish jarayonida manfaatdor shaxs tomonidan taqdim etilgan haqiqiy hujjatlar va ma’lumotlarning aksincha isbotlanmagunicha ishonchli deb hisoblanishini",
+        "Barcha xizmatlar bepul ko‘rsatilishini",
+        "Har qanday hujjat notariusda tasdiqlanishini",
+        "Xodimlar qasamyod qabul qilishini"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ma’muriy hujjatni majburiy ijro etish choralariga qaysilar kiradi?",
+      "options": [
+        "Faqat ommaviy axborot vositalarida e’lon qilish",
+        "Faqat og‘zaki ogohlantirish",
+        "Uchinchi shaxs hisobidan ijro etish, jarima solish va bevosita majburlash",
+        "Xizmat xati yuborish"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Davlat hokimiyati va boshqaruvi organlari faoliyatining ochiqligi to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni qachon qabul qilingan?",
+      "options": [
+        "2014-yil 5-mayda",
+        "2012-yil 10-dekabrda",
+        "2017-yil 3-yanvarda",
+        "2021-yil 16-iyunda"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat hokimiyati va boshqaruvi organlari faoliyatining ochiqligi prinsiplari qaysi javobda to‘g‘ri ko‘rsatilgan?",
+      "options": [
+        "Axborotning pulliligi, yopiqligi va cheklanganligi",
+        "Axborotni faqat yiliga bir marta e’lon qilish",
+        "Faqat davlat organlari rahbarlariga axborot berish",
+        "Taqdim etilayotgan axborotning hammabopligi, o‘z vaqtidaligi va ishonchliligi, axborotni izlash, olish va tarqatish erkinligi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat hokimiyati va boshqaruvi organining rasmiy veb-saytidagi axborot lentasi kamida qanday davriylikda yangilanib borilishi kerak?",
+      "options": [
+        "Oyiga bir marta",
+        "Haftasiga kamida bir marta",
+        "Chorakda bir marta",
+        "Yiliga ikki marta"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Axborotdan foydalanuvchining davlat organi faoliyati to‘g‘risidagi axborotni olishga doir so‘rovi ro‘yxatdan o‘tkazilgan kundan e’tiboran ko‘pi bilan qancha muddatda ko‘rib chiqilishi kerak?",
+      "options": [
+        "7 kunlik muddatda",
+        "10 kunlik muddatda",
+        "15 kunlik muddatda",
+        "30 kunlik muddatda"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Ommaviy axborot vositasining (OAV) davlat hokimiyati va boshqaruvi organlari faoliyati to‘g‘risida axborot olishga doir so‘rovi ko‘pi bilan necha kunlik muddatda ko‘rib chiqiladi?",
+      "options": [
+        "3 kunlik muddatda",
+        "7 kunlik muddatda",
+        "5 kunlik muddatda",
+        "15 kunlik muddatda"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Agar axborot olishga doir so‘rov davlat organining vakolatiga kirmasa, u necha ish kuni ichida vakolatli organga yuboriladi va bu haqda so‘rov yuboruvchiga xabar qilinadi?",
+      "options": [
+        "1 ish kuni ichida",
+        "7 ish kuni ichida",
+        "5 ish kuni ichida",
+        "3 ish kuni ichida"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri davlat organlari faoliyatining ochiqligini ta’minlash usullariga kiradi?",
+      "options": [
+        "Rasmiy veb-saytlarda axborot joylashtirish, kollegial organlarning ochiq majlislarida hozir bo‘lish va so‘rovlar asosida axborot taqdim etish",
+        "Faqat ichki yig‘ilishlar o‘tkazish",
+        "Xodimlar bilan yakka suhbatlar o‘tkazish",
+        "Barcha hujjatlarni maxfiylashtirish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat organlarining kollegial organlari ochiq majlislarida axborotdan foydalanuvchilar ishtirok etishi mumkinmi?",
+      "options": [
+        "Yo‘q, faqat vazirlik xodimlari kiradi",
+        "Faqat sud ruxsati bilan mumkin",
+        "Ha, qonun hujjatlarida belgilangan tartibda ishtirok etishlari mumkin",
+        "Faqat yil yakunida o‘tkaziladigan majlisda mumkin"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qaysi ma’lumotlarni davlat organi faoliyati to‘g‘risidagi axborot sifatida taqdim etish cheklanadi?",
+      "options": [
+        "Davlat sirlari yoki qonun bilan qo‘riqlanadigan boshqa sirlarni tashkil etuvchi ma’lumotlar",
+        "Tashkilotning ish tartibi va telefon raqamlari",
+        "Bo‘sh ish o‘rinlari to‘g‘risidagi ma’lumotlar",
+        "Davlat organi rahbarlari haqidagi umumiy ma’lumotlar"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat organlarining axborot xizmatlari (matbuot xizmatlari) faoliyatining asosiy vazifasi nimadan iborat?",
+      "options": [
+        "Xodimlarga ish haqi hisoblash",
+        "Jamoatchilik va OAVni davlat organi faoliyati haqida xolis, tezkor va tizimli xabardor qilish",
+        "Normativ-huquqiy hujjatlarni davlat ro‘yxatidan o‘tkazish",
+        "Arxiv hujjatlarini yo‘q qilish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Axborot olishga doir so‘rovni ko‘rib chiqish rad etilganda davlat organi qanday harakat qilishi shart?",
+      "options": [
+        "Javob bermasdan arxivga olishi",
+        "Faqat telefon orqali og‘zaki ogohlantirishi",
+        "Rad etish sabablarini ko‘rsatgan holda asoslantirilgan javob yuborishi",
+        "So‘rov yuboruvchini jarimaga tortishi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Prezidentining 2021-yil 16-iyundagi PF-6247-son Farmoni nima maqsadda qabul qilingan?",
+      "options": [
+        "Yagona soliq stavkasini joriy etish uchun",
+        "Arxiv ishini pullik xizmatga o‘tkazish uchun",
+        "Mahalliy hokimliklarni tugatish uchun",
+        "Davlat organlari va tashkilotlarining faoliyati ochiqligini ta’minlash hamda jamoatchilik nazoratini kuchaytirish uchun"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat organlari va tashkilotlari faoliyatining ochiqligi darajasini baholovchi «Ochiqlik indeksi»ni shakllantirish va yuritish qaysi organga yuklatilgan?",
+      "options": [
+        "Davlat statistika qo‘mitasiga",
+        "Tashqi ishlar vazirligiga",
+        "Moliya vazirligiga",
+        "Korrupsiyaga qarshi kurashish agentligiga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Ochiq ma’lumotlar portali qaysi manzilda faoliyat yuritadi?",
+      "options": [
+        "lex.uz",
+        "regulation.gov.uz",
+        "data.egov.uz",
+        "ijro.gov.uz"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat organi tomonidan taqdim etiladigan axborot uchun foydalanuvchidan to‘lov undiriladimi?",
+      "options": [
+        "Har doim davlat boji undiriladi",
+        "Qonunchilikda nazarda tutilgan hollardan tashqari, axborot bepul taqdim etiladi",
+        "Faqat OAV vakillaridan to‘lov undiriladi",
+        "Faqat elektron so‘rovlar pullik hisoblanadi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Prezidentining qonunchilik hujjatlari va topshiriqlari ijrosini nazorat qilishning idoralararo yagona elektron tizimi qanday nomlanadi?",
+      "options": [
+        "ijro.gov.uz",
+        "my.gov.uz",
+        "argos.uz",
+        "lex.uz"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Ijro.gov.uz» ijro intizomi idoralararo yagona elektron tizimi faoliyatini samarali tashkil etishga oid PF-6166-son Farmon va PQ-5132-son Qaror qachon qabul qilingan?",
+      "options": [
+        "2018-yilda",
+        "2021-yilda",
+        "2019-yilda",
+        "2023-yilda"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Ijro.gov.uz» tizimida qonunchilik hujjatlari va topshiriqlarning o‘z vaqtida hamda sifatli ijro etilishini tekshirish va nazorat qilishda qaysi organlar asosiy rol o‘ynaydi?",
+      "options": [
+        "Faqat Mahalla uyushmasi",
+        "Faqat Soliq qo‘mitasi va Bojxona qo‘mitasi",
+        "Faqat Oliy sud va Advokatlar palatasi",
+        "Adliya vazirligi, Vazirlar Mahkamasi va Hisob palatasi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat boshqaruvi organlari va mahalliy hokimliklarda qonunchilik hujjatlari hamda topshiriqlarning o‘z vaqtida va to‘liq ijro etilishi uchun kim shaxsan javobgar hisoblanadi?",
+      "options": [
+        "Tashkilotning birinchi rahbari (vazir, qo‘mita raisi, hokim)",
+        "Faqat devonxona mudiri",
+        "Faqat yuridik xizmat xodimi",
+        "Axborot xizmati rahbari"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Ijro.gov.uz» tizimida topshiriq qachon nazoratdan yechiladi?",
+      "options": [
+        "Ijrochi xodim «bajarildi» tugmasini bosgan zahoti avtomatik tarzda",
+        "Muddat tugashi bilan avtomatik tarzda",
+        "Ijro etilganligi to‘g‘risidagi ma’lumot va tasdiqlovchi hujjatlar kiritilib, vakolatli organ tomonidan tekshirilgandan so‘ng",
+        "Faqat yil yakunida ommaviy tarzda"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Agar topshiriqni belgilangan muddatda bajarish obyektiv sabablarga ko‘ra imkonsiz bo‘lsa, ijro muddatini uzaytirish tartibi qanday?",
+      "options": [
+        "Muddat tugaganidan keyin 10 kun ichida og‘zaki xabar beriladi",
+        "Tashkilot rahbari mustaqil ravishda muddatni o‘zgartiradi",
+        "Ijro muddati tugashidan oldin asoslantirilgan taklif kiritilib, topshiriq bergan vakolatli organ ruxsati bilan uzaytiriladi",
+        "Muddat hech qanday holatda uzaytirilmaydi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Ish yuritish va ijro intizomida «zudlik bilan» («tezkor») belgisi qo‘yilgan topshiriqlar qoida tariqasida qanday muddatda bajarilishi lozim?",
+      "options": [
+        "1 oy ichida",
+        "Qisqa muddatda (odatda 1–3 ish kuni ichida, «zudlik bilan» — 1 ish kuni / 24 soat)",
+        "15 ish kuni ichida",
+        "Yarim yil ichida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Hujjatlarni ijro etish ustidan nazoratni tashkil etishda qo‘llaniladigan «nazorat varaqasi» (nazorat kartochkasi) nima uchun xizmat qiladi?",
+      "options": [
+        "Xodimlarning ishga kelib-ketishini belgilash uchun",
+        "Arxiv hujjatlarini yo‘q qilish uchun",
+        "Moddiy boyliklarni hisobdan chiqarish uchun",
+        "Nazoratga olingan hujjatning ijrochisini, topshiriq mazmunini, ijro muddatini va bajarilish holatini kuzatib borish uchun"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Ijro intizomiga oid Vazirlar Mahkamasining 1999-yil 12-yanvardagi 12-son qarorining asosiy maqsadi nima?",
+      "options": [
+        "Barcha darajadagi davlat organlarida ijro intizomini mustahkamlash va hujjatlar bilan ishlash tartibini kuchaytirish",
+        "Davlat xaridlari narxlarini belgilash",
+        "Xorijiy investitsiyalarni soliqdan ozod qilish",
+        "Oliy ta’lim muassasalariga qabul kvotasini tasdiqlash"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat organlarida elektron hujjat aylanishi tizimi (edo.ijro.uz) joriy etilishining asosiy afzalligi nimada?",
+      "options": [
+        "Hujjatlarni yetkazish tezligini oshirish, shaffoflikni ta’minlash va ijro intizomini real vaqt rejimida nazorat qilish",
+        "Qog‘oz sarfini oshirish va pochta xarajatlarini ko‘paytirish",
+        "Xodimlarni arxivdan butunlay ozod qilish",
+        "Murojaatlarni ro‘yxatga olishni bekor qilish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunning 9-moddasiga ko‘ra, davlat hokimiyati va boshqaruvi organlarida ish yuritish qaysi tilda olib boriladi?",
+      "options": [
+        "Faqat rus tilida",
+        "O‘zbek (davlat) tilida, zaruriyatga qarab boshqa tillarga tarjima qilinishi ta’minlanadi",
+        "Ingliz va o‘zbek tillarida teng ravishda",
+        "Har bir rahbarning xohishiga ko‘ra tanlangan tilda"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Buyruq hujjati qanday asosiy turkumlarga bo‘linadi?",
+      "options": [
+        "Ichki va tashqi buyruqlarga",
+        "Vaqtincha va doimiy buyruqlarga",
+        "Asosiy faoliyatga oid buyruqlar va shaxsiy tarkibga (kadrlarga) oid buyruqlarga",
+        "Og‘zaki va yashirin buyruqlarga"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Buyruq matni qanday ikki asosiy qismdan iborat bo‘ladi?",
+      "options": [
+        "Kirish va xulosa qismlaridan",
+        "Taklif va ilova qismlaridan",
+        "«ESHITILDI» va «QAROR QILINDI» qismlaridan",
+        "Asoslash (konstatatsiya) qismi va «BUYURAMAN:» so‘zi bilan ajratiladigan farmoyish qismidan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Farmoyish hujjatining buyruqdan asosiy farqi nimada?",
+      "options": [
+        "Farmoyish faqat Oliy Majlis tomonidan qabul qilinadi",
+        "Farmoyish tezkor, joriy tashkiliy masalalarni hal etish uchun chiqarilib, odatda cheklangan amal qilish muddatiga va tor doiradagi ijrochilarga ega bo‘ladi",
+        "Farmoyishda rahbar imzosi bo‘lmaydi",
+        "Farmoyish faqat kadrlarni ishdan bo‘shatish uchun chiqariladi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Majlis, yig‘ilish yoki kengashlarning borishi hamda unda qabul qilingan qarorlarni ketma-ketlikda qayd etuvchi rasmiy hujjat nima?",
+      "options": [
+        "Bayonnoma (protokol)",
+        "Dalolatnoma",
+        "Ma’lumotnoma",
+        "Tushuntirish xati"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Yig‘ilish bayonnomasi kimlar tomonidan imzolanadi?",
+      "options": [
+        "Majlisda ishtirok etgan barcha xodimlar tomonidan",
+        "Faqat ma’ruza qilgan shaxslar tomonidan",
+        "Faqat devonxona mudiri tomonidan",
+        "Majlis raisi va kotibi tomonidan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Bayonnomaning asosiy matni qanday tarkibiy bo‘limlardan tashkil topadi?",
+      "options": [
+        "«KIRISH», «ASOS», «BUYURAMAN»",
+        "«SO‘ROV», «JAVOB», «XULOSA»",
+        "«ESHITILDI», «SO‘ZGA CHIQDILAR», «QAROR QILINDI»",
+        "«MAQSAD», «IJRO», «ARXIV»"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Tashkilotlar o‘rtasida axborot almashish, iltimos, so‘rov, javob, kafolat yoki taklif yuborish maqsadida rasmiylashtiriladigan yozishma hujjati qaysi?",
+      "options": [
+        "Xizmat xati",
+        "Buyruq",
+        "Dalolatnoma",
+        "Shaxsiy varaqacha"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Bir necha shaxs (komissiya) tomonidan tuzilib, muayyan fakt, voqea, tekshiruv natijasi yoki moddiy boyliklarni topshirish-qabul qilish holatini tasdiqlovchi hujjat nima deyiladi?",
+      "options": [
+        "Farmoyish",
+        "Ishonchnoma",
+        "Bildirishnoma",
+        "Dalolatnoma (akt)"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Dalolatnoma kimlar tomonidan imzolanishi shart?",
+      "options": [
+        "Faqat tashkilot rahbari tomonidan",
+        "Faqat kotib tomonidan",
+        "Uni tuzishda ishtirok etgan komissiyaning barcha a’zolari tomonidan",
+        "Faqat bosh hisobchi tomonidan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Hujjatdagi «rezolyutsiya» (rahbar ko‘rsatmasi) nima?",
+      "options": [
+        "Hujjatning arxivga topshirilganlik belgisi",
+        "Rahbarning hujjatga yozma ravishda qo‘ygan, ijrochisi, bajarish mazmuni, muddati va imzosini o‘z ichiga olgan ko‘rsatmasi",
+        "Xodimning ishga kirish haqidagi arizasi",
+        "Yig‘ilish kun tartibining loyihasi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Xodim tomonidan mehnat intizomi buzilishi yoki biror xatti-harakat sabablarini izohlab rahbariyatga taqdim etiladigan ichki hujjat qaysi?",
+      "options": [
+        "Kafolat xati",
+        "Tushuntirish xati",
+        "Bayonnoma",
+        "Farmoyish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Tashkilotda yuritiladigan barcha yig‘majildlarning sarlavhalari va saqlash muddatlari ko‘rsatilgan tizimlashtirilgan ro‘yxat nima deb ataladi?",
+      "options": [
+        "Shtat jadvali",
+        "Tashkilot nizomi",
+        "Yig‘majildlar nomenklaturasi",
+        "Mehnat daftarchasi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Arxiv ishi to‘g‘risida»gi Qonun hamda amaldagi me’yorlarga ko‘ra shaxsiy tarkibga oid hujjatlar (buyruqlar, shaxsiy hisob varaqalari va b.) qancha muddat saqlanadi?",
+      "options": [
+        "3 yil",
+        "10 yil",
+        "1 yil",
+        "75 yil"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Elektron hujjatdagi elektron raqamli imzo (ERI) qanday yuridik kuchga ega?",
+      "options": [
+        "Qog‘oz hujjatdagi shaxsning o‘z qo‘li bilan qo‘yilgan imzosi bilan bir xil yuridik kuchga ega",
+        "Faqat axborot xususiyatiga ega bo‘lib, yuridik kuchga ega emas",
+        "Faqat notarius tasdiqlaganidan keyin kuchga kiradi",
+        "Faqat ichki yozishmalardagina qo‘llaniladi"
+      ],
+      "answer": "A"
+    }
+  ]
+}

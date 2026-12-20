@@ -1,0 +1,1441 @@
+{
+  "title": "Bankka ishga kirish uchun 7 ta bo'limdan test savollari va javoblari — 2026",
+  "subtitle": "Tijorat banklariga ishga kirish, malaka oshirish va suhbatga tayyorlanuvchilar uchun 140 ta test savoli va to'liq javoblar kaliti",
+  "sections": [
+    {
+      "name": "1-bo‘lim. Markaziy bank va bank qonunchiligi",
+      "questions": [
+        {
+          "q": "O‘zbekiston Respublikasi Markaziy banki faoliyatining asosiy maqsadlari qaysilar?",
+          "options": [
+            "Narxlar barqarorligini, bank tizimi barqarorligini va to‘lov tizimlari barqarorligini ta’minlash",
+            "Tijorat banklarining sof foydasini oshirish va davlat byudjeti kamomadini qoplash",
+            "Barcha xususiy korxonalarga to‘g‘ridan-to‘g‘ri imtiyozli kreditlar ajratish",
+            "Fond birjasida aksiyalar savdosini tashkil etish va soliq yig‘ish"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "O‘zbekiston Respublikasining “Banklar va bank faoliyati to‘g‘risida”gi Qonuniga muvofiq, 2025-yil 1-yanvardan boshlab tijorat banki ustav kapitalining eng kam miqdori qancha etib belgilangan?",
+          "options": [
+            "100 milliard so‘m",
+            "350 milliard so‘m",
+            "500 milliard so‘m",
+            "1 trillion so‘m"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "O‘zbekiston Respublikasi Markaziy banki Raisi kim tomonidan va qanday tartibda tayinlanadi?",
+          "options": [
+            "Bosh vazir taqdimnomasiga binoan Qonunchilik palatasi tomonidan",
+            "Prezident taqdimnomasiga binoan Oliy Majlis Senati tomonidan",
+            "Tijorat banklari assotsiatsiyasi tomonidan umumiy ovoz berish yo‘li bilan",
+            "Iqtisodiyot va moliya vaziri buyrug‘i bilan"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "O‘zbekiston Respublikasi bank tizimi necha pog‘onali hisoblanadi va uning birinchi pog‘onasida qaysi organ turadi?",
+          "options": [
+            "Bir pog‘onali, Moliya vazirligi",
+            "Uch pog‘onali, Tijorat banklari assotsiatsiyasi",
+            "Ikki pog‘onali, Tijorat banklari",
+            "Ikki pog‘onali, O‘zbekiston Respublikasi Markaziy banki"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Tijorat banklarini davlat ro‘yxatidan o‘tkazish va ularga bank faoliyatini amalga oshirish uchun litsenziya berish vakolati kimga tegishli?",
+          "options": [
+            "Adliya vazirligi va Davlat xizmatlari agentligiga",
+            "O‘zbekiston Respublikasi Markaziy bankiga",
+            "Iqtisodiyot va moliya vazirligiga",
+            "Kapital bozorini rivojlantirish agentligiga"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "“Markaziy bank to‘g‘risida”gi Qonunga ko‘ra, Markaziy bank kimga hisobdor hisoblanadi?",
+          "options": [
+            "O‘zbekiston Respublikasi Oliy Majlisi Senatiga",
+            "O‘zbekiston Respublikasi Vazirlar Mahkamasiga",
+            "Soliq qo‘mitasiga",
+            "Tijorat banklari kuzatuv kengashlariga"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Markaziy bankning pul-kredit siyosati vositalariga quyidagilardan qaysi biri KIRMAYDI?",
+          "options": [
+            "Asosiy stavkani belgilash",
+            "Majburiy zaxira talablari me’yorlarini o‘rnatish",
+            "Ochiq bozordagi operatsiyalar (obligatsiyalar oldi-sotdisi)",
+            "Tijorat banklari mijozlarining xususiy kredit shartnomalarini tasdiqlash"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Foyda olish O‘zbekiston Respublikasi Markaziy banki faoliyatining maqsadi hisoblanadimi?",
+          "options": [
+            "Ha, Markaziy bank davlat byudjeti uchun maksimal foyda olishga intiladi",
+            "Ha, lekin faqat valyuta operatsiyalaridan foyda olishi shart",
+            "Yo‘q, foyda olish Markaziy bank faoliyatining maqsadi hisoblanmaydi",
+            "Faqat inflyatsiya 5 foizdan past bo‘lganda foyda olish maqsad qilinadi"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Bank aksiyalarining muhim ulushini (10 foiz va undan ortiq) bevosita yoki bilvosita olish uchun qaysi tashkilotning dastlabki ruxsati talab etiladi?",
+          "options": [
+            "Markaziy bankning",
+            "Raqobatni rivojlantirish qo‘mitasining",
+            "Soliq qo‘mitasining",
+            "Tijorat banki boshqaruv raisining"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Banklar tomonidan qanday faoliyat turlari bilan bevosita shug‘ullanish qonunchilik bilan taqiqlangan?",
+          "options": [
+            "Faktoring va lizing operatsiyalarini amalga oshirish",
+            "Ishlab chiqarish, savdo va sug‘urta faoliyati bilan shug‘ullanish",
+            "Qimmatli qog‘ozlar bilan operatsiyalar o‘tkazish",
+            "Bank kafolatlari berish va seyf xizmatlarini ko‘rsatish"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Markaziy bankning asosiy stavkasi (refinanslash stavkasi) oshirilganda iqtisodiyotda odatda qanday jarayon kuzatiladi?",
+          "options": [
+            "Kreditlar bo‘yicha foiz stavkalari pasayadi va inflyatsiya tezlashadi",
+            "Pul massasi keskin ko‘payadi va kreditlash arzonlashadi",
+            "Kredit va depozit foiz stavkalari oshadi, inflyatsion bosim pasayadi",
+            "Milliy valyutaning naqd shakli muomaladan chiqariladi"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Tijorat bankining boshqaruv organlari tizimiga quyidagilardan qaysilari kiradi?",
+          "options": [
+            "Faqat Bosh direktor va Bosh hisobchi",
+            "Kredit qo‘mitasi, Kassa bo‘limi va Xavfsizlik xizmati",
+            "Markaziy bank vakili va Auditorlik palatasi",
+            "Aksiyadorlarning umumiy yig‘ilishi, Kuzatuv kengashi va Bank boshqaruvi"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Majburiy zaxira talablari nima maqsadda joriy etiladi?",
+          "options": [
+            "Tijorat banklarining likvidliligini tartibga solish va pul massasini nazorat qilish",
+            "Bank xodimlarining yillik mukofot jamg‘armasini shakllantirish",
+            "Bank binolarini ta’mirlash va IT infratuzilmani yangilash",
+            "Faqat xorijiy investorlarga dividend to‘lash"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "O‘zbekistonda bank nazorati va prudensial me’yorlar qaysi xalqaro standartlar tamoyillariga asoslanadi?",
+          "options": [
+            "Incoterms-2020 standartlariga",
+            "Bazel qo‘mitasi (Basel III) tavsiyalariga",
+            "ISO 9001 sifat standartiga",
+            "SWIFT MT-103 protokoliga"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Jinoiy faoliyatdan olingan daromadlarni legallashtirishga va terrorizmni moliyalashtirishga qarshi kurashish (POD/FT) bo‘yicha banklar shubhali operatsiyalar to‘g‘risida qayerga xabar berishi shart?",
+          "options": [
+            "Bosh prokuratura huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish departamentiga",
+            "Faqat tijorat bankining Kuzatuv kengashiga",
+            "Tuman hokimligining moliya bo‘limiga",
+            "O‘zbekiston Banklar assotsiatsiyasiga"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "O‘zbekiston Respublikasining milliy valyutasi — so‘mning yagona emissiya huquqiga qaysi tashkilot ega?",
+          "options": [
+            "Iqtisodiyot va moliya vazirligi",
+            "O‘zbekiston Respublikasi G‘aznachiligi",
+            "O‘zbekiston Respublikasi Markaziy banki",
+            "Davlat aktivlarini boshqarish agentligi"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Bankning regulyativ kapitali yetarliligi koeffitsiyenti (CAR) nimani anglatadi?",
+          "options": [
+            "Bankning bir kunlik kassa aylanmasining naqd pul qoldig‘iga nisbatini",
+            "Bank omonatlarining jami kredit portfeliga nisbatini",
+            "Bank filiallari sonining xodimlar soniga nisbatini",
+            "Bank o‘z kapitalining xatar darajasi bo‘yicha tortilgan aktivlariga nisbatini"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Bankka aloqador shaxslar (insayderlar) bilan operatsiyalarni amalga oshirishda qanday asosiy talab qo‘yiladi?",
+          "options": [
+            "Ularga doimo foizsiz kreditlar berilishi shart",
+            "Bunday operatsiyalar bozor shartlaridan imtiyozli bo‘lmasligi va cheklovlar doirasida bo‘lishi kerak",
+            "Aloqador shaxslarga faqat xorijiy valyutada xizmat ko‘rsatiladi",
+            "Bunday shaxslarga kredit berishda garov talab qilinmaydi"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Markaziy bank tijorat bankini prudensial me’yorlarni muntazam buzgan taqdirda qanday ta’sir choralarini qo‘llashi mumkin?",
+          "options": [
+            "Jarima qo‘llash, ayrim operatsiyalarni cheklash, rahbarlarni chetlatish yoki litsenziyani chaqirib olish",
+            "Bank mijozlarining barcha depozitlarini musodara qilish",
+            "Bank xodimlarini boshqa vazirliklarga majburiy ko‘chirish",
+            "Bankka qo‘shimcha soliq imtiyozlari berish"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "“Banklardagi omonatlarni himoya qilish kafolatlari to‘g‘risida”gi Qonunga muvofiq, omonatlarni kafolatlash tizimining asosiy vazifasi nima?",
+          "options": [
+            "Banklarga arzon resurs jalb qilish uchun reklama kampaniyalarini o‘tkazish",
+            "Faqat yuridik shaxslarning investitsion daromadlarini ko‘paytirish",
+            "Bank litsenziyasi chaqirib olingan taqdirda omonatchilarga qonunda belgilangan kafolatlangan kompensatsiyani to‘lash",
+            "Omonatchilardan daromad solig‘ini undirish"
+          ],
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "name": "2-bo‘lim. Kreditlash, skoring va garov amaliyoti",
+      "questions": [
+        {
+          "q": "Kreditlashning asosiy klassik tamoyillari qatoriga qaysilar kiradi?",
+          "options": [
+            "Muddatlilik, qaytarilishlilik, ta’minlanganlik, to‘lovlilik va maqsadlilik",
+            "Muddatsizlik, bepullik, garovsizlik va maxfiylik",
+            "Faqat naqd pulda berish va qaytarish",
+            "Ixtiyoriylik, kafolatsizlik va cheklanmaganlik"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Kredit skoringi tizimi nima uchun qo‘llaniladi?",
+          "options": [
+            "Bank xodimlarining ish haqini avtomatik hisoblash uchun",
+            "Qarz oluvchining kreditga layoqatliligini matematik-statistik modellar asosida tezkor baholash uchun",
+            "Valyuta kurslarini birjada belgilash uchun",
+            "Kassa inkassatsiyasi marshrutini tuzish uchun"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Qarz yuki ko‘rsatkichi (QYK / DTI) qanday hisoblanadi?",
+          "options": [
+            "Kreditning umumiy summasini garov qiymatiga bo‘lish orqali",
+            "Bankning kredit portfelini omonatlar hajmiga bo‘lish orqali",
+            "Qarz oluvchining barcha kreditlar bo‘yicha o‘rtacha oylik to‘lovlarini uning o‘rtacha oylik daromadiga nisbati orqali",
+            "Kredit foiz stavkasidan inflyatsiya darajasini ayirish orqali"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Annuitet to‘lov jadvali differensial to‘lov jadvalidan nimasi bilan farq qiladi?",
+          "options": [
+            "Annuitetda har oy asosiy qarz teng bo‘linadi va oylik to‘lov kamayib boradi",
+            "Differensial jadvalda faqat kredit muddati oxirida bir marta to‘lov qilinadi",
+            "Annuitet jadvalida foizlar umuman hisoblanmaydi",
+            "Annuitetda butun muddat davomida har oylik jami to‘lov summasi teng bo‘ladi"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "LTV (Loan-to-Value) koeffitsiyenti nimani ko‘rsatadi?",
+          "options": [
+            "Kredit summasining garovga qo‘yilgan mulk bozor qiymatiga nisbatini",
+            "Kredit bo‘yicha kechiktirilgan kunlar sonini",
+            "Qarz oluvchining yillik sof foydasini",
+            "Bankning kredit bo‘yicha operatsion xarajatlarini"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "O‘zbekistonda jismoniy va yuridik shaxslarning kredit tarixi ma’lumotlarini to‘playdigan va taqdim etadigan asosiy tashkilot nima deb ataladi?",
+          "options": [
+            "Kredit-axborot tahliliy markazi (KATM / Kredit byurosi)",
+            "Respublika fond birjasi",
+            "Davlat soliq inspeksiyasi",
+            "Notarial idoralar palatasi"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Kredit portfeli sifati tasnifiga ko‘ra, muddati 90 kundan ortiq kechiktirilgan kreditlar (NPL) odatda qaysi toifaga kiritiladi?",
+          "options": [
+            "Standart aktivlar",
+            "Substandart aktivlar",
+            "Muammoli (ishlamaydigan) kreditlar",
+            "Yuqori likvidli aktivlar"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Garov ta’minoti sifatida qabul qilingan ko‘chmas mulk (ipoteka) bo‘yicha shartnoma qanday rasmiylashtiriladi?",
+          "options": [
+            "Faqat og‘zaki kelishuv asosida",
+            "Notarial tartibda tasdiqlanadi va kadastr organlarida davlat ro‘yxatidan o‘tkaziladi",
+            "Faqat bankning ichki buyrug‘i bilan rasmiylashtiriladi",
+            "Mahalla fuqarolar yig‘ini raisi tomonidan muhrlanadi"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Kreditlashda “5C” tahlil modeliga qaysi mezonlar kiradi?",
+          "options": [
+            "Xarakter (Character), To‘lov qobiliyati (Capacity), Kapital (Capital), Garov (Collateral), Shart-sharoit (Conditions)",
+            "Komissiya, Kassa, Karta, Konvertatsiya, Kadrlar",
+            "Kontrakt, Katalog, Kvartal, Kvota, Koeffitsiyent",
+            "Kafolat, Kredit byurosi, Kadastr, Kuryer, Kommunal to‘lov"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Revolver (qayta tiklanuvchi) kredit liniyasining oddiy bir martalik kreditdan asosiy farqi nimada?",
+          "options": [
+            "Revolver kredit liniyasi faqat jismoniy shaxslarga uy-joy sotib olish uchun beriladi",
+            "Revolver kredit liniyasida foiz stavkasi nolga teng bo‘ladi",
+            "Belgilangan limit doirasida qarz qaytarilgan sari bo‘shagan qismidan qayta foydalanish mumkin",
+            "Revolver kredit liniyasi garovsiz va muddatsiz beriladi"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Overdraft krediti qanday holatda qo‘llaniladi?",
+          "options": [
+            "Yangi zavod qurish uchun 10 yillik investitsion loyiha sifatida",
+            "Mijozning hisobvarag‘idagi mablag‘ yetarli bo‘lmaganda belgilangan limit doirasida qisqa muddatli to‘lovlarni qoplash uchun",
+            "Faqat avtomobil lizingi uchun",
+            "Xorijiy davlatlarga uzoq muddatli grant ajratishda"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Kafillik (poruchitelstvo) va bank kafolati o‘rtasidagi asosiy farq nimada?",
+          "options": [
+            "Kafillik faqat ko‘chmas mulk bilan ta’minlanadi, bank kafolati esa faqat naqd pul bilan",
+            "Ular o‘rtasida hech qanday huquqiy farq mavjud emas",
+            "Bank kafolati jismoniy shaxslar tomonidan beriladi",
+            "Kafillikda kafil qarz oluvchi bilan birga (solidar yoki subsidiar) javobgar bo‘lsa, bank kafolatida bank mustaqil majburiyat oladi"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Kredit monitoringi jarayonining asosiy maqsadi nima?",
+          "options": [
+            "Kreditning maqsadli ishlatilishini, garov holatini va qarz oluvchining moliyaviy barqarorligini doimiy nazorat qilish",
+            "Kredit ajratilgandan keyin mijozning shaxsiy hisobvarag‘ini yopish",
+            "Faqat kredit muddati tugagandan so‘ng arxiv hujjatlarini yo‘q qilish",
+            "Yangi mijozlarni reklama orqali jalb qilish"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Agar qarz oluvchi kreditni muddatidan oldin qisman yoki to‘liq qaytarmoqchi bo‘lsa, jismoniy shaxslar uchun O‘zbekiston qonunchiligida qanday qoida amal qiladi?",
+          "options": [
+            "Muddatidan oldin qaytarish qat’iyan taqiqlanadi",
+            "Jismoniy shaxs kreditni muddatidan oldin qaytarganda qo‘shimcha jarima yoki komissiya undirilishiga yo‘l qo‘yilmaydi",
+            "Faqat kredit summasining 50 foizini qo‘shimcha to‘lab qaytarish mumkin",
+            "Muddatidan oldin qaytarish uchun Markaziy bank ruxsati olinishi shart"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Faktoring operatsiyasi qanday moliyaviy xizmat hisoblanadi?",
+          "options": [
+            "Bank tomonidan qimmatbaho metallarni saqlash xizmati",
+            "Plastik karta chiqarish va unga xizmat ko‘rsatish",
+            "Yetkazib beruvchining xaridordan pul talab qilish huquqini (debitorlik qarzini) bankka sotish evaziga moliyalashtirish",
+            "Aholidan kommunal to‘lovlarni qabul qilish"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Yuridik shaxslarga kredit ajratishda moliyaviy tahlil uchun qaysi asosiy hisobotlar o‘rganiladi?",
+          "options": [
+            "Faqat korxonaning shtat jadvali va ichki mehnat tartibi",
+            "Buxgalteriya balansi, moliyaviy natijalar to‘g‘risidagi hisobot va pul oqimlari to‘g‘risidagi hisobot",
+            "Korxona xodimlarining pasport nusxalari va diplomlari",
+            "Faqat soliq inspeksiyasining jarima qarorlari"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Kredit bo‘yicha ehtimoliy yo‘qotishlarga qarshi zaxira (rezеrv) nima uchun yaratiladi?",
+          "options": [
+            "Bank xodimlarining malakasini oshirish xarajatlarini qoplash uchun",
+            "Mijozlarga keshbek to‘lash uchun",
+            "Markaziy bankning binolarini qurish uchun",
+            "Muammoli kreditlar qaytarilmagan taqdirda bankning moliyaviy barqarorligini saqlash va zararlarni qoplash uchun"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Restrukturizatsiya qilingan kredit deganda nima tushuniladi?",
+          "options": [
+            "Qarz oluvchining to‘lov qobiliyatini tiklash maqsadida kredit muddati, to‘lov jadvali yoki shartlari qayta ko‘rib chiqilgan kredit",
+            "Bank tomonidan sudga oshirilib, to‘liq hisobdan chiqarilgan kredit",
+            "Boshqa bankka sotib yuborilgan kredit portfeli",
+            "Hali mijozga berilmagan yangi kredit arizasi"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Qaysi garov turi bank nuqtai nazaridan eng yuqori likvidlilikka ega hisoblanadi?",
+          "options": [
+            "Bozorda talabi past bo‘lgan eski ishlab chiqarish uskunasi",
+            "Qurilishi tugallanmagan olis hududdagi bino",
+            "Mijozning bankdagi naqd pul depoziti (pul mablag‘lari garovi) va davlat qimmatli qog‘ozlari",
+            "Mavsumiy qishloq xo‘jaligi mahsulotlari zaxirasi"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Garov reyestri nima vazifani bajaradi?",
+          "options": [
+            "Kredit oluvchilarning oylik ish haqini tasdiqlaydi",
+            "Ko‘chmas mulk soliq stavkalarini belgilaydi",
+            "Bank filiallarining litsenziyalarini ro‘yxatga oladi",
+            "Kreditorlarning ko‘char mulkka bo‘lgan garov huquqlari haqidagi yozuvlarni ro‘yxatga oladi va ustuvorlikni ta’minlaydi"
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "name": "3-bo‘lim. Bank buxgalteriya hisobi va moliyaviy hisobot",
+      "questions": [
+        {
+          "q": "Buxgalteriya balansining asosiy tenglamasi qanday ko‘rinishga ega?",
+          "options": [
+            "Aktivlar = Majburiyatlar + Xususiy kapital",
+            "Aktivlar = Daromadlar − Xarajatlar",
+            "Xususiy kapital = Aktivlar + Majburiyatlar",
+            "Majburiyatlar = Foyda + Zaxiralar"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Tijorat banki balansida mijozlarga berilgan kreditlar qaysi bo‘limda aks ettiriladi?",
+          "options": [
+            "Majburiyatlar bo‘limida",
+            "Aktivlar bo‘limida",
+            "Xususiy kapital bo‘limida",
+            "Faqat balansdan tashqari hisobvaraqlarda"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Mijozlarning bankdagi talab qilib olinguncha va muddatli depozitlari bank balansida qayerda aks etadi?",
+          "options": [
+            "Bankning uzoq muddatli aktivlarida",
+            "Bankning xususiy kapitalida",
+            "Bankning majburiyatlarida",
+            "Bankning operatsion xarajatlarida"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Bank buxgalteriya hisobida ikki yoqlama yozuv (debet va kredit) qoidasiga ko‘ra, aktiv hisobvaraqning ko‘payishi qayerda aks ettiriladi?",
+          "options": [
+            "Kredit tomonida",
+            "Balansdan tashqari qismda",
+            "Faqat izoh qismida",
+            "Debet tomonida"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Tijorat bankining majburiyatlari kamayishi buxgalteriya yozuvida qanday aks ettiriladi?",
+          "options": [
+            "Majburiyat hisobvarag‘ining debetida",
+            "Majburiyat hisobvarag‘ining kreditida",
+            "Daromad hisobvarag‘ining debetida",
+            "Xarajat hisobvarag‘ining kreditida"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "O‘zbekistonda tijorat banklari moliyaviy hisobotlarini qaysi xalqaro standartlarga muvofiq tayyorlaydilar?",
+          "options": [
+            "GAAP AQSH milliy standartlariga",
+            "Moliyaviy hisobotning xalqaro standartlariga (MHXS / IFRS)",
+            "Basel I standartlariga",
+            "PCI DSS xavfsizlik standartlariga"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "IFRS 9 standarti banklarda asosan qaysi jarayonni tartibga soladi?",
+          "options": [
+            "Bank binolarining amortizatsiya normalarini",
+            "Xodimlarga ish haqi hisoblash tartibini",
+            "Moliyaviy aktivlarni tasniflash va kutilayotgan kredit zararlari (ECL) bo‘yicha zaxiralarni hisoblashni",
+            "Kassa inkassatsiyasi tariflarini"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Bankning “Sof foiz daromadi” (Net Interest Income) qanday aniqlanadi?",
+          "options": [
+            "Jami komissiya daromadlaridan soliq to‘lovlarini ayirish orqali",
+            "Olingan foiz daromadlari bilan to‘langan foiz xarajatlari yig‘indisi orqali",
+            "Aktivlar qiymatidan majburiyatlar qiymatini ayirish orqali",
+            "Foiz daromadlaridan foiz xarajatlarini ayirish orqali"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Quyidagilardan qaysi biri bankning foizsiz (komission) daromadlariga kiradi?",
+          "options": [
+            "Pul o‘tkazmalari, valyuta konvertatsiyasi va hisobvaraqqa xizmat ko‘rsatishdan olingan komissiyalar",
+            "Mijozlarga berilgan kreditlar bo‘yicha hisoblangan foizlar",
+            "Davlat obligatsiyalaridan olingan kupon foizlari",
+            "Markaziy bankdagi depozitlardan olingan foiz daromadi"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "O‘zbekiston tijorat banklarining hisobvaraqlar rejasida balans hisobvaraqlari necha xonali raqamlardan iborat bo‘ladi?",
+          "options": [
+            "3 xonali",
+            "5 xonali (birinchi tartibli) va 20 xonali shaxsiy hisobvaraq",
+            "2 xonali",
+            "8 xonali"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Bank shaxsiy hisobvarag‘ining (20 xonali) dastlabki 5 ta raqami nimani bildiradi?",
+          "options": [
+            "Mijozning tug‘ilgan yili va oyini",
+            "Valyuta kodini",
+            "Balans hisobvarag‘i raqamini (hisobvaraq turini)",
+            "Nazorat kalitini"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Bank shaxsiy hisobvarag‘ining (20 xonali) 6, 7 va 8-raqamlari nimani anglatadi?",
+          "options": [
+            "Bank MFO kodini",
+            "Mijozning STIR raqamini",
+            "Tartib raqamini",
+            "Valyuta kodini (masalan, 000 — so‘m, 840 — AQSH dollari)"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Kassa amaliyotida mijozdan hisobvarag‘iga naqd pul qabul qilinganda bankda qanday buxgalteriya o‘tkazmasi amalga oshiriladi?",
+          "options": [
+            "Debet: Kassa (10101), Kredit: Mijozning hisobvarag‘i",
+            "Debet: Mijozning hisobvarag‘i, Kredit: Kassa (10101)",
+            "Debet: Bank kapitali, Kredit: Kreditlar hisobvarag‘i",
+            "Debet: Xarajatlar, Kredit: Kassa"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Mijoz o‘z hisobvarag‘idan naqd pul yechib olganda qanday buxgalteriya o‘tkazmasi qilinadi?",
+          "options": [
+            "Debet: Kassa, Kredit: Bank foydasi",
+            "Debet: Mijozning hisobvarag‘i, Kredit: Kassa",
+            "Debet: Kassa, Kredit: Mijozning hisobvarag‘i",
+            "Debet: Majburiy zaxira, Kredit: Mijozning hisobvarag‘i"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Bankning “ROA” (Return on Assets) ko‘rsatkichi nimani o‘lchaydi?",
+          "options": [
+            "Bank aksiyalarining birjadagi bozor narxini",
+            "Bank xodimlarining o‘rtacha mehnat unumdorligini",
+            "Bank sof foydasining uning o‘rtacha aktivlariga nisbatini (aktivlar rentabelligi)",
+            "Kreditlar bo‘yicha muddati o‘tgan qarzlar ulushini"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "“ROE” (Return on Equity) ko‘rsatkichi qaysi nisbat orqali aniqlanadi?",
+          "options": [
+            "Sof foyda / Jami depozitlar",
+            "Foiz daromadlari / Operatsion xarajatlar",
+            "Jami aktivlar / Xususiy kapital",
+            "Sof foyda / O‘rtacha xususiy kapital"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Bankning asosiy vositalari (binolar, serverlar, bankomatlar) qiymatining foydalanish muddati davomida xarajatlarga o‘tkazilib borilishi nima deyiladi?",
+          "options": [
+            "Amortizatsiya (eskirish)",
+            "Inflyatsiya",
+            "Kapitallashuv",
+            "Konvertatsiya"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Balansdan tashqari hisobvaraqlarda qanday operatsiyalar hisobga olinadi?",
+          "options": [
+            "Bank xodimlarining oylik ish haqi",
+            "Berilgan kafolatlar, akkreditivlar, qabul qilingan garov mulklari va shartli majburiyatlar",
+            "Mijozlarning joriy hisobvaraqlaridagi qoldiqlar",
+            "Markaziy bankdan olingan kreditlar"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Hisoblash usuli (accrual basis) tamoyiliga ko‘ra, daromad va xarajatlar qachon tan olinadi?",
+          "options": [
+            "Faqat pul mablag‘lari kassaga kirim yoki chiqim qilingan paytda",
+            "Faqat yil yakunida aksiyadorlar yig‘ilishi qarori bilan",
+            "Pul olingan yoki to‘langan vaqtdan qat’i nazar, ular yuzaga kelgan hisobot davrida",
+            "Faqat soliq tekshiruvi o‘tkazilgandan keyin"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Bankning “Cost-to-Income Ratio” (CIR) ko‘rsatkichi nimani anglatadi?",
+          "options": [
+            "Kredit summasining mijoz daromadiga nisbatini",
+            "Ustav kapitalining aktivlarga nisbatini",
+            "Sof foydaning soliq to‘lovlariga nisbatini",
+            "Operatsion xarajatlarning operatsion daromadlarga nisbatini (bank samaradorligi ko‘rsatkichi)"
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "name": "4-bo‘lim. Kassa operatsiyalari, naqd pul va plastik kartalar (Uzcard/Humo)",
+      "questions": [
+        {
+          "q": "O‘zbekiston Respublikasida hozirda muomalada bo‘lgan milliy valyuta — so‘m banknotlarining eng yirik nominali qaysi?",
+          "options": [
+            "200 000 so‘m",
+            "100 000 so‘m",
+            "500 000 so‘m",
+            "50 000 so‘m"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Kassir mijozdan naqd pul qabul qilayotganda qalbaki deb gumon qilingan banknot aniqlansa, qanday yo‘l tutishi shart?",
+          "options": [
+            "Banknotni mijozga qaytarib berib, boshqa kupyura so‘rashi kerak",
+            "Banknotni mijozga qaytarmasdan dalolatnoma tuzib, belgilangan tartibda ekspertiza va huquqni muhofaza qiluvchi organlarga topshirishi kerak",
+            "Banknotni o‘z yonidan almashtirib qo‘yishi kerak",
+            "Banknotni darhol yirtib tashlashi kerak"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Bank kassalarida naqd pullarni qabul qilish va berish amaliyotlari qaysi hujjatlar asosida rasmiylashtiriladi?",
+          "options": [
+            "To‘lov topshiriqnomasi va akkreditiv",
+            "Inkasso topshiriqnomasi va veksel",
+            "Kirim kassa orderi va chiqim kassa orderi (shuningdek, pul cheki)",
+            "Kredit shartnomasi va garov xati"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Uzcard va Humo milliy to‘lov tizimlarining o‘zaro integratsiyasi natijasida bankomat va terminallarda qanday imkoniyat yaratilgan?",
+          "options": [
+            "Faqat xalqaro SWIFT o‘tkazmalarini amalga oshirish",
+            "Kartalarni PIN-kodsiz cheklanmagan summada ishlatish",
+            "Faqat bir bank ichida pul o‘tkazish",
+            "Uzcard va Humo infratuzilmalarining o‘zaro integratsiyasi orqali har ikkala tizim kartalariga xizmat ko‘rsatish"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Plastik kartadagi 3 xonali CVV/CVC kodi nima uchun mo‘ljallangan?",
+          "options": [
+            "Onlayn (internet) to‘lovlarda karta egasini tasdiqlash va xavfsizlikni ta’minlash uchun",
+            "Bankomatdan naqd pul yechishda PIN-kod o‘rnida ishlatish uchun",
+            "Kassirdan valyuta ayirboshlashda ko‘rsatish uchun",
+            "Kartaning amal qilish muddatini uzaytirish uchun"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "NFC (Near Field Communication) texnologiyasi plastik kartalarda qanday qulaylik yaratadi?",
+          "options": [
+            "Kartani telefon quvvatlagichi sifatida ishlatish",
+            "Kontaktsiz to‘lovlarni (kartani terminalga tekkizish orqali) tezkor amalga oshirish",
+            "Bankomatdan internet aloqasisiz kredit olish",
+            "Kartaning PIN-kodini avtomatik o‘chirib qo‘yish"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Eskirgan va shikastlangan (lekin to‘lovga yaroqli, masalan, yirtilgan, bo‘yalgan, mayda teshikli) milliy valyuta banknotlari banklar tomonidan qanday qabul qilinadi?",
+          "options": [
+            "Faqat 50 foiz qiymatida sotib olinadi",
+            "Umuman qabul qilinmaydi",
+            "Qonunchilikda belgilangan mezonlarga mos bo‘lsa, hech qanday vositachilik haqisiz qabul qilinadi va almashtirib beriladi",
+            "Faqat Markaziy bank raisining ruxsati bilan almashtiriladi"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Plastik kartaning amal qilish muddati tugagandan so‘ng kartadagi pul mablag‘lari bilan nima sodir bo‘ladi?",
+          "options": [
+            "Pul mablag‘lari bank daromadiga o‘tkazib yuboriladi",
+            "Pul mablag‘lari avtomatik ravishda nolga tenglashadi",
+            "Faqat 10 foizi egasiga qaytariladi",
+            "Mablag‘lar bank hisobvarag‘ida saqlanib qoladi va yangi karta ochilganda yoki hisobvaraqdan yechib olinganda foydalanish mumkin"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Ekwayring (Acquiring) xizmati nimani anglatadi?",
+          "options": [
+            "Savdo va xizmat ko‘rsatish nuqtalariga POS-terminallar o‘rnatish hamda karta orqali to‘lovlarni qabul qilishga xizmat ko‘rsatish",
+            "Bank binolarini qo‘riqlash xizmati",
+            "Mijozlarga uzoq muddatli ipoteka krediti berish",
+            "Xorijiy valyutani naqd shaklda olib kirish"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Emissiya (kartani chiqarish) jarayonida mijozga beriladigan 16 xonali karta raqamining dastlabki 6 ta raqami (BIN) nimani bildiradi?",
+          "options": [
+            "Karta egasining tug‘ilgan sanasini",
+            "To‘lov tizimi va kartani chiqargan bank-emitent identifikatorini",
+            "Kartadagi joriy qoldiq limitini",
+            "Kartaning PIN-kodini"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Kassa operatsiyalarida kun yakuni bo‘yicha haqiqiy naqd pul qoldig‘i buxgalteriya hisobi ma’lumotlari bilan solishtirilganda kamomad aniqlansa, birinchi navbatda nima qilinadi?",
+          "options": [
+            "Kamomad mijozlar hisobvarag‘idan yechib olinadi",
+            "Holat yashiriladi va keyingi kunga qoldiriladi",
+            "Dalolatnoma tuziladi, sabablari tekshiriladi va aybdor moddiy javobgar shaxsdan undirish choralari ko‘riladi",
+            "Kassa bo‘limi butunlay yopiladi"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Inkassatsiya xizmatining asosiy vazifasi nima?",
+          "options": [
+            "Mijozlarga kredit shartnomalarini yetkazib berish",
+            "Plastik kartalarni pochtadan tarqatish",
+            "Bankomatlarga dasturiy ta’minot o‘rnatish",
+            "Naqd pul va qimmatliklarni xavfsiz yig‘ish, tashish hamda bank kassalariga topshirish"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Kobank (kobeydjing — cobadged) plastik kartasi oddiy kartadan nimasi bilan farq qiladi?",
+          "options": [
+            "Bitta kartada ikkita to‘lov tizimining (masalan, Uzcard/Humo va Mastercard/Visa) ishlash imkoniyati birlashtirilgan",
+            "Kobank kartasi faqat internetda ishlaydi va jismoniy shakli bo‘lmaydi",
+            "Kobank kartasidan faqat davlat tashkilotlari foydalanadi",
+            "Kobank kartasida PIN-kod bo‘lmaydi"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Bankomatdan pul yechishda kupyuralarni bermasdan, lekin mijoz hisobvarag‘idan mablag‘ yechib qolinsa (texnik nosozlik), mijoz qayerga murojaat qilishi kerak?",
+          "options": [
+            "Soliq qo‘mitasiga",
+            "Kartani chiqargan bankka (yoki bankomatga xizmat ko‘rsatuvchi bankka) tranzaksiyani tekshirish va mablag‘ni qaytarish bo‘yicha ariza bilan",
+            "Kredit byurosiga",
+            "Notariusga"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "“Chargeback” (charjbek) protsedurasi plastik kartalar amaliyotida nimani anglatadi?",
+          "options": [
+            "Kartani yo‘qotganda uni bloklash",
+            "Karta hisobini naqd pul bilan to‘ldirish",
+            "Mijozning norozi bo‘lgan yoki firibgarlikka uchragan karta tranzaksiyasi bo‘yicha to‘lovni sotuvchi bankdan qaytarib olish jarayoni",
+            "Kartaning yillik xizmat haqini ushlab qolish"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "O‘zbekiston milliy valyutasi — so‘m banknotlarining haqiqiyligini tekshirishda qaysi asosiy himoya elementlari qo‘llaniladi?",
+          "options": [
+            "Faqat qog‘ozning rangi",
+            "Faqat seriya raqamining shrifti",
+            "Faqat banknotning o‘lchami",
+            "Suv belgisi, himoya ipi, bo‘rtma bosma, rang o‘zgaruvchi elementlar va UV-himoya"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "PIN-kod ketma-ket 3 marta noto‘g‘ri kiritilganda plastik karta bilan nima sodir bo‘ladi?",
+          "options": [
+            "Xavfsizlik maqsadida karta vaqtincha bloklanadi",
+            "Kartadagi barcha mablag‘lar kuyib ketadi",
+            "Bankomat kartani avtomatik ravishda yo‘q qiladi",
+            "Karta cheklovsiz ishlashda davom etadi"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Kassa xonasiga kirish va u yerda ishlash tartibi bo‘yicha qaysi qoida qat’iy amal qiladi?",
+          "options": [
+            "Har qanday mijoz kassa ichiga bemalol kirishi mumkin",
+            "Kassa xonasiga faqat ruxsati bor moddiy javobgar xodimlar kirishi mumkin, begona shaxslarning kirishi taqiqlanadi",
+            "Kassirlar ish kuni davomida naqd pulni shaxsiy cho‘ntagida saqlashi mumkin",
+            "Kassa eshigi doimo ochiq turishi shart"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "P2P (Person-to-Person) o‘tkazma nima?",
+          "options": [
+            "Yuridik shaxsning soliq organiga to‘lovi",
+            "Bankning Markaziy bankka majburiy zaxira o‘tkazmasi",
+            "Bir jismoniy shaxsning plastik kartasidan boshqa jismoniy shaxsning kartasiga pul o‘tkazish",
+            "Korxona xodimlariga oylik ish haqi hisoblash"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Kassa xodimlari mijozga naqd pul berishdan oldin nimalarni tekshirishi shart?",
+          "options": [
+            "Faqat mijozning telefon raqamini",
+            "Mijozning ijtimoiy tarmoqlardagi sahifasini",
+            "Mijozning ish joyidan tavsifnomasini",
+            "Chiqim hujjatining to‘g‘ri rasmiylashtirilganligini, mas’ul shaxslar imzosini, mijoz shaxsini tasdiqlovchi hujjatni va berilayotgan summani qayta sanashni"
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "name": "5-bo‘lim. Valyuta operatsiyalari va xalqaro hisob-kitoblar (SWIFT)",
+      "questions": [
+        {
+          "q": "O‘zbekiston Respublikasining “Valyutani tartibga solish to‘g‘risida”gi Qonuniga muvofiq, mamlakat hududida rezidentlar o‘rtasidagi hisob-kitoblar qaysi valyutada amalga oshirilishi lozim (qonunda nazarda tutilgan hollar bundan mustasno)?",
+          "options": [
+            "O‘zbekiston Respublikasi milliy valyutasi — so‘mda",
+            "Faqat AQSH dollarida",
+            "Faqat Yevro yoki AQSH dollarida",
+            "Tomonlar tanlagan istalgan xorijiy valyutada"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "SWIFT tizimi nima?",
+          "options": [
+            "Mahalliy plastik kartalar protsessing markazi",
+            "Banklar o‘rtasida xalqaro moliyaviy xabarlar va to‘lov topshiriqlarini xavfsiz almashish tizimi",
+            "Kriptovalyuta mayning qilish platformasi",
+            "Faqat naqd valyuta bosib chiqaradigan zavod"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "SWIFT BIC kodi nechta belgidan iborat bo‘ladi?",
+          "options": [
+            "4 yoki 6 ta raqamdan",
+            "16 ta raqamdan",
+            "8 yoki 11 ta harf-raqamli belgidan",
+            "20 ta raqamdan"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Xalqaro pul o‘tkazmalarida “OUR”, “BEN” va “SHA” komissiya turlari nimani bildiradi?",
+          "options": [
+            "Valyuta kursini belgilash usullarini",
+            "Kredit muddatlarini",
+            "Tovar yetkazib berish shartlarini",
+            "Bank komissiyalarini kim to‘lashini (jo‘natuvchi, oluvchi yoki bo‘lishib to‘lash)"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "SWIFT tizimida komissiya turi “OUR” etib belgilanganda, o‘tkazma bo‘yicha barcha bank komissiyalarini kim to‘laydi?",
+          "options": [
+            "Pul jo‘natuvchi (to‘lovchi)",
+            "Pul oluvchi (benefitsiar)",
+            "Korrespondent bank o‘z hisobidan qoplaydi",
+            "Hech kim to‘lamaydi"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Korrespondent hisobvaraq (Nostro va Loro) tushunchalarida “Nostro” hisobvaraq nimani anglatadi?",
+          "options": [
+            "Xorijiy bankning bizning bankda ochgan hisobvarag‘i",
+            "Bizning bankning boshqa (xorijiy) bankda ochgan hisobvarag‘i",
+            "Jismoniy shaxsning jamg‘arma hisobvarag‘i",
+            "Markaziy bankning soliq hisobvarag‘i"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Xalqaro savdoda hujjatli akkreditiv (Letter of Credit — L/C) nima uchun qo‘llaniladi?",
+          "options": [
+            "Bank xodimlariga xizmat safari pulini berish uchun",
+            "Kassa qoldig‘ini inkassatsiya qilish uchun",
+            "Eksportyor va importyor o‘rtasida to‘lov hamda tovar yetkazib berish xatarlarini kamaytiruvchi bank kafolati vositasi sifatida",
+            "Jismoniy shaxslarga avtokredit rasmiylashtirish uchun"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "ISO 4217 standarti bo‘yicha AQSH dollari, Yevro va O‘zbekiston so‘mining 3 harfli valyuta kodlari qaysi qatorda to‘g‘ri ko‘rsatilgan?",
+          "options": [
+            "DOL, EVR, SOM",
+            "USA, EUR, UZB",
+            "USD, ERO, SUM",
+            "USD, EUR, UZS"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Valyuta ayirboshlash shoxobchasida (VASH) “Spred” tushunchasi nimani anglatadi?",
+          "options": [
+            "Valyutani sotish kursi va sotib olish kursi o‘rtasidagi farqni",
+            "Shoxobchaning kunlik ish vaqtini",
+            "Mijozga beriladigan kassa chekining raqamini",
+            "Valyutaning nominal qiymatini"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "O‘zbekiston Respublikasi rezidenti jismoniy shaxslar uchun xorijiy valyutani tijorat banklaridan sotib olish tartibi qanday?",
+          "options": [
+            "Faqat vazirlik ruxsatnomasi asosida ruxsat etiladi",
+            "Banklarning ayirboshlash shoxobchalari va mobil ilovalar orqali shaxsni tasdiqlovchi hujjat (yoki identifikatsiya) asosida erkin amalga oshiriladi",
+            "Jismoniy shaxslarga xorijiy valyuta sotib olish taqiqlangan",
+            "Faqat yiliga bir marta 100 dollar miqdorida ruxsat etiladi"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Bankning ochiq valyuta pozitsiyasi (OVP) me’yori nima uchun nazorat qilinadi?",
+          "options": [
+            "Plastik kartalar dizaynini tasdiqlash uchun",
+            "Bank filiallari ijarasini hisoblash uchun",
+            "Valyuta kurslari keskin o‘zgarganda bank ko‘rishi mumkin bo‘lgan valyuta xatarini (zararni) cheklash uchun",
+            "Xodimlarning ta’til kunlarini hisoblash uchun"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "SWIFT tizimida mijozlar o‘rtasidagi yakka tartibdagi pul o‘tkazmalari uchun eng ko‘p ishlatiladigan klassik xabar turi qaysi (ISO 20022 ga o‘tish davrida ham mashhur)?",
+          "options": [
+            "MT-700",
+            "MT-940",
+            "MT-300",
+            "MT-103"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Xalqaro hisob-kitoblarda “IBAN” (International Bank Account Number) nima?",
+          "options": [
+            "Xalqaro standartlashtirilgan bank hisobvarag‘i raqami",
+            "Xorijiy valyuta kupyurasining seriya raqami",
+            "Bankomatning IP-manzili",
+            "Xalqaro kredit reytingi ko‘rsatkichi"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Tashqi savdo shartnomalari bo‘yicha valyuta nazoratini amalga oshirishda O‘zbekistonda qaysi yagona axborot tizimidan foydalaniladi?",
+          "options": [
+            "Uzcard tizimidan",
+            "Tashqi savdo operatsiyalarining yagona elektron axborot tizimi (TSOYAEAT / E-kontrakt)",
+            "E-auksion tizimidan",
+            "My.gov.uz portalidan"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "“Konversion karta” (xalqaro bank kartasi — Visa/Mastercard) orqali xorijiy valyutada to‘lov qilishning asosiy qulayligi nimada?",
+          "options": [
+            "Faqat O‘zbekiston hududida so‘mda naqd pul beradi",
+            "PIN-kod talab qilmaydi",
+            "Xorijiy davlatlarda, xalqaro saytlarda va internet do‘konlarda chet el valyutasida to‘lovlarni amalga oshirish imkonini beradi",
+            "Faqat kommunal to‘lovlar uchun ishlaydi"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Banklararo valyuta birjasida (O‘zRVB) aniqlanadigan kurs nima uchun muhim?",
+          "options": [
+            "Faqat tarixiy statistika sifatida saqlanadi",
+            "Faqat plastik karta dizaynini belgilaydi",
+            "Kredit foiz stavkalarini bekor qiladi",
+            "Bozor talabi va taklifi asosida milliy valyutaning rasmiy kursini shakllantirish uchun asos bo‘lib xizmat qiladi"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Valyuta xatarini xedjirlash (hedging) deganda nima tushuniladi?",
+          "options": [
+            "Valyuta kursining noqulay o‘zgarishidan kelib chiqadigan zararlarni moliyaviy vositalar (forvard, svop, optsion) orqali sug‘urtalash",
+            "Barcha valyuta operatsiyalarini butunlay to‘xtatish",
+            "Naqd dollarni yashirincha saqlash",
+            "Kursni sun’iy ravishda pasaytirish"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Xalqaro to‘lovlarda “Sanksiyalar skriningi” (Sanctions screening) nima maqsadda o‘tkaziladi?",
+          "options": [
+            "Mijozning to‘lov tezligini sekinlashtirish uchun",
+            "To‘lov ishtirokchilari va mamlakatlar xalqaro sanksiyalar ro‘yxatida bor-yo‘qligini tekshirish va komplaens xatarini oldini olish uchun",
+            "Bank komissiyasini ikki baravar oshirish uchun",
+            "Valyutani so‘mga avtomatik aylantirish uchun"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Mijoz chet elga pul o‘tkazmasini amalga oshirmoqchi bo‘lganda, oluvchi bankning rekvizitlarida ko‘rsatiladigan “Intermediary bank” (Vositachi / Korrespondent bank) nima?",
+          "options": [
+            "Mijozning ish joyidagi buxgalteriya bo‘limi",
+            "Soliq qo‘mitasining valyuta bo‘limi",
+            "Jo‘natuvchi va oluvchi banklar o‘rtasida to‘g‘ridan-to‘g‘ri korrespondent munosabat bo‘lmaganda hisob-kitobni o‘tkazib beruvchi uchinchi bank",
+            "Kuryerlik pochta xizmati"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Inkasso (hujjatli inkasso) shaklida hisob-kitob qilinganda bankning roli nimadan iborat?",
+          "options": [
+            "Bank tovarni o‘z omborida sotib beradi",
+            "Bank importyor uchun to‘lovni kafolatlaydi",
+            "Bank yuk tashish kompaniyasini boshqaradi",
+            "Bank eksportyor topshirig‘iga ko‘ra tijorat va moliyaviy hujjatlarni importyorga to‘lov yoki aksept evaziga topshirishda vositachilik qiladi"
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "name": "6-bo‘lim. Mijozlarga xizmat ko‘rsatish, bank siri va kiberxavfsizlik",
+      "questions": [
+        {
+          "q": "O‘zbekiston Respublikasining “Bank siri to‘g‘risida”gi Qonuniga ko‘ra, bank siri hisoblanadigan ma’lumotlarga qaysilar kiradi?",
+          "options": [
+            "Mijozning operatsiyalari, hisobvaraqlari, omonatlari va shaxsiy/moliyaviy holati haqidagi bankka ma’lum bo‘lgan ma’lumotlar",
+            "Bankning rasmiy veb-saytidagi kredit foiz stavkalari",
+            "Bank filiallarining manzillari va ish vaqti",
+            "Markaziy bankning asosiy stavkasi"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Bank sirini tashkil etuvchi ma’lumotlarni uchinchi shaxslarga oshkor qilishga qaysi holatda yo‘l qo‘yiladi?",
+          "options": [
+            "Mijozning tanishlari yoki qarindoshlari telefon orqali so‘raganda",
+            "Mijozning yozma roziligi bilan yoki qonunda to‘g‘ridan-to‘g‘ri nazarda tutilgan vakolatli davlat organlarining qonuniy so‘roviga asosan",
+            "Bank xodimlari ijtimoiy tarmoqlarda tajriba almashayotganda",
+            "Har qanday tijorat tashkilotining og‘zaki iltimosiga ko‘ra"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Bank xodimiga mijoz qo‘ng‘iroq qilib, SMS orqali kelgan bir martalik tasdiqlash kodini (OTP) aytishni so‘raganda (yoki firibgar o‘zini bank xodimi deb tanishtirganda) qanday xavf mavjud?",
+          "options": [
+            "Karta muddati uzayib ketishi mumkin",
+            "Valyuta kursi o‘zgarib ketishi mumkin",
+            "Ijtimoiy injeneriya (vishing/fishing) yo‘li bilan mijozning hisobvarag‘i va mablag‘larini o‘g‘irlash xavfi",
+            "Bankomat qog‘oz chek bermay qolishi mumkin"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "“KYC” (Know Your Customer — Mijozingni bil) tamoyilining asosiy mazmuni nima?",
+          "options": [
+            "Mijozlarga faqat tug‘ilgan kunida tabrik yuborish",
+            "Mijozning kredit tarixini yashirish",
+            "Mijozlarga xizmat ko‘rsatish vaqtini 1 daqiqaga tushirish",
+            "Mijozning shaxsini identifikatsiya qilish, faoliyatini va mablag‘lari manbasini o‘rganish orqali xatarlarni baholash"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "“Fishing” (Phishing) kiberhujumi qanday amalga oshiriladi?",
+          "options": [
+            "Bank yoki mashhur tashkilot nomidan soxta havola, SMS yoki xat yuborib, foydalanuvchining login, parol yoki karta ma’lumotlarini qo‘lga kiritish",
+            "Bankomatni jismoniy buzib ochish",
+            "Bank serveriga elektr ta’minotini uzish",
+            "Mijozning pasportini yo‘qotib qo‘yish"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Bank xodimi ish joyidan qisqa muddatga turib ketayotganda (masalan, tanaffusga) kompyuter xavfsizligi bo‘yicha qaysi qoidaga rioya qilishi shart?",
+          "options": [
+            "Kompyuter ekranini ochiq qoldirib, hamkasbidan qarab turishni so‘rashi kerak",
+            "Kompyuter ekranini darhol bloklashi (Win + L) va maxfiy hujjatlarni stol ustida qoldirmasligi kerak",
+            "Parolini monitor chetiga yopishtirib qo‘yishi kerak",
+            "Bank tizimidan chiqmasdan boshqa saytlarni ochib qo‘yishi kerak"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Mijoz bankka norozilik va shikoyat bilan murojaat qilganda, front-ofis xodimining to‘g‘ri xatti-harakati qanday bo‘lishi kerak?",
+          "options": [
+            "Mijoz bilan baland ovozda bahslashish va aybni mijozning o‘ziga yuklash",
+            "Mijozga e’tibor bermasdan navbatdagi mijozni chaqirish",
+            "Mijozni xotirjam tinglash, hamdardlik bildirish, muammoning mohiyatini aniqlash va belgilangan tartibda hal etish",
+            "Mijozni darhol qo‘riqlash xizmati orqali chiqarib yuborish"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Ikki faktorli autentifikatsiya (2FA) nima uchun qo‘llaniladi?",
+          "options": [
+            "To‘lov komissiyasini ikki marta yechib olish uchun",
+            "Mijozga bir vaqtning o‘zida ikkita kredit berish uchun",
+            "Bank filialiga ikki xil eshikdan kirish uchun",
+            "Tizimga kirishda paroldan tashqari ikkinchi tasdiq (SMS-kod, biometriya yoki token) so‘rab xavfsizlikni kuchaytirish uchun"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "“Cross-selling” (kross-sotuv) tushunchasi bank xizmatida nimani anglatadi?",
+          "options": [
+            "Mijozga asosiy xizmatdan tashqari qo‘shimcha bank mahsulotlarini (masalan, kredit bilan birga plastik karta yoki mobil ilova) taklif qilish",
+            "Bank binosini boshqa bankka sotish",
+            "Mijozning qarzini kollektorlik agentligiga sotish",
+            "Xodimlar o‘rtasida tushlik almashish"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "O‘zbekiston Respublikasining “Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonuni va MB qoidalariga ko‘ra, bank mijozga kredit yoki omonat shartnomasini imzolashdan oldin nima berishi shart?",
+          "options": [
+            "Bank xodimining shaxsiy telefon raqamini",
+            "Barcha shartlar, foizlar, komissiyalar va to‘liq qiymat aks etgan axborot varaqasini va shartnoma matni bilan tanishish imkoniyatini",
+            "Faqat og‘zaki va’dani",
+            "Bankning yillik auditorlik hisobotini"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "“3D-Secure” texnologiyasi nimani ta’minlaydi?",
+          "options": [
+            "Bank binosining 3D-modelini yaratishni",
+            "Kassada pul sanash mashinasining tezligini oshirishni",
+            "Internet orqali karta to‘lovlarida karta egasini bir martalik parol/tasdiq orqali qo‘shimcha himoyalashni",
+            "Plastik kartaga 3D-rasm bosib chiqarishni"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Bank xodimi o‘zining korporativ login va parolini hamkasbiga berib turishi mumkinmi?",
+          "options": [
+            "Ha, agar hamkasbi juda iltimos qilsa",
+            "Ha, faqat bo‘lim boshlig‘i ruxsati bilan har doim berishi mumkin",
+            "Ha, agar tushlikka chiqayotgan bo‘lsa",
+            "Yo‘q, axborot xavfsizligi qoidalariga ko‘ra har bir xodim o‘z hisobi ostida bajarilgan amallar uchun shaxsan javobgar va parolni berish qat’iyan taqiqlanadi"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "“NPS” (Net Promoter Score) ko‘rsatkichi mijozlarga xizmat ko‘rsatishda nimani o‘lchaydi?",
+          "options": [
+            "Mijozlarning bank xizmatlaridan qoniqish va bankni boshqalarga tavsiya qilishga tayyorlik darajasini",
+            "Bankomatlardagi naqd pul qoldig‘ini",
+            "Kreditlar bo‘yicha o‘rtacha foiz stavkasini",
+            "Bank xodimlarining kechikishlar sonini"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Biometrik identifikatsiya (Face ID / MyID) bank tizimida qanday maqsadda qo‘llaniladi?",
+          "options": [
+            "Mijozning kayfiyatini aniqlash uchun",
+            "Mijozning shaxsini yuz tuzilishi yoki barmoq izi orqali masofadan va xavfsiz tasdiqlash uchun",
+            "Kredit foizini avtomatik oshirish uchun",
+            "Qalbaki banknotlarni aniqlash uchun"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Mijozga xizmat ko‘rsatishda “SLA” (Service Level Agreement) nimani bildiradi?",
+          "options": [
+            "Kredit garovining bozor narxini",
+            "Valyuta ayirboshlash limitini",
+            "Xizmat ko‘rsatish sifati va muddatlari (masalan, ariza ko‘rib chiqish vaqti) bo‘yicha kelishilgan me’yorni",
+            "Bankning ustav kapitali miqdorini"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Ransomware (tovlamachi dastur) hujumi bank axborot tizimiga qanday zarar yetkazadi?",
+          "options": [
+            "Printerdagi qog‘ozlarni tugatib qo‘yadi",
+            "Internet tezligini ikki baravar oshiradi",
+            "Faqat monitor yorqinligini pasaytiradi",
+            "Tizimdagi muhim fayllar va ma’lumotlar bazasini shifrlab qo‘yib, ularni ochish uchun to‘lov (tovon) talab qiladi"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Bank masofaviy xizmat ko‘rsatish kanallariga (Distant Banking Services) qaysilar kiradi?",
+          "options": [
+            "Mobil banking, Internet-banking, SMS-banking va o‘z-o‘ziga xizmat ko‘rsatish infokiosklari",
+            "Faqat bank filialidagi kassa darchasi",
+            "Faqat qog‘oz shaklidagi pochta xatlari",
+            "Notarius idorasi"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "“Toza stol” (Clean Desk Policy) siyosati nimani anglatadi?",
+          "options": [
+            "Stol ustini har soatda nam latta bilan artishni",
+            "Ish kuni yakunida yoki xodim joyidan ketganda stol ustida mijoz ma’lumotlari, maxfiy hujjatlar va parollar qoldirmaslikni",
+            "Stol ustida kompyuter saqlamaslikni",
+            "Mijozlarga qog‘oz hujjat bermaslikni"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Mijozlarning murojaatlari bilan ishlashda qaysi tamoyil eng muhim hisoblanadi?",
+          "options": [
+            "Murojaatni imkon qadar kechiktirib javob berish",
+            "Faqat yirik VIP-mijozlarning shikoyatini ko‘rib chiqish",
+            "O‘z vaqtida, xolis, qonunchilik doirasida va tushunarli javob berish",
+            "Shikoyat qilgan mijozning hisobvarag‘ini yopib qo‘yish"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Shubhali havola orqali bank mobil ilovasidagi mablag‘lari yechib olinganini sezgan mijozga birinchi navbatda nima tavsiya qilinadi?",
+          "options": [
+            "Hech narsa qilmasdan 1 oy kutish",
+            "Boshqa odamlarga ham o‘sha havolani yuborish",
+            "Telefonini suvga solib qo‘yish",
+            "Darhol kartani va mobil ilova kirishini bloklash, bankning koll-markaziga hamda huquqni muhofaza qiluvchi organlarga murojaat qilish"
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "name": "7-bo‘lim. Moliyaviy matematika (foizlar, kredit hisoblash) va mantiq",
+      "questions": [
+        {
+          "q": "Mijoz 10 000 000 so‘mni yillik 24% oddiy foiz stavkasida 6 oyga omonatga qo‘ydi. Muddat oxirida jami qancha foiz daromadi hisoblanadi?",
+          "options": [
+            "1 200 000 so‘m",
+            "2 400 000 so‘m",
+            "600 000 so‘m",
+            "1 800 000 so‘m"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Omonatchi 10 000 000 so‘mni yillik 20% stavkada, foizlar har yili kapitallashadigan (murakkab foiz) shartda 2 yilga qo‘ydi. 2 yil oxirida hisobda jami qancha mablag‘ bo‘ladi?",
+          "options": [
+            "14 000 000 so‘m",
+            "14 400 000 so‘m",
+            "12 000 000 so‘m",
+            "14 800 000 so‘m"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "60 000 000 so‘m kredit 12 oy muddatga yillik 24% stavkada differensial usulda berildi. Birinchi oyda to‘lanadigan jami to‘lov (asosiy qarz + foiz) qancha bo‘ladi?",
+          "options": [
+            "5 000 000 so‘m",
+            "5 600 000 so‘m",
+            "6 200 000 so‘m",
+            "6 400 000 so‘m"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Yuqoridagi shart bo‘yicha (60 000 000 so‘m, 12 oy, yillik 24%, differensial usul), oxirgi (12-oy)dagi jami oylik to‘lov summasi nechaga teng?",
+          "options": [
+            "5 000 000 so‘m",
+            "6 200 000 so‘m",
+            "5 500 000 so‘m",
+            "5 100 000 so‘m"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Mijozning oylik sof daromadi 12 000 000 so‘m, amaldagi krediti bo‘yicha oylik to‘lovi 2 400 000 so‘m. Bank qarz yuki ko‘rsatkichini (QYK) ko‘pi bilan 50% etib belgilagan bo‘lsa, yangi kredit uchun oylik to‘lov ko‘pi bilan qancha bo‘lishi mumkin?",
+          "options": [
+            "3 600 000 so‘m",
+            "6 000 000 so‘m",
+            "4 800 000 so‘m",
+            "2 400 000 so‘m"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Bankda 1 AQSH dollarini sotib olish kursi 12 750 so‘m, sotish kursi 12 850 so‘m. Mijoz bankdan 2 000 AQSH dollari sotib olishi uchun necha so‘m to‘lashi kerak?",
+          "options": [
+            "25 500 000 so‘m",
+            "25 700 000 so‘m",
+            "25 600 000 so‘m",
+            "25 850 000 so‘m"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Bankning dollar sotib olish kursi 12 700 so‘m, sotish kursi 12 827 so‘m bo‘lsa, sotib olish kursiga nisbatan kurs spredi necha foizni tashkil etadi?",
+          "options": [
+            "0,5%",
+            "2%",
+            "1%",
+            "1,5%"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Nominal yillik foiz stavkasi 21%, yillik inflyatsiya darajasi 10% bo‘lsa, Fisherning aniq formulasi bo‘yicha real foiz stavkasi nechaga teng?",
+          "options": [
+            "11%",
+            "12%",
+            "9%",
+            "10%"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Agar depozit bo‘yicha yarim yillik foiz stavkasi 10% bo‘lib, foizlar yiliga 2 marta kapitallashsa, effektiv yillik foiz stavkasi (EAR) necha foizga teng bo‘ladi?",
+          "options": [
+            "21%",
+            "20%",
+            "22%",
+            "19%"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "1 yildan keyin olinadigan 12 000 000 so‘mning yillik 20% diskont stavkasidagi hozirgi qiymati (PV) qancha?",
+          "options": [
+            "9 600 000 so‘m",
+            "10 000 000 so‘m",
+            "10 500 000 so‘m",
+            "11 000 000 so‘m"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Mijoz 50 000 000 so‘m kredit rasmiylashtirdi. Kredit berilishida 2% miqdorida bir martalik komissiya ushlab qolinadigan bo‘lsa, mijoz qo‘liga necha so‘m oladi?",
+          "options": [
+            "48 000 000 so‘m",
+            "50 000 000 so‘m",
+            "49 000 000 so‘m",
+            "49 500 000 so‘m"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Mijoz bozor qiymati 400 000 000 so‘m bo‘lgan uy uchun 300 000 000 so‘m ipoteka krediti olmoqda. LTV (Loan-to-Value) ko‘rsatkichi necha foizga teng?",
+          "options": [
+            "25%",
+            "80%",
+            "60%",
+            "75%"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Bank aktivlarining o‘rtacha daromadliligi yillik 22%, jalb qilingan majburiyatlarning o‘rtacha qiymati 14% bo‘lsa, foiz spredi necha foiz punktiga teng?",
+          "options": [
+            "8 foiz punkti",
+            "6 foiz punkti",
+            "10 foiz punkti",
+            "36 foiz punkti"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Bankning milliy valyutadagi jalb qilingan depozitlari hajmi 500 milliard so‘m, majburiy zaxira me’yori 4% bo‘lsa, Markaziy bankka o‘tkazilishi kerak bo‘lgan majburiy zaxira miqdori qancha?",
+          "options": [
+            "25 milliard so‘m",
+            "20 milliard so‘m",
+            "40 milliard so‘m",
+            "12,5 milliard so‘m"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Bankning yuqori likvidli aktivlari 150 milliard so‘m, 30 kunlik kutilayotgan sof pul chiqimi 120 milliard so‘m bo‘lsa, likvidlilikni qoplash me’yori (LCR) necha foizni tashkil etadi?",
+          "options": [
+            "80%",
+            "120%",
+            "125%",
+            "150%"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Mantiqiy sonlar ketma-ketligini davom ettiring: 2, 6, 12, 20, 30, ?",
+          "options": [
+            "36",
+            "40",
+            "44",
+            "42"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "4 ta bank operatori 4 soatda jami 160 ta mijozga xizmat ko‘rsatadi. Xuddi shu ish unumdorligida 6 ta operator 3 soatda nechta mijozga xizmat ko‘rsatadi?",
+          "options": [
+            "180 ta",
+            "160 ta",
+            "150 ta",
+            "200 ta"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Bank xizmati tarifi avval 20% ga oshirildi, keyin esa yangi tarif 20% ga kamaytirildi. Dastlabki tarifga nisbatan yakuniy narx qanday o‘zgardi?",
+          "options": [
+            "O‘zgarmadi",
+            "4% ga kamaydi",
+            "4% ga oshdi",
+            "2% ga kamaydi"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "“Barcha tijorat banklari Markaziy bankdan litsenziya oladi. ‘Hamkorbank’ — tijorat banki.” Ushbu ikki fikrdan mantiqan qaysi xulosa kelib chiqadi?",
+          "options": [
+            "Faqat ‘Hamkorbank’ Markaziy bankdan litsenziya oladi",
+            "‘Hamkorbank’ litsenziya olishi shart emas",
+            "‘Hamkorbank’ Markaziy bankdan litsenziya oladi",
+            "Barcha litsenziya olgan tashkilotlar tijorat bankidir"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Kassada 50 000 so‘mlik va 100 000 so‘mlik kupyuralardan jami 30 dona bor bo‘lib, ularning umumiy summasi 2 200 000 so‘mni tashkil etadi. Kassada nechta 100 000 so‘mlik kupyura mavjud?",
+          "options": [
+            "16 ta",
+            "12 ta",
+            "18 ta",
+            "14 ta"
+          ],
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}

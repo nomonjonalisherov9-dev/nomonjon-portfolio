@@ -1,0 +1,1005 @@
+{
+  "moduleTitle": "5-bo‘lim. O‘zbekiston Respublikasi Mehnat kodeksi va mehnat munosabatlari",
+  "questions": [
+    {
+      "q": "Yangi tahrirdagi O‘zbekiston Respublikasi Mehnat kodeksi qachondan kuchga kirgan?",
+      "options": [
+        "2023-yil 30-apreldan",
+        "2023-yil 1-yanvardan",
+        "2022-yil 28-oktabrdan",
+        "2024-yil 1-yanvardan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Yangi tahrirdagi O‘zbekiston Respublikasi Mehnat kodeksi qachon qabul qilingan?",
+      "options": [
+        "2022-yil 1-sentabrda",
+        "2022-yil 28-oktabrda",
+        "2023-yil 15-martda",
+        "2021-yil 20-dekabrda"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Mehnat kodeksiga ko‘ra, umumiy qoida bo‘yicha ishga qabul qilishga necha yoshdan yo‘l qo‘yiladi?",
+      "options": [
+        "14 yoshdan",
+        "15 yoshdan",
+        "16 yoshdan",
+        "18 yoshdan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘qishdan bo‘sh vaqtda sog‘lig‘iga ziyon yetkazmaydigan yengil mehnatga ota-onadan birining yozma roziligi bilan necha yoshdan ishga qabul qilish mumkin?",
+      "options": [
+        "12 yoshdan",
+        "13 yoshdan",
+        "14 yoshdan",
+        "15 yoshdan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Majburiy mehnatga nisbatan Mehnat kodeksida qanday qoida belgilangan?",
+      "options": [
+        "Majburiy mehnat qat’iyan taqiqlanadi, qonunda nazarda tutilgan hollar bundan mustasno",
+        "Ish beruvchining buyrug‘i bilan har qanday holatda qo‘llanilishi mumkin",
+        "Faqat xususiy sektorda taqiqlanadi",
+        "Faqat mehnat shartnomasida ko‘rsatilgan taqdirda ruxsat etiladi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Mehnat va mashg‘ulotlar sohasida kamsitishni taqiqlash prinsipi nimani anglatadi?",
+      "options": [
+        "Barcha xodimlarga bir xil miqdorda maosh to‘lanishini",
+        "Mehnatga layoqat va ishchanlik sifatlariga bog‘liq bo‘lmagan belgilar bo‘yicha huquqlarni cheklashga yo‘l qo‘yilmasligini",
+        "Faqat fuqaroligi bo‘lgan shaxslargagina ustunlik berilishini",
+        "Yoshga qarab ish vaqtini teng taqsimlashni"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Mehnat sohasidagi ijtimoiy sheriklikning asosiy darajalari qaysilar?",
+      "options": [
+        "Faqat tashkilot va tuman darajasi",
+        "Faqat respublika va xalqaro daraja",
+        "Respublika, tarmoq, hududiy va boshlang‘ich (tashkilot) darajalari",
+        "Faqat idoralararo daraja"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Tashkilotda jamoa shartnomasi qancha muddatga tuziladi?",
+      "options": [
+        "Faqat 1 yilga",
+        "Faqat 5 yilga",
+        "Cheklanmagan muddatga",
+        "3 yildan ko‘p bo‘lmagan muddatga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Jamoa shartnomasining amal qilishi kimga nisbatan tatbiq etiladi?",
+      "options": [
+        "Ish beruvchiga va tashkilotning barcha xodimlariga",
+        "Faqat kasaba uyushmasi a’zolariga",
+        "Faqat rahbar xodimlarga",
+        "Faqat doimiy shtatdagi erkak xodimlarga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Jamoa shartnomasi loyihasini tayyorlash uchun taraflar muzokaralarga kirishish haqida yozma taklif olgan kundan boshlab qancha muddatda muzokaralarni boshlashi shart?",
+      "options": [
+        "30 kalendar kun ichida",
+        "7 kalendar kun ichida",
+        "15 ish kuni ichida",
+        "45 kun ichida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Mehnat shartnomasi qanday shaklda tuziladi?",
+      "options": [
+        "Og‘zaki yoki yozma shaklda",
+        "Faqat notarial tasdiqlangan shaklda",
+        "Kamida ikki nusxada yozma (yoki elektron) shaklda",
+        "Faqat ishga qabul qilish to‘g‘risidagi ariza shaklida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Yangi Mehnat kodeksiga binoan muddatli mehnat shartnomasi ko‘pi bilan qancha muddatga tuzilishi mumkin?",
+      "options": [
+        "1 yildan ko‘p bo‘lmagan muddatga",
+        "2 yildan ko‘p bo‘lmagan muddatga",
+        "5 yildan ko‘p bo‘lmagan muddatga",
+        "3 yildan ko‘p bo‘lmagan muddatga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Agar mehnat shartnomasida uning amal qilish muddati ko‘rsatilmagan bo‘lsa, shartnoma qanday muddatga tuzilgan hisoblanadi?",
+      "options": [
+        "Nomuayyan muddatga",
+        "1 yil muddatga",
+        "3 yil muddatga",
+        "Sinov muddatiga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ishga qabul qilishda ish beruvchi tomonidan qaysi hujjatni talab qilish taqiqlanadi?",
+      "options": [
+        "Pasport yoki ID-kartani",
+        "Yashash joyidan ma’lumotnoma va qarindoshlar haqida qonunda nazarda tutilmagan hujjatlarni",
+        "Harbiy hisob hujjatini (harbiy xizmatga majburlar uchun)",
+        "Ma’lumoti to‘g‘risidagi diplomni (maxsus bilim talab etilganda)"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Ishga qabul qilishda dastlabki sinov muddati umumiy qoida bo‘yicha qancha muddatdan oshmasligi kerak?",
+      "options": [
+        "1 oydan",
+        "2 oydan",
+        "3 oydan",
+        "6 oydan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Tashkilot rahbarlari, ularning o‘rinbosarlari va bosh buxgalterlar uchun dastlabki sinov muddati ko‘pi bilan qancha qilib belgilanishi mumkin?",
+      "options": [
+        "3 oy",
+        "4 oy",
+        "9 oy",
+        "6 oy"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Quyidagi shaxslarning qaysi biriga ishga qabul qilishda dastlabki sinov belgilanmaydi?",
+      "options": [
+        "Homilador ayollar va uch yoshga to‘lmagan bolasi bor ayollarga",
+        "Boshqa tashkilotdan o‘z xohishiga ko‘ra ishdan bo‘shab kelgan barcha xodimlarga",
+        "50 yoshdan oshgan fuqarolarga",
+        "Avval rahbarlik lavozimida ishlagan shaxslarga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Oliy ta’lim tashkiloti bitiruvchisi o‘qishni tamomlagan kundan e’tiboran qancha muddat ichida mutaxassisligi bo‘yicha birinchi marta ishga kirganda dastlabki sinov belgilanmaydi?",
+      "options": [
+        "6 oy ichida",
+        "1 yil ichida",
+        "2 yil ichida",
+        "3 yil ichida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Dastlabki sinov davrida taraflar mehnat shartnomasini bekor qilish to‘g‘risida bir-birini kamida necha kun oldin yozma ravishda ogohlantirishi shart?",
+      "options": [
+        "14 kalendar kun oldin",
+        "7 kalendar kun oldin",
+        "3 kalendar kun oldin",
+        "1 oy oldin"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Xodim haqiqatda ishga qo‘yilgan bo‘lsa, lekin mehnat shartnomasi yozma shaklda rasmiylashtirilmagan bo‘lsa, shartnoma qachondan tuzilgan hisoblanadi?",
+      "options": [
+        "Buyruq chiqarilgan kundan",
+        "Ish haqi birinchi marta to‘langan kundan",
+        "Bir oy o‘tgan kundan",
+        "Xodim haqiqatda ishga qo‘yilgan kundan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Ishga qabul qilishni rasmiylashtirishda mehnat daftarchasi qanday shaklda yuritiladi?",
+      "options": [
+        "Yagona milliy mehnat tizimi (YaMMT) idoralararo dasturiy-apparat kompleksida elektron shaklda",
+        "Faqat qog‘oz shaklda, kadrlar bo‘limida qo‘lda yozilib",
+        "Faqat xodimning o‘zida saqlanadigan daftar shaklida",
+        "Notariusda ro‘yxatdan o‘tkaziladigan kitob shaklida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Xodimni doimiy ravishda boshqa ishga o‘tkazishga qanday hollarda yo‘l qo‘yiladi?",
+      "options": [
+        "Faqat ish beruvchining bir tomonlama buyrug‘i bilan",
+        "Faqat xodimning roziligi bilan",
+        "Faqat kasaba uyushmasining qarori bilan",
+        "Faqat yiliga bir marta roziliksiz"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Ish beruvchi tashabbusi bilan bekor turib qolish yoki ishlab chiqarish zaruriyati tufayli xodimni vaqtincha boshqa ishga o‘tkazish kalendar yil davomida jami qancha muddatdan oshmasligi kerak?",
+      "options": [
+        "15 kalendar kundan",
+        "30 kalendar kundan",
+        "60 kalendar kundan",
+        "90 kalendar kundan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qaysi holatda ish beruvchi xodimni ishdan chetlashtirishi shart?",
+      "options": [
+        "Xodim ta’til so‘raganda",
+        "Xodim ish haqini oshirishni talab qilganda",
+        "Xodim boshqa tashkilotda o‘rindoshlikda ishlaganda",
+        "Xodim ishga alkogolli, giyohvandlik yoki toksik mastlik holatida kelganda"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Mehnat shartnomasining shartlarini o‘zgartirish to‘g‘risida ish beruvchi xodimni qancha vaqt oldin yozma ravishda ogohlantirishi lozim?",
+      "options": [
+        "Kamida ikki oy oldin (qonunda boshqa muddat belgilanmagan bo‘lsa)",
+        "Kamida uch kun oldin",
+        "Kamida bir hafta oldin",
+        "Ogohlantirish talab etilmaydi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ish beruvchi o‘z tashkiloti tarkibiy bo‘linmasini boshqa joyga ko‘chirganda xodim yangi joyda ishlashni rad etsa, mehnat shartnomasi qanday oqibatga olib keladi?",
+      "options": [
+        "Xodimga hayfsan e’lon qilinadi",
+        "Mehnat shartnomasi bekor qilinadi va xodimga ishdan bo‘shatish nafaqasi to‘lanadi",
+        "Xodim 1 yilgacha ish haqisiz ta’tilga chiqariladi",
+        "Xodimning oyligi ikki baravar kamaytiriladi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Xodim o‘z tashabbusi bilan nomuayyan muddatli mehnat shartnomasini bekor qilmoqchi bo‘lsa, umumiy qoida bo‘yicha ish beruvchini kamida qancha vaqt oldin yozma ogohlantirishi kerak?",
+      "options": [
+        "3 kun oldin",
+        "7 kalendar kun oldin",
+        "14 kalendar kun oldin",
+        "1 oy oldin"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Tashkilot rahbari, uning o‘rinbosarlari va bosh buxgalter o‘z tashabbusi bilan mehnat shartnomasini bekor qilish haqida necha kun oldin yozma ogohlantirishi kerak?",
+      "options": [
+        "3 kalendar kun oldin",
+        "14 kalendar kun oldin",
+        "20 kalendar kun oldin",
+        "1 oy oldin"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Agar xodim o‘z tashabbusi bilan ishdan bo‘shash haqidagi arizasini ogohlantirish muddati tugagunga qadar chaqirib olsa, nima sodir bo‘ladi?",
+      "options": [
+        "Mehnat shartnomasi bekor qilinmaydi (agar o‘rniga boshqa xodim taklif etilmagan bo‘lsa)",
+        "Ish beruvchi baribir shartnomani bekor qilaveradi",
+        "Xodimga jarima solinadi",
+        "Shartnoma muddatli shartnomaga aylanadi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Tashkilot tugatilishi yoki shtatlar qisqarishi munosabati bilan mehnat shartnomasini bekor qilishda ish beruvchi xodimni kamida qancha oldin yozma ogohlantirishi shart?",
+      "options": [
+        "2 hafta oldin",
+        "2 oy oldin",
+        "1 oy oldin",
+        "3 oy oldin"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Xodimning malakasi yetarli emasligi sababli bajarayotgan ishiga noloyiqligi tufayli mehnat shartnomasini bekor qilishda ogohlantirish muddati qancha?",
+      "options": [
+        "Kamida 3 kun",
+        "Kamida 1 oy",
+        "Kamida 2 hafta",
+        "Kamida 2 oy"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Yangi Mehnat kodeksiga ko‘ra, xodim pensiya yoshiga yetganligi sababli ish beruvchi tashabbusi bilan mehnat shartnomasini bekor qilishga ruxsat beriladimi?",
+      "options": [
+        "Ha, 60 yoshga to‘lgan kundan darhol bekor qilinadi",
+        "Ha, faqat davlat tashkilotlarida bekor qilinadi",
+        "Ha, pensiya tayinlanganidan 1 oy o‘tib bekor qilinadi",
+        "Yo‘q, ushbu asos yangi Mehnat kodeksidan chiqarib tashlangan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Yangi Mehnat kodeksiga ko‘ra, tashkilotda 3 yilgacha ish stajiga ega xodimga ish beruvchi tashabbusi bilan shtat qisqarganda to‘lanadigan ishdan bo‘shatish nafaqasining eng kam miqdori qancha?",
+      "options": [
+        "O‘rtacha oylik ish haqining 50 foizi",
+        "O‘rtacha oylik ish haqining 25 foizi",
+        "O‘rtacha oylik ish haqining 100 foizi",
+        "O‘rtacha oylik ish haqining 200 foizi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Tashkilotda 15 yildan ortiq ish stajiga ega xodimga shtat qisqarishi sababli ishdan bo‘shatilganda kamida qancha miqdorda ishdan bo‘shatish nafaqasi to‘lanadi?",
+      "options": [
+        "O‘rtacha oylik ish haqining 100 foizi",
+        "O‘rtacha oylik ish haqining 200 foizi",
+        "O‘rtacha oylik ish haqining 150 foizi",
+        "O‘rtacha oylik ish haqining 300 foizi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Tashkilotda 5 yildan 10 yilgacha ish stajiga ega xodimga shtat qisqarishi tufayli beriladigan ishdan bo‘shatish nafaqasi kamida qancha?",
+      "options": [
+        "O‘rtacha oylik ish haqining 50 foizi",
+        "O‘rtacha oylik ish haqining 75 foizi",
+        "O‘rtacha oylik ish haqining 100 foizi",
+        "O‘rtacha oylik ish haqining 150 foizi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Mehnat shartnomasi bekor qilinganda xodim bilan oxirgi hisob-kitob qachon amalga oshirilishi kerak?",
+      "options": [
+        "Keyingi oyning maosh beriladigan kunida",
+        "Shartnoma bekor qilingandan keyin 10 kun ichida",
+        "Xodim ariza yozganidan keyin 1 oy ichida",
+        "Mehnat shartnomasi bekor qilingan kunda"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Xodim vaqtincha mehnatga qobiliyatsiz bo‘lgan (kasallik varaqasi ochilgan) davrda ish beruvchi tashabbusi bilan mehnat shartnomasini bekor qilishga yo‘l qo‘yiladimi?",
+      "options": [
+        "Yo‘q, tashkilot tugatilishi hollari bundan mustasno",
+        "Ha, har qanday asosda ruxsat etiladi",
+        "Faqat xodimning o‘g‘zaki roziligi bilan",
+        "Faqat kasallik 3 kundan oshsa ruxsat etiladi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Taraflar ixtiyoriga bog‘liq bo‘lmagan holatlar bo‘yicha mehnat shartnomasini bekor qilish asosiga qaysi biri kiradi?",
+      "options": [
+        "Xodimning o‘z xohishiga ko‘ra ariza berishi",
+        "Xodimning harbiy yoki muqobil xizmatga chaqirilishi",
+        "Tashkilot shtatining qisqartirilishi",
+        "Xodimning mehnat intizomini buzishi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Muddatli mehnat shartnomasi muddati tugagandan so‘ng ham mehnat munosabatlari amalda davom etsa va taraflardan hech biri bekor qilishni talab qilmasa, shartnoma qanday maqom oladi?",
+      "options": [
+        "Avtomatik ravishda yana 1 yilga uzayadi",
+        "Bekor qilingan hisoblanadi",
+        "Nomuayyan muddatga tuzilgan hisoblanadi",
+        "Vaqtinchalik shartnomaga aylanadi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Xodim bir ish kuni (smena) davomida uzrli sabablarsiz necha soatdan ortiq ishda bo‘lmasligi (progul) mehnat majburiyatlarini bir marta qo‘pol buzish deb topilishi mumkin?",
+      "options": [
+        "1 soatdan ortiq",
+        "2 soatdan ortiq",
+        "Butun ish kuni (smena) davomida yoki ichki tartibda belgilangan soatdan ortiq",
+        "Faqat ketma-ket 3 kun"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Mehnat kodeksiga muvofiq, xodim uchun normal ish vaqtining davomiyligi haftasiga necha soatdan oshmasligi kerak?",
+      "options": [
+        "40 soatdan",
+        "36 soatdan",
+        "42 soatdan",
+        "48 soatdan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "16 yoshdan 18 yoshgacha bo‘lgan xodimlar uchun qisqartirilgan ish vaqtining davomiyligi haftasiga ko‘pi bilan necha soat qilib belgilanadi?",
+      "options": [
+        "24 soat",
+        "36 soat",
+        "30 soat",
+        "40 soat"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "15 yoshdan 16 yoshgacha bo‘lgan xodimlar uchun ish vaqtining davomiyligi haftasiga necha soatdan oshmasligi lozim?",
+      "options": [
+        "18 soatdan",
+        "20 soatdan",
+        "24 soatdan",
+        "30 soatdan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "I va II guruh nogironligi bo‘lgan xodimlar uchun qisqartirilgan ish vaqti haftasiga necha soatdan oshmasligi belgilangan?",
+      "options": [
+        "24 soatdan",
+        "30 soatdan",
+        "35 soatdan",
+        "36 soatdan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Byudjet tashkilotlarida ishlaydigan, uch yoshga to‘lmagan bolasi bor ayollar uchun ish vaqtining qisqartirilgan davomiyligi haftasiga necha soatdan oshmaydi?",
+      "options": [
+        "35 soatdan",
+        "36 soatdan",
+        "32 soatdan",
+        "30 soatdan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ishlanmaydigan bayram kunlari arafasida barcha xodimlar uchun kundalik ish (smena) davomiyligi kamida qanchaga qisqartiriladi?",
+      "options": [
+        "30 daqiqaga",
+        "1 soatga",
+        "2 soatga",
+        "Qisqartirilmaydi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Mehnat kodeksiga ko‘ra, qaysi soatlar oralig‘idagi vaqt tungi vaqt hisoblanadi?",
+      "options": [
+        "20:00 dan 06:00 gacha",
+        "23:00 dan 07:00 gacha",
+        "22:00 dan 06:00 gacha",
+        "21:00 dan 05:00 gacha"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Tungi vaqtdagi ish (smena) davomiyligi umumiy qoida bo‘yicha qanchaga qisqartiriladi?",
+      "options": [
+        "2 soatga",
+        "30 daqiqaga",
+        "Qisqartirilmaydi",
+        "1 soatga (ish haqi kamaytirilmagan holda)"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Ish vaqtidan tashqari ishlar har bir xodim uchun yiliga ko‘pi bilan necha soatdan oshmasligi kerak?",
+      "options": [
+        "120 soatdan",
+        "60 soatdan",
+        "100 soatdan",
+        "240 soatdan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ish vaqtidan tashqari ishlarning davomiyligi har bir xodim uchun ketma-ket ikki kun davomida ko‘pi bilan necha soatdan oshmasligi lozim?",
+      "options": [
+        "2 soatdan",
+        "4 soatdan",
+        "6 soatdan",
+        "8 soatdan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "To‘liqsiz ish vaqtida ishlash xodimning yillik asosiy mehnat ta’tili davomiyligiga va mehnat stajiga qanday ta’sir qiladi?",
+      "options": [
+        "Ta’til muddati ikki baravar qisqaradi",
+        "Mehnat staji hisoblanmaydi",
+        "Hech qanday cheklov keltirib chiqarmaydi (to‘liq hisoblanadi)",
+        "Faqat qo‘shimcha ta’til huquqini beradi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "5 kunlik ish haftasida kundalik normal ish vaqti necha soatdan oshmasligi kerak?",
+      "options": [
+        "6 soatdan",
+        "7 soatdan",
+        "9 soatdan",
+        "8 soatdan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Ish kuni (smena) davomida xodimga dam olish va ovqatlanish uchun beriladigan tanaffus davomiyligi qancha bo‘ladi?",
+      "options": [
+        "30 daqiqadan 2 soatgacha (ish vaqtiga kiritilmaydi)",
+        "15 daqiqadan 1 soatgacha (ish vaqtiga kiritiladi)",
+        "Kamida 2 soat",
+        "Faqat 1 soat"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Har haftalik uzluksiz dam olishning davomiyligi kamida necha soatni tashkil etishi shart?",
+      "options": [
+        "24 soatdan kam bo‘lmasligi",
+        "42 soatdan kam bo‘lmasligi",
+        "36 soatdan kam bo‘lmasligi",
+        "48 soatdan kam bo‘lmasligi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Dam olish kuni ishlanmaydigan bayram kuniga to‘g‘ri kelib qolsa, yangi Mehnat kodeksiga ko‘ra qanday tartib qo‘llaniladi?",
+      "options": [
+        "Dam olish kuni bekor qilinadi",
+        "Faqat ikki baravar haq to‘lanadi, kun ko‘chirilmaydi",
+        "Dam olish kuni bayram kunidan keyingi ish kuniga ko‘chiriladi",
+        "Xodimning yillik ta’tiliga 1 kun qo‘shib beriladi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Yangi tahrirdagi Mehnat kodeksiga binoan har yilgi asosiy mehnat ta’tilining eng kam davomiyligi necha kun?",
+      "options": [
+        "15 ish kuni",
+        "18 kalendar kun",
+        "24 kalendar kun",
+        "21 kalendar kun"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "18 yoshga to‘lmagan xodimlar hamda I va II guruh nogironligi bo‘lgan xodimlarga har yilgi uzaytirilgan asosiy ta’til kamida necha kalendar kun qilib belgilanadi?",
+      "options": [
+        "30 kalendar kun",
+        "21 kalendar kun",
+        "24 kalendar kun",
+        "36 kalendar kun"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Bitta tashkilotda yoki tarmoqda ko‘p yillik ish staji uchun har 5 yil ish stajiga necha kalendar kun qo‘shimcha ta’til beriladi?",
+      "options": [
+        "1 kalendar kun (jami 5 kundan ko‘p bo‘lmagan)",
+        "2 kalendar kun (jami 8 kundan ko‘p bo‘lmagan)",
+        "3 kalendar kun (jami 12 kundan ko‘p bo‘lmagan)",
+        "5 kalendar kun (jami 15 kundan ko‘p bo‘lmagan)"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Yillik asosiy va qo‘shimcha mehnat ta’tillarini jamlashda umumiy ta’tilning eng ko‘p davomiyligi necha kalendar kundan oshmasligi kerak?",
+      "options": [
+        "42 kalendar kundan",
+        "48 kalendar kundan",
+        "56 kalendar kundan",
+        "60 kalendar kundan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Birinchi ish yili uchun har yilgi mehnat ta’tilidan foydalanish huquqi xodimda qachon vujudga keladi?",
+      "options": [
+        "Ishga kirgan kundan 1 oy o‘tgach",
+        "Ishga kirgan kundan 3 oy o‘tgach",
+        "Ishga kirgan kundan 11 oy o‘tgach",
+        "Ushbu ish beruvchida uzluksiz 6 oy ishlagandan keyin"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Xodim va ish beruvchining kelishuvi bilan yillik mehnat ta’tilini qismlarga bo‘lishda ta’tilning kamida bir qismi necha kundan kam bo‘lmasligi kerak?",
+      "options": [
+        "14 kalendar kundan",
+        "7 kalendar kundan",
+        "10 kalendar kundan",
+        "5 kalendar kundan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Mehnat shartnomasi amal qilayotgan davrda yillik ta’tilning qaysi qismini pulli kompensatsiya bilan almashtirishga yo‘l qo‘yiladi?",
+      "options": [
+        "Butun ta’tilni to‘liq almashtirish mumkin",
+        "Faqat eng kam muddat — 21 kalendar kundan ortiq qismini",
+        "Faqat 14 kalendar kundan ortiq qismini",
+        "Umuman almashtirish mumkin emas"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Xodimning arizasiga ko‘ra beriladigan ish haqi saqlanmaydigan ta’tilning davomiyligi 12 oylik davr ichida jami qancha muddatdan oshmasligi kerak?",
+      "options": [
+        "1 oydan",
+        "2 oydan",
+        "3 oydan",
+        "6 oydan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qaysi toifadagi xodimlarga ish beruvchi ularning xohishiga ko‘ra 6 oy o‘tmasdan ham birinchi ish yili uchun yillik ta’til berishga majbur?",
+      "options": [
+        "Faqat rahbar xodimlarga",
+        "Sinov muddatidan muvaffaqiyatli o‘tgan barcha xodimlarga",
+        "Boshqa viloyatdan kelgan xodimlarga",
+        "Homilador ayollar, 18 yoshga to‘lmaganlar va I-II guruh nogironligi bo‘lganlarga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Yillik mehnat ta’tilidan xodimni chaqirib olishga qanday holda yo‘l qo‘yiladi?",
+      "options": [
+        "Faqat xodimning roziligi bilan",
+        "Ish beruvchining bir tomonlama buyrug‘i bilan",
+        "Hech qanday holda yo‘l qo‘yilmaydi",
+        "Faqat kasaba uyushmasining roziligi bilan, xodim roziligisiz"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Mehnat kodeksiga ko‘ra, ish haqini to‘lash muddatlari qanday bo‘lishi shart?",
+      "options": [
+        "Oyiga bir marta, oyning oxirgi kunida",
+        "Har yarim oyda kamida bir marta, oraliq 16 kalendar kundan ko‘p bo‘lmagan holda",
+        "Har chorakda bir marta",
+        "Har haftada bir marta"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Tungi vaqtdagi ishning har bir soati uchun kamida necha baravar miqdorda haq to‘lanadi?",
+      "options": [
+        "1,2 baravar",
+        "2 baravar",
+        "1,5 baravar",
+        "1,25 baravar"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Ish vaqtidan tashqari ishlar, dam olish va bayram kunlaridagi ishlar uchun kamida necha baravar miqdorda haq to‘lanadi?",
+      "options": [
+        "1,25 baravar",
+        "1,5 baravar",
+        "3 baravar",
+        "2 baravar"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Ish beruvchining aybi bilan ish haqi belgilangan muddatda to‘lanmasa, kechiktirilgan har bir kun uchun xodimga qanday kompensatsiya to‘lanadi?",
+      "options": [
+        "Markaziy bank qayta moliyalashtirish stavkasining 10 foizi miqdorida pulli kompensatsiya",
+        "Ish haqining 50 foizi miqdorida jarima",
+        "Kompensatsiya to‘lanmaydi, faqat asosiy qarz beriladi",
+        "Har bir kun uchun 1 bazaviy hisoblash miqdori"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Har bir ish haqini to‘lash chog‘ida xodimning ish haqidan ushlab qolishlarning umumiy miqdori qoida tariqasida xodimga tegishli ish haqining necha foizidan oshmasligi kerak?",
+      "options": [
+        "25 foizidan",
+        "50 foizidan",
+        "30 foizidan",
+        "75 foizidan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Xodimning aybisiz ishlab chiqarish normalari bajarilmay qolganda yoki bekor turib qolinganda ish haqi qanday tartibda to‘lanadi?",
+      "options": [
+        "Umuman haq to‘lanmaydi",
+        "Faqat MHTEKMning 20 foizi to‘lanadi",
+        "Xodimning o‘rtacha ish haqi saqlanib qoladi (yoki qonunda belgilangan kafolatli miqdorda)",
+        "Keyingi oydan ushlab qolinadi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Ta’til vaqti uchun xodimga haq to‘lash qachon amalga oshirilishi kerak?",
+      "options": [
+        "Ta’tildan qaytgan kuni",
+        "Keyingi oylik maosh bilan birga",
+        "Ta’tilning o‘rtasida",
+        "Ta’til boshlanishidan oldingi oxirgi ish kunidan kechiktirmay"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Mehnat shartnomasi shartlarida belgilangan haq miqdori davlat tomonidan o‘rnatilgan mehnatga haq to‘lashning eng kam miqdoridan (MHTEKM) kam bo‘lishi mumkinmi?",
+      "options": [
+        "Ha, xodim rozi bo‘lsa mumkin",
+        "Yo‘q, to‘liq oy normani bajargan xodimning mehnati haqi MHTEKMdan kam bo‘lishi mumkin emas",
+        "Ha, dastlabki sinov muddatida mumkin",
+        "Ha, xususiy sektorda mumkin"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Mehnat kodeksida nazarda tutilgan intizomiy jazo choralari qaysilar?",
+      "options": [
+        "Ogohlantirish, qattiq hayfsan, lavozimini pasaytirish",
+        "Maoshdan mahrum qilish, ishdan chetlashtirish, jarima",
+        "Hayfsan, o‘rtacha oylik ish haqining 30 foizidan (ayrim hollarda 50 foizidan) ortiq bo‘lmagan jarima, mehnat shartnomasini bekor qilish",
+        "Faqat hayfsan va ishdan bo‘shatish"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Intizomiy jazo sifatida qo‘llaniladigan jarima miqdori ichki mehnat tartibi qoidalarida nazarda tutilgan hollarda ko‘pi bilan o‘rtacha oylik ish haqining necha foizigacha yetishi mumkin?",
+      "options": [
+        "20 foizigacha",
+        "70 foizigacha",
+        "100 foizigacha",
+        "50 foizigacha"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Bir marta sodir etilgan intizomiy nojo‘ya xatti-harakat uchun xodimga nechta intizomiy jazo qo‘llanilishi mumkin?",
+      "options": [
+        "Faqat bitta intizomiy jazo",
+        "Ikkitagacha (masalan, hayfsan va jarima birga)",
+        "Xatti-harakat og‘irligiga qarab uchtagacha",
+        "Rahbar xohishiga ko‘ra cheklanmagan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Intizomiy jazo qo‘llanilishidan oldin ish beruvchi xodimdan nima talab qilishi shart?",
+      "options": [
+        "Garov puli",
+        "Yozma tushuntirish xati",
+        "Kasaba uyushmasi guvohnomasi",
+        "Boshqa ishga o‘tish arizasi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Intizomiy jazo nojo‘ya xatti-harakat aniqlangan kundan boshlab qancha muddatdan kechiktirmay qo‘llanilishi mumkin?",
+      "options": [
+        "7 kundan kechiktirmay",
+        "15 kundan kechiktirmay",
+        "1 oydan kechiktirmay (kasallik va ta’til vaqti kirmaydi)",
+        "3 oydan kechiktirmay"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Intizomiy jazo nojo‘ya xatti-harakat sodir etilgan kundan boshlab ko‘pi bilan necha oy o‘tgandan keyin qo‘llanilishi mumkin emas (taftish hollaridan tashqari)?",
+      "options": [
+        "1 oy",
+        "3 oy",
+        "12 oy",
+        "6 oy"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Intizomiy jazoning amal qilish muddati qancha vaqtni tashkil etadi?",
+      "options": [
+        "Qo‘llanilgan kundan boshlab 1 yildan oshmaydi",
+        "6 oydan oshmaydi",
+        "3 oydan oshmaydi",
+        "Muddati cheklanmagan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Xodim ish beruvchiga yetkazgan zarari uchun moddiy javobgarlikka tortilganda qanday zarar undiriladi?",
+      "options": [
+        "Boy berilgan foyda ham qo‘shib undiriladi",
+        "Faqat to‘g‘ridan-to‘g‘ri haqiqiy zarar undiriladi",
+        "Zarar uch baravar qilib undiriladi",
+        "Faqat ma’naviy zarar undiriladi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Cheklangan moddiy javobgarlikda xodim ish beruvchiga yetkazgan zararni ko‘pi bilan qancha miqdorda qoplaydi?",
+      "options": [
+        "Ikki oylik ish haqi miqdorida",
+        "Yillik daromadi miqdorida",
+        "O‘zining o‘rtacha oylik ish haqidan oshmaydigan miqdorda",
+        "Zararning 10 foizi miqdorida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "To‘liq moddiy javobgarlik to‘g‘risida yozma shartnoma necha yoshga to‘lgan xodimlar bilan tuzilishi mumkin?",
+      "options": [
+        "15 yoshga to‘lgan",
+        "16 yoshga to‘lgan",
+        "21 yoshga to‘lgan",
+        "18 yoshga to‘lgan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri xodimning to‘liq moddiy javobgarligi asosi hisoblanadi?",
+      "options": [
+        "Zarar xodim tomonidan qasddan yoki mastlik holatida yetkazilgan bo‘lsa",
+        "Xodim birinchi marta kech qolib kelgan bo‘lsa",
+        "Xodim normal xo‘jalik tavakkalchiligi doirasida harakat qilgan bo‘lsa",
+        "Zarar fors-major (tabiiy ofat) tufayli kelib chiqqan bo‘lsa"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Mehnat vazifalarini bajarish bilan bog‘liq holda xodimning sog‘lig‘iga zarar yetkazilganda kim moddiy javobgar bo‘ladi?",
+      "options": [
+        "Faqat xodimning o‘zi",
+        "Ish beruvchi",
+        "Kasaba uyushmasi",
+        "Soliq organi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Xodimdan undirilishi lozim bo‘lgan zarar summasi uning o‘rtacha oylik ish haqidan oshmasa, qanday tartibda undiriladi?",
+      "options": [
+        "Faqat sud qarori bilan",
+        "Xodimning uy-joyini musodara qilish orqali",
+        "Ish beruvchining farmoyishi bilan (zarar aniqlangan kundan 1 oy ichida)",
+        "Prokuratura sanksiyasi bilan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Homiladorlik va tug‘ish ta’tili tug‘ruqqacha va tug‘ruqdan keyin oddiy holatlarda jami necha kalendar kunni tashkil etadi?",
+      "options": [
+        "90 kalendar kun",
+        "100 kalendar kun",
+        "112 kalendar kun",
+        "126 kalendar kun (70 kun tug‘ruqqacha va 56 kun tug‘ruqdan keyin)"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Tug‘ish qiyin kechgan yoki ikki va undan ortiq bola tug‘ilgan hollarda tug‘ruqdan keyingi ta’til necha kalendar kun qilib beriladi?",
+      "options": [
+        "70 kalendar kun (jami 140 kun)",
+        "56 kalendar kun (jami 126 kun)",
+        "84 kalendar kun (jami 154 kun)",
+        "100 kalendar kun (jami 170 kun)"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ayolga bola parvarishlash ta’tili bola necha yoshga to‘lgunga qadar berilishi mumkin?",
+      "options": [
+        "Faqat 1 yoshgacha",
+        "2 yoshgacha va qo‘shimcha ravishda 3 yoshga to‘lgunga qadar",
+        "Faqat 1,5 yoshgacha",
+        "5 yoshgacha"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Bir yarim yoshga to‘lmagan bolasi bor ayollarga bolani ovqatlantirish uchun ish vaqti davomida qanday tanaffus beriladi?",
+      "options": [
+        "Kuniga bir marta 15 daqiqa (haq to‘lanmaydi)",
+        "Faqat tushlik tanaffusiga qo‘shib 10 daqiqa",
+        "Kamida har 3 soatda 30 daqiqadan kam bo‘lmagan (ish vaqtiga kiritilib haq to‘lanadi)",
+        "Qo‘shimcha tanaffus berilmaydi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Homilador ayollar va 3 yoshgacha bolasi bor xodimlar bilan mehnat shartnomasini ish beruvchi tashabbusi bilan bekor qilishga qaysi hollardan tashqari yo‘l qo‘yilmaydi?",
+      "options": [
+        "Shtat qisqarishi hollaridan tashqari",
+        "Malaka yetishmasligi hollaridan tashqari",
+        "Ishlab chiqarish zaruriyati hollaridan tashqari",
+        "Tashkilot tugatilishi va xodimning aybli xatti-harakatlari hollaridan tashqari"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "18 yoshga to‘lmagan xodimlarni qaysi ishlarga jalb etish qat’iyan taqiqlanadi?",
+      "options": [
+        "Tungi ishlarga, ish vaqtidan tashqari ishlarga, dam olish va bayram kunlaridagi ishlarga hamda og‘ir/zararli ishlarga",
+        "Faqat tungi ishlarga",
+        "Barcha kompyuter ishlariga",
+        "Sotuvchilik va kuryerlik ishlariga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "18 yoshga to‘lmagan xodim bilan mehnat shartnomasini ish beruvchi tashabbusi bilan bekor qilishda qo‘shimcha ravishda qaysi organning roziligi talab etiladi?",
+      "options": [
+        "Ichki ishlar organining",
+        "Mahalliy mehnat organining (Mehnat inspeksiyasining)",
+        "Soliq inspeksiyasining",
+        "Maktab direktorining"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Yakka tartibdagi mehnat nizolarini ko‘rib chiquvchi organlar qaysilar?",
+      "options": [
+        "Faqat prokuratura va ichki ishlar",
+        "Faqat vazirlik va hokimlik",
+        "Mehnat nizolari komissiyasi hamda sud",
+        "Faqat kasaba uyushmasi qo‘mitasi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Yangi Mehnat kodeksiga ko‘ra, ishga tiklash to‘g‘risidagi nizolar bo‘yicha sudga murojaat qilish muddati qancha?",
+      "options": [
+        "10 kun",
+        "1 oy",
+        "6 oy",
+        "Mehnat shartnomasi bekor qilinganligi to‘g‘risidagi buyruq nusxasi topshirilgan kundan boshlab 3 oy"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Xodimning mehnatga oid boshqa nizolari (ishga tiklashdan tashqari) bo‘yicha sudga murojaat qilish muddati qancha?",
+      "options": [
+        "Xodim o‘z huquqi buzilganligini bilgan yoki bilishi lozim bo‘lgan kundan boshlab 6 oy",
+        "1 oy",
+        "3 oy",
+        "3 yil"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ish beruvchi o‘ziga xodim tomonidan yetkazilgan zararni qoplash to‘g‘risida sudga qancha muddat ichida murojaat qilishi mumkin?",
+      "options": [
+        "3 oy ichida",
+        "Zarar yetkazilganligi aniqlangan kundan boshlab 1 yil ichida",
+        "6 oy ichida",
+        "3 yil ichida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Yakka tartibdagi mehnat nizolari komissiyasi (MNK) xodimning arizasini kelib tushgan kundan boshlab necha kun ichida ko‘rib chiqishi shart?",
+      "options": [
+        "3 kun ichida",
+        "30 kun ichida",
+        "10 kalendar kun ichida",
+        "45 kun ichida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘rindoshlik asosida ishlashda o‘rindoshlik ishining davomiyligi normal ish vaqtining qancha qismidan oshmasligi kerak?",
+      "options": [
+        "To‘rtdan bir qismidan (10 soat)",
+        "Uchdan ikki qismidan",
+        "To‘liq stavkadan (40 soat)",
+        "Yarmidan (haftasiga 20 soatdan)"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Kasaba uyushmalari to‘g‘risidagi qonunchilikka ko‘ra, tashkilotda boshlang‘ich kasaba uyushmasi tashkilotini tuzish huquqi kimlarga tegishli?",
+      "options": [
+        "Xodimlarning ixtiyoriy birlashishi asosida (ish beruvchidan mustaqil ravishda)",
+        "Faqat ish beruvchining buyrug‘i bilan",
+        "Faqat tuman hokimligi qarori bilan",
+        "Faqat davlat korxonalarida"
+      ],
+      "answer": "A"
+    }
+  ]
+}

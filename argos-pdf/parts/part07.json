@@ -1,0 +1,1005 @@
+{
+  "moduleTitle": "7-bo‘lim. Axborot-kommunikatsiya texnologiyalari (AKT), Elektron hukumat va kiberxavfsizlik",
+  "questions": [
+    {
+      "q": "O‘zbekiston Respublikasining Yagona interaktiv davlat xizmatlari portali (YaIDXP) qaysi rasmiy veb-manzilda faoliyat yuritadi?",
+      "options": [
+        "data.gov.uz",
+        "my.gov.uz",
+        "lex.uz",
+        "pm.gov.uz"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Elektron hukumat tizimida foydalanuvchilarni yagona identifikatsiya qilish tizimi qanday nomlanadi?",
+      "options": [
+        "OneID",
+        "E-IMZO",
+        "LexID",
+        "GovPass"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Elektron hukumat to‘g‘risida»gi O‘zbekiston Respublikasi Qonuni qachon qabul qilingan?",
+      "options": [
+        "2013-yil 27-iyun",
+        "2017-yil 1-fevral",
+        "2015-yil 9-dekabr",
+        "2019-yil 2-iyul"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Elektron raqamli imzo (ERI) ning asosiy vazifasi nimadan iborat?",
+      "options": [
+        "Kompyuter tarmog‘idagi Internet tezligini oshirish",
+        "Elektron hujjatning haqiqiyligini va uni imzolagan shaxsni tasdiqlash",
+        "Fayllar hajmini siqish va arxivlash",
+        "Kompyuterni zararli dasturlardan tozalash"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining yangi tahrirdagi «Elektron raqamli imzo to‘g‘risida»gi Qonuni qachon qabul qilingan?",
+      "options": [
+        "2020-yil 5-oktabr",
+        "2021-yil 14-yanvar",
+        "2023-yil 1-may",
+        "2022-yil 12-oktabr"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Elektron raqamli imzo (ERI) ning yopiq kaliti nima uchun xizmat qiladi?",
+      "options": [
+        "Elektron hujjatni shifrlash va elektron raqamli imzoni shakllantirish uchun",
+        "Barcha foydalanuvchilar tomonidan imzoni tekshirish uchun",
+        "Foydalanuvchining ochiq profilini internetda e’lon qilish uchun",
+        "Davlat portallariga parolsiz kirish uchun"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Elektron raqamli imzo (ERI) ning ochiq kaliti nima uchun mo‘ljallangan?",
+      "options": [
+        "Hujjatga yangi imzo qo‘yish uchun",
+        "Elektron raqamli imzoning haqiqiyligini tekshirish uchun",
+        "Foydalanuvchining bank hisobvarag‘iga kirish uchun",
+        "Axborot tizimlarining zaxira nusxasini yaratish uchun"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Jismoniy shaxsning shaxsiy identifikatsiya raqami (JShShIR / PINFL) nechta raqamdan iborat?",
+      "options": [
+        "9 ta",
+        "12 ta",
+        "14 ta",
+        "16 ta"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Soliq to‘lovchining identifikatsiya raqami (STIR / INN) O‘zbekiston Respublikasida nechta raqamdan tashkil topgan?",
+      "options": [
+        "7 ta",
+        "9 ta",
+        "11 ta",
+        "14 ta"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat xizmatlari markazlarida (DXM) qo‘llaniladigan «bir darcha» tamoyilining mohiyati nima?",
+      "options": [
+        "Har bir idoraga alohida borib hujjat yig‘ish tartibini joriy etish",
+        "Faqat yuridik shaxslarga xizmat ko‘rsatish",
+        "Fuqaro va tadbirkorlarga davlat xizmatlarini yagona nuqta orqali, idoralararo hamkorlikda ko‘rsatish",
+        "Barcha davlat xizmatlarini faqat qog‘oz shaklida taqdim etish"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Qonunchilik ma’lumotlari milliy bazasi qaysi manzilda joylashgan?",
+      "options": [
+        "regulation.gov.uz",
+        "lex.uz",
+        "data.egov.uz",
+        "my.gov.uz"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi normativ-huquqiy hujjatlar loyihalari muhokamasi portali qaysi manzilda faoliyat yuritadi?",
+      "options": [
+        "regulation.gov.uz",
+        "pm.gov.uz",
+        "lex.uz",
+        "id.egov.uz"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Ochiq ma’lumotlar portali qaysi veb-manzilda joylashgan?",
+      "options": [
+        "my.gov.uz",
+        "open.uz",
+        "ijro.gov.uz",
+        "data.egov.uz"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Elektron hukumat to‘g‘risida»gi Qonunga ko‘ra, elektron davlat xizmatlari qanday shakllarda ko‘rsatilishi mumkin?",
+      "options": [
+        "Faqat audioaloqa orqali",
+        "Faqat pochta jo‘natmalari orqali",
+        "Axborot va interaktiv davlat xizmatlari shaklida",
+        "Faqat xorijiy davlat organlari orqali"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat organlari o‘rtasida elektron shaklda hujjatlar va topshiriqlar ijrosini nazorat qilish tizimi qaysi platforma orqali amalga oshiriladi?",
+      "options": [
+        "ijro.gov.uz",
+        "data.egov.uz",
+        "lex.uz",
+        "soliq.uz"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Elektron hukumat to‘g‘risida»gi Qonunning asosiy prinsiplaridan biri qaysi javobda to‘g‘ri ko‘rsatilgan?",
+      "options": [
+        "Davlat organlari faoliyatining yopiqligi",
+        "Barcha xizmatlarni majburiy ravishda pullik qilish",
+        "Davlat organlari faoliyatining ochiqligi va shaffofligi",
+        "Idoralararo axborot almashinuvini taqiqlash"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Elektron raqamli imzo to‘g‘risida»gi Qonunga ko‘ra, elektron raqamli imzo qog‘oz hujjatdagi shaxsiy imzoga tenglashtiriladimi?",
+      "options": [
+        "Yo‘q, u faqat axborot xarakteriga ega",
+        "Ha, qonunchilikda belgilangan shartlarga rioya etilgan holda teng yuridik kuchga ega",
+        "Faqat xalqaro shartnomalarda tenglashtiriladi",
+        "Faqat jismoniy shaxslar o‘rtasidagi yozishmalarda tenglashtiriladi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat organlari tomonidan fuqarolardan boshqa davlat organlarida mavjud bo‘lgan ma’lumotnomalarni talab qilmaslik amaliyoti nima deb ataladi?",
+      "options": [
+        "Ikki bosqichli autentifikatsiya",
+        "Byurokratik nazorat",
+        "Shaxsiy arxivlash",
+        "«Once only» (ma’lumotni bir marta taqdim etish) tamoyili"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Raqamli O‘zbekiston — 2030» strategiyasi qaysi hujjat bilan tasdiqlangan?",
+      "options": [
+        "O‘zbekiston Respublikasi Prezidentining 2020-yil 5-oktabrdagi PF-6079-son Farmoni",
+        "Vazirlar Mahkamasining 2019-yil 10-avgustdagi qarori",
+        "O‘zbekiston Respublikasi Prezidentining 2022-yil 28-yanvardagi PF-60-son Farmoni",
+        "Oliy Majlis Senatining 2021-yil 15-martdagi qarori"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Raqamli O‘zbekiston — 2030» strategiyasining asosiy ustuvor yo‘nalishlaridan biri qaysi?",
+      "options": [
+        "Qog‘ozli hujjat aylanishi hajmini ikki barobar oshirish",
+        "Raqamli infratuzilma, elektron hukumat, raqamli iqtisodiyot va raqamli ta’limni rivojlantirish",
+        "Faqat poytaxt hududini internet bilan ta’minlash",
+        "Xorijiy dasturiy mahsulotlardan foydalanishni butunlay to‘xtatish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekistonda raqamli texnologiyalar va AKT sohasidagi davlat siyosatini amalga oshiruvchi vakolatli vazirlik qaysi?",
+      "options": [
+        "Iqtisodiyot va moliya vazirligi",
+        "Adliya vazirligi",
+        "Raqamli texnologiyalar vazirligi",
+        "Oliy ta’lim, fan va innovatsiyalar vazirligi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Raqamli O‘zbekiston — 2030» strategiyasi doirasida yoshlarni dasturlashga bepul o‘qitishga qaratilgan yirik loyiha qanday nomlanadi?",
+      "options": [
+        "Bir million dasturchi (One Million Uzbek Coders)",
+        "Raqamli avlod 2050",
+        "Elektron maktab",
+        "Global Internet"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Raqamli O‘zbekiston — 2030» strategiyasiga muvofiq raqamli transformatsiya jarayonida davlat xizmatchilarining raqamli savodxonligini oshirish nimani nazarda tutadi?",
+      "options": [
+        "Faqat kompyuter qismlarini ta’mirlashni o‘rgatish",
+        "AKT, elektron hukumat tizimlari va kiberxavfsizlik bo‘yicha ko‘nikmalarni muntazam rivojlantirish",
+        "Faqat xorijiy tillarni o‘rganish",
+        "Axborot tizimlaridan foydalanishni cheklash"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "IT-Park O‘zbekiston rezidentlari uchun yaratilgan muhitning asosiy maqsadi nima?",
+      "options": [
+        "Qishloq xo‘jaligi texnikasini ishlab chiqarish",
+        "Bank kreditlari foizini oshirish",
+        "Qog‘oz bosmaxonalarini kengaytirish",
+        "Axborot texnologiyalari sohasidagi startaplar, dasturiy mahsulotlar ishlab chiqish va IT-eksportni qo‘llab-quvvatlash"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Raqamli iqtisodiyot» tushunchasi nimani anglatadi?",
+      "options": [
+        "Faqat naqd pul muomalasiga asoslangan savdo tizimi",
+        "Faqat davlat budjeti hisobidan moliyalashtiriladigan sanoat",
+        "Raqamli texnologiyalar, katta ma’lumotlar (Big Data) va elektron tijoratga asoslangan iqtisodiy faoliyat",
+        "Bank kartalaridan foydalanishni taqiqlovchi tizim"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Sun’iy intellekt (Artificial Intelligence) texnologiyalarining davlat boshqaruvida qo‘llanilishiga misol qaysi?",
+      "options": [
+        "Katta hajmdagi ma’lumotlarni tahlil qilish, murojaatlarni avtomatik tasniflash va chat-botlar orqali maslahat berish",
+        "Elektr simlarini qo‘lda ulash",
+        "Hujjatlarni printerda chop etish",
+        "Klaviatura tugmalarini almashtirish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Big Data» (Katta ma’lumotlar) atamasi nimani ifodalaydi?",
+      "options": [
+        "Faqat bitta Word hujjatidagi matn hajmini",
+        "Qog‘oz arxivlardagi kitoblar sonini",
+        "Monitor ekranining diagonali o‘lchamini",
+        "An’anaviy usullar bilan qayta ishlash qiyin bo‘lgan, katta hajmli, tez yangilanadigan va turli xil ma’lumotlar majmuini"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining «Kiberxavfsizlik to‘g‘risida»gi Qonuni qachon qabul qilingan?",
+      "options": [
+        "2019-yil 2-iyul",
+        "2022-yil 15-aprel",
+        "2020-yil 5-oktabr",
+        "2023-yil 10-yanvar"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunga ko‘ra, kiberxavfsizlik sohasidagi vakolatli davlat organi qaysi?",
+      "options": [
+        "O‘zbekiston Respublikasi Adliya vazirligi",
+        "O‘zbekiston Respublikasi Ichki ishlar vazirligi",
+        "O‘zbekiston Respublikasi Davlat xavfsizlik xizmati",
+        "O‘zbekiston Respublikasi Moliya vazirligi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunda «kibermakon» tushunchasiga qanday ta’rif berilgan?",
+      "options": [
+        "Axborot texnologiyalaridan foydalangan holda yaratilgan virtual muhit",
+        "Faqat server xonalari joylashgan bino",
+        "Faqat mobil aloqa tayanch stansiyalari majmui",
+        "Davlat chegarasidan tashqaridagi hudud"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunga muvofiq «kiberxavfsizlik» nima?",
+      "options": [
+        "Faqat antivirus dasturini o‘rnatish jarayoni",
+        "Internet tezligini oshirishga qaratilgan chora-tadbirlar",
+        "Kompyuter texnikasini changdan tozalash tartibi",
+        "Kibermakonda shaxs, jamiyat va davlat manfaatlarining tashqi va ichki tahdidlardan himoyalanganlik holati"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunga ko‘ra, «kiberxavfsizlik hodisasi» (insident) nimani anglatadi?",
+      "options": [
+        "Xodimning ishga kechikib kelishi",
+        "Axborot tizimlarining ishlashida uzilishlarga olib kelgan yoki axborotning yaxlitligi, maxfiyligi va foydalanish imkoniyatini buzgan voqea",
+        "Yangi kompyuter sotib olinishi",
+        "Dasturiy ta’minotning rejalashtirilgan yangilanishi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonun bo‘yicha «muhim axborot infratuzilmasi» (MAI) obyektlariga qaysilar kiradi?",
+      "options": [
+        "Faqat shaxsiy uy kompyuterlari",
+        "Faqat ko‘ngilochar veb-saytlar",
+        "Davlat boshqaruvi, mudofaa, energetika, bank-moliya, transport va sog‘liqni saqlash kabi sohalardagi strategik axborot tizimlari",
+        "Internet-kafelardagi o‘yin kompyuterlari"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunga ko‘ra, «kiberhujum» tushunchasi nimani bildiradi?",
+      "options": [
+        "Kibermakonda apparat, dasturiy-apparat va dasturiy vositalardan foydalangan holda amalga oshiriladigan qasddan qilingan harakat",
+        "Elektr ta’minotidagi tabiiy uzilish",
+        "Foydalanuvchining o‘z parolini unutib qo‘yishi",
+        "Tizim administratorining ruxsat etilgan texnik ishi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunning asosiy prinsiplaridan biri qaysi?",
+      "options": [
+        "Kiberxavfsizlik hodisalarini yashirish",
+        "Qonuniylik, kiberxavfsizlikni ta’minlashda tizimlilik va komplekslilik",
+        "Faqat xususiy sektorni himoya qilish",
+        "Axborot xavfsizligi talablaridan voz kechish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Muhim axborot infratuzilmasi obyektlarida kiberxavfsizlik hodisasi yuz berganda subyekt nima qilishi shart?",
+      "options": [
+        "Hech kimga xabar bermay kutib turish",
+        "Kompyuterlarni sotib yuborish",
+        "Barcha foydalanuvchilarning shaxsiy ma’lumotlarini ochiq e’lon qilish",
+        "Hodisa oqibatlarini bartaraf etish choralarini ko‘rish va belgilangan tartibda vakolatli davlat organiga xabar berish"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonunga ko‘ra, kiberxavfsizlik talablariga muvofiqlikni aniqlash maqsadida o‘tkaziladigan tekshiruv nima deb ataladi?",
+      "options": [
+        "Moliyaviy taftish",
+        "Kiberxavfsizlik ekspertizasi (auditi)",
+        "Kadrlar attestatsiyasi",
+        "Texnik inventarizatsiya"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Kiberxavfsizlik to‘g‘risida»gi Qonun normalari qaysi subyektlarga tatbiq etiladi?",
+      "options": [
+        "Faqat xorijiy IT kompaniyalarga",
+        "Faqat jismoniy shaxslarga",
+        "Kiberxavfsizlik subyektlari, davlat organlari, tashkilotlar va muhim axborot infratuzilmasi egalariga",
+        "Faqat oliy ta’lim muassasalariga"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Axborot xavfsizligining klassik «CIA triadasi» (uchligi) qaysi uchta asosiy xususiyatdan iborat?",
+      "options": [
+        "Maxfiylik (Confidentiality), yaxlitlik (Integrity), foydalanish imkoniyati (Availability)",
+        "Tezlik, arzonlik, qulaylik",
+        "Dizayn, rang, shrift",
+        "Saqlash, chop etish, o‘chirish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Axborotning «yaxlitligi» (Integrity) deganda nima tushuniladi?",
+      "options": [
+        "Axborotning barcha uchun ochiq bo‘lishi",
+        "Axborotning ruxsatsiz o‘zgartirilishidan yoki buzilishidan himoyalanganligi",
+        "Axborotning qog‘ozga chop etilganligi",
+        "Axborot faylining hajmi kichikligi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Axborotning «maxfiyligi» (Confidentiality) nimani anglatadi?",
+      "options": [
+        "Axborotdan har qanday odam erkin foydalana olishini",
+        "Axborotning hech qachon saqlanmasligini",
+        "Axborotni faqat chet el serverlarida saqlashni",
+        "Axborotning ruxsatsiz kirish va oshkor etilishidan himoyalanganligini"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonuni qachon qabul qilingan?",
+      "options": [
+        "2019-yil 2-iyul",
+        "2015-yil 9-dekabr",
+        "2021-yil 14-yanvar",
+        "2017-yil 11-sentabr"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunga ko‘ra, «shaxsga doir ma’lumotlar» deganda nima tushuniladi?",
+      "options": [
+        "Faqat yuridik shaxsning ustav fondi haqidagi axborot",
+        "Muayyan jismoniy shaxsga taalluqli bo‘lgan yoki uni identifikatsiya qilish imkonini beradigan axborot",
+        "Faqat davlat byudjeti ko‘rsatkichlari",
+        "Faqat korxona mahsulotlari narxlari"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunga muvofiq, shaxsga doir ma’lumotlar bazasi mulkdori yoki operatorining asosiy majburiyati nima?",
+      "options": [
+        "Ma’lumotlarni barcha ijtimoiy tarmoqlarda tarqatish",
+        "Ma’lumotlarni uchinchi shaxslarga sotish",
+        "Shaxsga doir ma’lumotlarni ruxsatsiz kirish va tarqatishdan himoya qilish choralarini ko‘rish",
+        "Subyektning roziligisiz barcha ma’lumotlarni o‘zgartirish"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunning 27-1-moddasiga ko‘ra, O‘zbekiston fuqarolarining shaxsga doir ma’lumotlariga ishlov beruvchi texnik vositalar qayerda joylashtirilishi shart?",
+      "options": [
+        "Faqat Yevropa Ittifoqi hududida",
+        "Istalgan xorijiy davlat hududida",
+        "Faqat bulutli xizmatlar provayderi tanlagan mamlakatda",
+        "O‘zbekiston Respublikasi hududida"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunga ko‘ra, «biometrik ma’lumotlar» qatoriga qaysilar kiradi?",
+      "options": [
+        "Subyektning shaxsini aniqlash imkonini beruvchi anatomik va fiziologik xususiyatlari (barmoq izi, yuz tasviri va h.k.)",
+        "Pasport berilgan sana va seriya raqami",
+        "Fuqaroning ish joyi manzili",
+        "Telefon raqami va elektron pochta manzili"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunga ko‘ra, maxsus toifadagi shaxsga doir ma’lumotlarga qaysilar kiradi?",
+      "options": [
+        "Faqat familiya va ism",
+        "Irqiy yoki ijtimoiy kelib chiqish, siyosiy, diniy yoki dunyoqarashga oid e’tiqodlar, sog‘liq holati haqidagi ma’lumotlar",
+        "Faqat ish staji davomiyligi",
+        "Faqat avtotransport vositasining rangi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Shaxsga doir ma’lumotlar subyektining o‘z ma’lumotlariga nisbatan qanday huquqi mavjud?",
+      "options": [
+        "Faqat ma’lumotlarni chop etish huquqi",
+        "Boshqa fuqarolarning shaxsiy ma’lumotlarini o‘chirish huquqi",
+        "O‘z shaxsga doir ma’lumotlari ishlov berilayotgani haqida axborot olish, ularga o‘zgartirish kiritish yoki roziligini qaytarib olish",
+        "Davlat reyestrlaridan barcha soliq ma’lumotlarini o‘chirib tashlash huquqi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonunga ko‘ra, shaxsga doir ma’lumotlarni «egasizlantirish» (depersonalizatsiya) nimani anglatadi?",
+      "options": [
+        "Ma’lumotlarni kompyuterdan butunlay yo‘q qilish",
+        "Ma’lumotlarni qog‘ozga ko‘chirish",
+        "Ma’lumotlarni ochiq e’lon qilish",
+        "Qo‘shimcha axborotdan foydalanmasdan turib, ma’lumotlarning muayyan subyektga tegishliligini aniqlash imkonsiz holatga keltirish"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Shaxsga doir ma’lumotlarni «transchegaraviy uzatish» deganda nima tushuniladi?",
+      "options": [
+        "Shaxsga doir ma’lumotlarni operator tomonidan O‘zbekiston Respublikasi hududidan tashqariga uzatish",
+        "Ma’lumotlarni bir viloyatdan boshqa viloyatga yuborish",
+        "Ma’lumotlarni flesh-xotiraga yozib olish",
+        "Bir bino ichidagi lokal tarmoq orqali fayl almashish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat xizmatchisi xizmat faoliyati davomida fuqarolarning shaxsga doir ma’lumotlari bilan ishlaganda qaysi qoidaga amal qilishi shart?",
+      "options": [
+        "Ma’lumotlarni shaxsiy messenjerlarda hamkasblarga yuborish",
+        "Parolsiz umumiy papkalarda saqlash",
+        "Ma’lumotlarni faqat xizmat maqsadlarida ishlatish va maxfiyligini qat’iy ta’minlash",
+        "Fayllarni uydagi shaxsiy kompyuterga ko‘chirib olish"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun bo‘yicha shaxsga doir ma’lumotlarni yig‘ish va ularga ishlov berish qaysi asosda amalga oshiriladi?",
+      "options": [
+        "Faqat subyektning og‘zaki ruxsati bilan har qanday holatda",
+        "Har doim subyektga xabar bermasdan",
+        "Faqat ijtimoiy tarmoqlardagi izohlar asosida",
+        "Subyektning roziligi bilan yoki qonunchilikda nazarda tutilgan boshqa asoslarda"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunga ko‘ra, axborot izlash va olish huquqi faqat qaysi hollarda cheklanishi mumkin?",
+      "options": [
+        "Qonun bilan va faqat inson huquqlari, davlat xavfsizligi hamda konstitutsiyaviy tuzumni himoya qilish maqsadida",
+        "Har qanday tashkilot rahbarining og‘zaki buyrug‘i bilan",
+        "Hech qanday holatda cheklanmaydi",
+        "Faqat bayram kunlarida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Microsoft Word dasturida yaratilgan standart hujjat faylining kengaytmasi qaysi?",
+      "options": [
+        ".xlsx",
+        ".docx",
+        ".pptx",
+        ".exe"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Microsoft Word dasturida matnni nusxalash (Copy) va joylashtirish (Paste) uchun qaysi klaviatura qisqa tugmalari ishlatiladi?",
+      "options": [
+        "Ctrl+X va Ctrl+Z",
+        "Ctrl+S va Ctrl+P",
+        "Ctrl+C va Ctrl+V",
+        "Ctrl+A va Ctrl+F"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Microsoft Word dasturida oxirgi bajarilgan amalni bekor qilish (Undo) uchun qaysi tugmalar birikmasi bosiladi?",
+      "options": [
+        "Ctrl+Y",
+        "Ctrl+W",
+        "Ctrl+Q",
+        "Ctrl+Z"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Microsoft Word dasturida hujjat bo‘ylab kerakli so‘z yoki iborani izlash (Find) oynasini ochish uchun qaysi qisqa tugma ishlatiladi?",
+      "options": [
+        "Ctrl+F",
+        "Ctrl+H",
+        "Ctrl+B",
+        "Ctrl+N"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Microsoft Word dasturida bir so‘zni boshqa so‘z bilan avtomatik almashtirish (Find and Replace) oynasini qaysi tugmalar ochadi?",
+      "options": [
+        "Ctrl+U",
+        "Ctrl+H",
+        "Ctrl+I",
+        "Ctrl+K"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Microsoft Word dasturida hujjatning yangi sahifasidan boshlash uchun qaysi tezkor tugmalar birikmasi qo‘llaniladi (sahifa uzilishi — Page Break)?",
+      "options": [
+        "Shift+Enter",
+        "Alt+Enter",
+        "Ctrl+Enter",
+        "Tab+Enter"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Microsoft Word dasturida matnni qalin (Bold), kursiv (Italic) va tagiga chizilgan (Underline) qilish uchun mos ravishda qaysi tugmalar ishlatiladi?",
+      "options": [
+        "Ctrl+Q, Ctrl+W, Ctrl+E",
+        "Ctrl+1, Ctrl+2, Ctrl+3",
+        "Ctrl+A, Ctrl+S, Ctrl+D",
+        "Ctrl+B, Ctrl+I, Ctrl+U"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Microsoft Word hujjatida avtomatik mundarija (Table of Contents) yaratish uchun sarlavhalarga qaysi parametr qo‘llanilishi kerak?",
+      "options": [
+        "Sarlavha uslublari (Heading 1, Heading 2 va h.k.)",
+        "Matn rangini qizil qilish",
+        "Kolontitul qo‘shish",
+        "Sahifa raqamini o‘chirish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Microsoft Word dasturida hujjatning barcha sahifalarida yuqori yoki pastki qismida takrorlanadigan matn (masalan, sahifa raqami) nima deb ataladi?",
+      "options": [
+        "Giperhavola (Hyperlink)",
+        "Kolontitul (Header / Footer)",
+        "Snoska (Footnote)",
+        "Makros (Macro)"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Microsoft Word dasturida «Hujjatni boshqa nom bilan saqlash» (Save As) oynasini tezkor ochish uchun qaysi funksional tugma bosiladi?",
+      "options": [
+        "F1",
+        "F5",
+        "F12",
+        "F8"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Microsoft Excel dasturida katakchaga yoziladigan har qanday formula qaysi belgi bilan boshlanishi shart?",
+      "options": [
+        "+",
+        "#",
+        "@",
+        "="
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Microsoft Excel dasturida A1 dan A10 gacha bo‘lgan katakchalardagi sonlar yig‘indisini hisoblash uchun qaysi formula to‘g‘ri yozilgan?",
+      "options": [
+        "=SUM(A1:A10)",
+        "=ADD(A1-A10)",
+        "=TOTAL(A1;A10)",
+        "=COUNT(A1:A10)"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Microsoft Excel dasturida tanlangan katakchalar diapazonining o‘rtacha arifmetik qiymatini qaysi funksiya hisoblaydi?",
+      "options": [
+        "SUM (СУММ)",
+        "AVERAGE (СРЗНАЧ)",
+        "MAX (МАКС)",
+        "COUNT (СЧЁТ)"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Microsoft Excel formulasida `$A$1` ko‘rinishidagi yozuv nimani anglatadi?",
+      "options": [
+        "A1 katakchadagi valyuta dollar ekanligini",
+        "Nisbiy havolani (Relative reference)",
+        "Mutlaq havolani (Absolute reference — formula ko‘chirilganda manzil o‘zgarmaydi)",
+        "Formula xatoligini"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Microsoft Excel dasturida bitta katakcha ichida matnni yangi qatorga tushirish uchun qaysi klaviatura birikmasi bosiladi?",
+      "options": [
+        "Enter",
+        "Ctrl+Enter",
+        "Shift+Tab",
+        "Alt+Enter"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Microsoft Excel dasturida `#DIV/0!` (`#ДЕЛ/0!`) xatoligi qachon yuzaga keladi?",
+      "options": [
+        "Formula sonni nolga (yoki bo‘sh katakchaga) bo‘lganda",
+        "Katakcha kengligi matn uchun torlik qilganda",
+        "Funksiya nomi noto‘g‘ri yozilganda",
+        "O‘chirilgan katakchaga murojaat qilinganda"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Microsoft Excel dasturida katakchadagi son sig‘may qolganida ekranda qanday belgi paydo bo‘ladi?",
+      "options": [
+        "#REF!",
+        "###",
+        "#NAME?",
+        "#VALUE!"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Microsoft Excel dasturida ma’lum bir shartga ko‘ra ikki xil natijadan birini qaytaruvchi mantiqiy funksiya qaysi?",
+      "options": [
+        "SUM (СУММ)",
+        "MIN (МИН)",
+        "IF (ЕСЛИ)",
+        "LEN (ДЛСТР)"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Microsoft Excel jadvalida katta jadvallarni pastga aylantirganda sarlavha qatori doim ko‘rinib turishi uchun qaysi buyruqdan foydalaniladi?",
+      "options": [
+        "Split (Разделить)",
+        "Hide (Скрыть)",
+        "Merge Cells (Объединить ячейки)",
+        "Freeze Panes (Закрепить области)"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Microsoft PowerPoint dasturida taqdimotni birinchi slayddan boshlab to‘liq ekran rejimida namoyish etish uchun qaysi tugma bosiladi?",
+      "options": [
+        "F5",
+        "F2",
+        "F7",
+        "F10"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Microsoft PowerPoint dasturida taqdimotni aynan joriy (hozir ochiq turgan) slayddan boshlab namoyish etish uchun qaysi tugmalar birikmasi ishlatiladi?",
+      "options": [
+        "Ctrl+F5",
+        "Shift+F5",
+        "Alt+F5",
+        "Ctrl+P"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Microsoft PowerPoint dasturida «Transitions» (Переходы) va «Animations» (Анимация) o‘rtasidagi asosiy farq nima?",
+      "options": [
+        "Hech qanday farqi yo‘q, ikkalasi bir xil",
+        "Animations slaydlar orasidagi almashinuvni, Transitions esa matn shriftini belgilaydi",
+        "Transitions bir slayddan keyingi slaydga o‘tish effektini, Animations esa slayd ichidagi obyektlar harakatini belgilaydi",
+        "Transitions faqat rasm qo‘yish uchun ishlatiladi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Windows operatsion tizimida ish joyidan vaqtincha turib ketayotganda kompyuter ekranini tezkor bloklash uchun qaysi klaviatura birikmasi bosiladi?",
+      "options": [
+        "Ctrl+S",
+        "Alt+F4",
+        "Ctrl+C",
+        "Win+L"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Windows operatsion tizimida ochiq dasturlar orasida tezkor almashish uchun qaysi tugmalar birikmasi qo‘llaniladi?",
+      "options": [
+        "Alt+Tab",
+        "Ctrl+Shift",
+        "Win+D",
+        "Shift+Delete"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Qaysi tarmoq protokoli veb-sahifalarni shifrlangan va xavfsiz aloqa kanali orqali uzatishni ta’minlaydi?",
+      "options": [
+        "HTTP",
+        "Telnet",
+        "FTP",
+        "HTTPS"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "DNS (Domain Name System) tizimining asosiy vazifasi nimadan iborat?",
+      "options": [
+        "Fayllarni viruslardan tekshirish",
+        "Elektron pochta parollarini saqlash",
+        "Odamga qulay domen nomlarini (masalan, my.gov.uz) kompyuterlar tushunadigan IP-manzillarga aylantirish",
+        "Tarmoq kabellarining tezligini oshirish"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "IPv4 protokoli bo‘yicha IP-manzil necha bitdan iborat va qanday ko‘rinishda yoziladi?",
+      "options": [
+        "64 bit, oltita harflar guruhi",
+        "128 bit, sakkizta geksadesimal blok",
+        "16 bit, ikkita son",
+        "32 bit, nuqta bilan ajratilgan 0 dan 255 gacha bo‘lgan to‘rtta o‘nlik son"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Tarmoqdagi qurilmalarga IP-manzillarni avtomatik ravishda tarqatuvchi protokol qaysi?",
+      "options": [
+        "DHCP",
+        "SMTP",
+        "POP3",
+        "ICMP"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "VPN (Virtual Private Network) texnologiyasi nima uchun ishlatiladi?",
+      "options": [
+        "Kompyuter protsessorining chastotasini oshirish uchun",
+        "Ochiq yoki umumiy tarmoq ustidan himoyalangan, shifrlangan virtual xususiy ulanish yaratish uchun",
+        "Fayllarni PDF formatiga o‘tkazish uchun",
+        "Brauzer keshini tozalash uchun"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Lokal tarmoq (LAN) ning global tarmoq (WAN) dan asosiy farqi nima?",
+      "options": [
+        "LAN faqat simsiz ishlaydi, WAN faqat simli",
+        "LAN da IP-manzil ishlatilmaydi",
+        "LAN cheklangan hududda (bino, ofis), WAN esa keng geografik hududda (shaharlar, davlatlararo) tarmoqlarni birlashtiradi",
+        "WAN faqat bitta kompyuterdan iborat bo‘ladi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Tarmoqlararo ekran (Firewall) ning asosiy vazifasi nimadan iborat?",
+      "options": [
+        "Monitor yorqinligini sozlash",
+        "Qattiq diskni defragmentatsiya qilish",
+        "Hujjatlarni avtomatik tarjima qilish",
+        "Belgilangan xavfsizlik qoidalari asosida kiruvchi va chiquvchi tarmoq trafikini nazorat qilish va filtrlash"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Bulutli hisoblashning (Cloud Computing) SaaS (Software as a Service) modeli nimani anglatadi?",
+      "options": [
+        "Foydalanuvchiga tayyor dasturiy ta’minotni internet orqali xizmat sifatida taqdim etish (masalan, veb-pochta, onlayn hujjat muharrirlari)",
+        "Faqat jismoniy server ijarasini berish",
+        "Kompyuter ehtiyot qismlarini yetkazib berish",
+        "Internet provayderining kabel yotqizish xizmatini"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Bulutli texnologiyalarda IaaS (Infrastructure as a Service) modeli foydalanuvchiga nimani taqdim etadi?",
+      "options": [
+        "Faqat tayyor elektron pochta xizmatini",
+        "Operatsion tizimni qog‘oz diskda yetkazishni",
+        "Faqat grafik dizayn shablonlarini",
+        "Virtual serverlar, saqlash xotirasi va tarmoq resurslari kabi hisoblash infratuzilmasini"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Veb-brauzerda «Cookie» fayllari nima uchun xizmat qiladi?",
+      "options": [
+        "Kompyuterni elektr tokidan himoyalash uchun",
+        "Internet tezligini ikki barobar oshirish uchun",
+        "Foydalanuvchining saytdagi sessiyasi, sozlamalari va avtorizatsiya holati haqidagi kichik ma’lumotlarni saqlash uchun",
+        "Qattiq diskdagi barcha fayllarni shifrlash uchun"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Elektron pochtada «Bcc» (Hidden Copy / Скрытая копия) maydonining vazifasi nima?",
+      "options": [
+        "Xatni yuborishni bekor qilish",
+        "Xatga faqat rasm biriktirish",
+        "Xatni eng tez yetkazish",
+        "Qabul qiluvchilar bir-birining elektron pochta manzilini ko‘rmasdan xat nusxasini yuborish"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Axborot xavfsizligida «fishing» (phishing) hujumi deganda nima tushuniladi?",
+      "options": [
+        "Ishonchli tashkilot nomidan soxta xat yoki sayt orqali foydalanuvchini aldab, parol, karta raqami yoki maxfiy ma’lumotlarni qo‘lga kiritish",
+        "Serverlarga haddan tashqari ko‘p so‘rov yuborib ularni ishdan chiqarish",
+        "Kompyuter protsessorini sovutish tizimini buzish",
+        "Qonuniy dasturlarni rasmiy do‘kondan yuklab olish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Ijtimoiy muhandislik» (Social Engineering) kiberhujumlarining asosiy quroli nima?",
+      "options": [
+        "Faqat kuchli server kompyuterlar",
+        "Inson psixologiyasi, ishonuvchanligi, shoshilinchlik yoki qo‘rquv hissiyotlaridan foydalanib maxfiy ma’lumot olish",
+        "Tarmoq kabellarini jismonan kesish",
+        "Operatsion tizimning rasmiy yangilanishlari"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Ransomware» (tovlamachi-shifrlovchi dastur) qanday zarar yetkazadi?",
+      "options": [
+        "Kompyuter ekranining rangini o‘zgartiradi",
+        "Brauzerning bosh sahifasini almashtiradi",
+        "Foydalanuvchi fayllarini shifrlab qo‘yadi va ularni ochish uchun to‘lov (tovon) talab qiladi",
+        "Printerga bo‘sh qog‘ozlarni chiqaradi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«DDoS-hujum» (Distributed Denial of Service) ning asosiy maqsadi nima?",
+      "options": [
+        "Sayt dizaynini yaxshilash",
+        "Foydalanuvchilar uchun yangi parollar yaratish",
+        "Ma’lumotlar bazasining zaxira nusxasini olish",
+        "Ko‘plab qurilmalardan bir vaqtda ulkan hajmda so‘rov yuborib, server yoki veb-xizmatni ishdan chiqarish (xizmat ko‘rsatishni rad etish)"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Kuchli va xavfsiz parol yaratish (parol gigiyenasi) bo‘yicha qaysi tavsiya to‘g‘ri?",
+      "options": [
+        "Kamida 12 ta belgidan iborat bo‘lishi, katta-kichik harflar, raqamlar va maxsus belgilarni o‘z ichiga olishi hamda har bir xizmat uchun alohida bo‘lishi",
+        "Tug‘ilgan sana yoki «123456» dan foydalanish",
+        "Barcha ishchi va shaxsiy akkauntlar uchun bitta qulay parol qo‘yish",
+        "Parolni stiker qog‘ozga yozib, monitor chetiga yopishtirib qo‘yish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ko‘p faktorli autentifikatsiya (2FA / MFA) ning oddiy paroldan ustunligi nimada?",
+      "options": [
+        "Parol kiritishni umuman bekor qiladi",
+        "Parol oshkor bo‘lgan taqdirda ham, qo‘shimcha tasdiqlash omili (SMS-kod, autentifikator ilovasi, biometriya) orqali akkauntni himoyalaydi",
+        "Internet trafiki xarajatini kamaytiradi",
+        "Kompyuter xotirasini ikki barobar oshiradi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Ma’lumotlarni zaxira nusxalashda (Backup) keng qo‘llaniladigan «3-2-1 qoidasi» nimani anglatadi?",
+      "options": [
+        "Kuniga 3 marta, haftasiga 2 marta, oyiga 1 marta parolni o‘zgartirish",
+        "3 ta antivirus, 2 ta brauzer, 1 ta kompyuter ishlatish",
+        "Ma’lumotlarning kamida 3 ta nusxasini, 2 xil turdagi tashuvchida saqlash va 1 ta nusxasini alohida (ofisdan tashqari) joyda saqlash",
+        "3 gigabayt xotira, 2 gigagers protsessor, 1 ta monitor bo‘lishi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Troyan» (Trojan horse) zararli dasturining asosiy xususiyati qaysi?",
+      "options": [
+        "Faqat qog‘oz hujjatlarni buzadi",
+        "O‘z-o‘zidan tarmoq kabelini uzadi",
+        "Faqat operatsion tizimni tezlashtiradi",
+        "Foydali yoki qonuniy dastur niqobi ostida tizimga kirib, yashirin zararli harakatlarni bajaradi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat xizmatchisi ish joyidagi kompyuterga notanish USB-fleshkani ulashdan oldin qanday yo‘l tutishi lozim?",
+      "options": [
+        "Tashkilotning axborot xavfsizligi siyosatiga amal qilib, ruxsat etilgan antivirus bilan tekshirish yoki noma’lum tashuvchini ulamaslik",
+        "Darhol ichidagi barcha `.exe` fayllarni ishga tushirish",
+        "Antivirusni vaqtincha o‘chirib qo‘yish",
+        "Fayllarni to‘g‘ridan-to‘g‘ri umumiy tarmoq serveriga nusxalash"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Kafedagi yoki aeroportdagi himoyalanmagan (ochiq) Wi-Fi tarmog‘idan foydalanganda xizmat ma’lumotlari bilan ishlash qanday xavf tug‘diradi?",
+      "options": [
+        "Kompyuter batareyasi tez tugamaydi",
+        "Yovuz niyatli shaxslar «o‘rtadagi odam» (MitM) hujumi orqali shifrlanmagan trafik va ma’lumotlarni tutib olishi mumkin",
+        "Qattiq disk hajmi kamayadi",
+        "Klaviatura tugmalari ishlamay qoladi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Dasturiy ta’minot va operatsion tizim yangilanishlarini (Updates / Patches) o‘z vaqtida o‘rnatish nima uchun muhim?",
+      "options": [
+        "Faqat ish stoli fon rasmini o‘zgartirish uchun",
+        "Kompyuterning elektr sarfini oshirish uchun",
+        "Dasturlarda aniqlangan xavfsizlik zaifliklarini (bo‘shliqlarini) yopish va kiberhujumlardan himoyalanish uchun",
+        "Eski hujjatlarni avtomatik o‘chirish uchun"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Elektron pochtangizga bank yoki davlat idorasi nomidan «Akkauntingiz bloklanmoqda, zudlik bilan quyidagi havolaga kirib parolingizni tasdiqlang» mazmunida shubhali xat kelsa, nima qilish kerak?",
+      "options": [
+        "Tezda havolaga o‘tib parol va karta ma’lumotlarini kiritish",
+        "Xatni barcha hamkasblarga tarqatish",
+        "Yuboruvchiga javob xatida shaxsiy pasport rasmini yuborish",
+        "Havolaga kirmaslik, yuboruvchining rasmiy manzilini tekshirish, rasmiy sayt yoki call-markaz orqali aniqlashtirish va axborot xavfsizligi bo‘limiga xabar berish"
+      ],
+      "answer": "D"
+    }
+  ]
+}

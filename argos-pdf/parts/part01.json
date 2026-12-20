@@ -1,0 +1,1005 @@
+{
+  "moduleTitle": "1-bo‘lim. O‘zbekiston Respublikasi Konstitutsiyasi (I qism: Asosiy prinsiplar, inson huquq va erkinliklari, jamiyat va shaxs)",
+  "questions": [
+    {
+      "q": "Yangi tahrirdagi O‘zbekiston Respublikasi Konstitutsiyasi qachon umumxalq referendumi asosida qabul qilingan?",
+      "options": [
+        "2023-yil 30-aprelda",
+        "2023-yil 1-mayda",
+        "2022-yil 8-dekabrda",
+        "2023-yil 1-sentabrda"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Yangi tahrirdagi O‘zbekiston Respublikasi Konstitutsiyasi qachondan kuchga kirgan?",
+      "options": [
+        "2023-yil 30-apreldan",
+        "2023-yil 1-maydan",
+        "2023-yil 1-iyundan",
+        "2024-yil 1-yanvardan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Yangi tahrirdagi O‘zbekiston Respublikasi Konstitutsiyasi nechta bo‘lim, bob va moddadan iborat?",
+      "options": [
+        "6 ta bo‘lim, 26 ta bob, 128 ta modda",
+        "5 ta bo‘lim, 25 ta bob, 150 ta modda",
+        "6 ta bo‘lim, 27 ta bob, 155 ta modda",
+        "7 ta bo‘lim, 28 ta bob, 155 ta modda"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Konstitutsiyaning 1-moddasiga ko‘ra, O‘zbekiston boshqaruvning qanday shakliga ega davlat hisoblanadi?",
+      "options": [
+        "Parlamentar monarxiya shakliga ega davlat",
+        "Federativ respublika shakliga ega davlat",
+        "Konfederativ ittifoq shakliga ega davlat",
+        "Respublika shakliga ega suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "2023-yilgi yangi tahrirdagi Konstitutsiyaning 1-moddasiga O‘zbekiston davlatining qaysi yangi konstitutsiyaviy xususiyatlari kiritildi?",
+      "options": [
+        "Huquqiy, ijtimoiy va dunyoviy davlat",
+        "Unitariy, neytral va demokratik davlat",
+        "Parlamentar, agrar va suveren davlat",
+        "Prezidentlik, federal va ijtimoiy davlat"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Konstitutsiyaning 2-moddasiga ko‘ra, davlat organlari va mansabdor shaxslar kimning oldida mas’uldirlar?",
+      "options": [
+        "Faqat Oliy Majlis oldida",
+        "Jamiyat va fuqarolar oldida",
+        "Faqat yuqori turuvchi organlar oldida",
+        "Siyosiy partiyalar oldida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining davlat chegarasi va hududi Konstitutsiyaga muvofiq qanday maqomga ega?",
+      "options": [
+        "Viloyatlararo kelishuv asosida o‘zgartirilishi mumkin",
+        "Ma’muriy qaror bilan bo‘linishi mumkin",
+        "Daxlsiz va bo‘linmasdir",
+        "Xalqaro tashkilotlar nazoratidadir"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Konstitutsiyaning 4-moddasiga ko‘ra, O‘zbekiston Respublikasining davlat tili va boshqa millatlarning tillariga munosabat qanday belgilangan?",
+      "options": [
+        "Faqat davlat tilida ta’lim olish kafolatlanadi",
+        "Davlat tili o‘zbek tili bo‘lib, qolgan tillar faqat maishiy doirada qo‘llanadi",
+        "Mamlakatda ikkita davlat tili amal qiladi",
+        "Davlat tili o‘zbek tili bo‘lib, barcha millat va elatlarning tillari, urf-odatlari hamda an’analari hurmat qilinishi ta’minlanadi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining qonun bilan tasdiqlanadigan davlat ramzlari qaysilar?",
+      "options": [
+        "Bayrog‘i, gerbi va madhiyasi",
+        "Bayrog‘i, muhr va milliy valyutasi",
+        "Gerbi, pasporti va madhiyasi",
+        "Madhiyasi, poytaxti va bayrog‘i"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining davlat ramzlari kimning himoyasidadir?",
+      "options": [
+        "Mahalliy hokimiyat organlarining himoyasida",
+        "Davlat himoyasidadir",
+        "Jamoat birlashmalarining himoyasida",
+        "Xalqaro tashkilotlar himoyasida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasida davlat hokimiyatining birdan-bir manbai nima?",
+      "options": [
+        "Oliy Majlis",
+        "Prezident",
+        "Xalq",
+        "Konstitutsiyaviy sud"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Konstitutsiyasida nazarda tutilmagan tartibda davlat hokimiyati vakolatlarini o‘zlashtirish qanday baholanadi?",
+      "options": [
+        "Ma’muriy huquqbuzarlik hisoblanadi",
+        "Intizomiy javobgarlikka sabab bo‘ladi",
+        "Fuqarolik-huquqiy nizo sifatida ko‘riladi",
+        "Konstitutsiyaga qarshi og‘ir jinoyat sifatida javobgarlikka sabab bo‘ladi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Konstitutsiyaning 8-moddasiga ko‘ra, O‘zbekiston xalqini kimlar tashkil etadi?",
+      "options": [
+        "Millatidan qat’i nazar, O‘zbekiston Respublikasining fuqarolari",
+        "O‘zbekistonda doimiy yashovchi barcha shaxslar va chet el fuqarolari",
+        "Faqat O‘zbekiston hududida tug‘ilgan shaxslar",
+        "Faqat saylov yoshiga yetgan fuqarolar"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Jamiyat va davlat hayotining eng muhim masalalari xalq muhokamasiga taqdim etilib, umumiy ovozga qo‘yilishi nima deb ataladi?",
+      "options": [
+        "Saylov",
+        "Referendum",
+        "Plenum",
+        "Sessiya"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston xalqi nomidan faqat kim ish olib borishi mumkin?",
+      "options": [
+        "Vazirlar Mahkamasi va mahalliy kengashlar",
+        "Sud hokimiyati va prokuratura organlari",
+        "Xalq saylagan Respublika Oliy Majlisi va Prezidenti",
+        "Siyosiy partiyalar va kasaba uyushmalari"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi davlat hokimiyatining tizimi qaysi prinsipga asoslanadi?",
+      "options": [
+        "Hokimiyatning markazlashuvi va yagona bo‘ysunuv prinsipiga",
+        "Hokimiyatning hududiy avtonomiyalar o‘rtasida taqsimlanish prinsipiga",
+        "Hokimiyatning ijro organlari ustunligi prinsipiga",
+        "Hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi prinsipiga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasida davlat mafkurasi masalasi Konstitutsiyada qanday belgilangan?",
+      "options": [
+        "Hech qaysi mafkura davlat mafkurasi sifatida o‘rnatilishi mumkin emas",
+        "Parlament ko‘pchilik ovozi bilan davlat mafkurasi tasdiqlanadi",
+        "Davlat mafkurasi milliy g‘oya asosida qonun bilan o‘rnatiladi",
+        "Har besh yilda yangi davlat mafkurasi qabul qilinadi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Konstitutsiyaning 13-moddasiga ko‘ra, O‘zbekiston Respublikasida oliy qadriyat nima hisoblanadi?",
+      "options": [
+        "Davlat suvereniteti va hududiy yaxlitlik",
+        "Inson, uning hayoti, erkinligi, sha’ni, qadr-qimmati va boshqa ajralmas huquqlari",
+        "Iqtisodiy barqarorlik va bozor munosabatlari",
+        "Davlat hokimiyati organlarining nufuzi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Konstitutsiyaning 14-moddasiga binoan davlat o‘z faoliyatini inson farovonligini va jamiyatning barqaror rivojlanishini ta’minlash maqsadida qaysi prinsiplar asosida amalga oshiradi?",
+      "options": [
+        "Markazlashuv, hisobdorlik va iqtisodiy samaradorlik prinsiplari asosida",
+        "Oshkoralik, raqobat va tijorat siri prinsiplari asosida",
+        "Qonuniylik, ijtimoiy adolat va birdamlik prinsiplari asosida",
+        "Hududiy muxtoriyat, tenglik va tejamkorlik prinsiplari asosida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Konstitutsiyasining yuridik kuchi va amal qilish tartibi haqida qaysi qoida to‘g‘ri?",
+      "options": [
+        "Konstitutsiya faqat quyi normativ hujjatlar qabul qilingandan keyin amal qiladi",
+        "Konstitutsiya faqat davlat organlari faoliyatiga nisbatan tatbiq etiladi",
+        "Konstitutsiyaning normalari sud qarori bilangina to‘g‘ridan-to‘g‘ri qo‘llaniladi",
+        "Konstitutsiya mamlakatning butun hududida oliy yuridik kuchga ega, to‘g‘ridan-to‘g‘ri amal qiladi va yagona huquqiy makonning asosini tashkil etadi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Agar O‘zbekiston Respublikasining xalqaro shartnomasida O‘zbekiston Respublikasining qonunida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, qaysi qoidalar qo‘llaniladi?",
+      "options": [
+        "O‘zbekiston Respublikasining xalqaro shartnomasi qoidalari qo‘llaniladi",
+        "Har doim milliy qonun qoidalari ustuvor bo‘ladi",
+        "Qaysi hujjat keyinroq qabul qilingan bo‘lsa, o‘sha qo‘llaniladi",
+        "Masala Konstitutsiyaviy sud tomonidan hal etilguncha ijro to‘xtatiladi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining tashqi siyosati qaysi prinsiplarga asoslanadi?",
+      "options": [
+        "Harbiy-siyosiy bloklarga qo‘shilish va mintaqaviy ustunlik prinsiplariga",
+        "Davlatlarning suveren tengligi, kuch ishlatmaslik, chegaralarning buzilmasligi, nizolarni tinch yo‘l bilan hal etish va boshqa davlatlarning ichki ishlariga aralashmaslik prinsiplariga",
+        "Boshqa davlatlar bilan faqat ikki tomonlama iqtisodiy bitimlar tuzish prinsipiga",
+        "Xalqaro tashkilotlar qarorlarini ichki qonunlardan ustun qo‘ymaslik prinsipiga"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Konstitutsiyaga ko‘ra, inson huquq va erkinliklari har kimga qachondan boshlab tegishli bo‘ladi?",
+      "options": [
+        "Voyaga yetganidan boshlab",
+        "Fuqarolik pasportini olganidan boshlab",
+        "Tug‘ilganidan boshlab",
+        "Muomala layoqatiga ega bo‘lganidan boshlab"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Fuqarolarga beriladigan imtiyozlar qanday talablarga javob berishi shart?",
+      "options": [
+        "Vazirlar Mahkamasi qarori bilan belgilanishi va doimiy bo‘lishi shart",
+        "Mahalliy hokimliklar qarori bilan belgilanishi shart",
+        "Faqat soliq imtiyozlari ko‘rinishida bo‘lishi shart",
+        "Faqat qonunga muvofiq belgilanadi va ijtimoiy adolat prinsiplariga mos bo‘lishi shart"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Inson bilan davlat organlarining o‘zaro munosabatlarida yuzaga keladigan qonunchilikdagi bartaraf etib bo‘lmaydigan barcha ziddiyatlar va noaniqliklar kimning foydasiga talqin etiladi?",
+      "options": [
+        "Inson foydasiga",
+        "Davlat organi foydasiga",
+        "Prokuratura organlari foydasiga",
+        "Byudjet manfaatlari foydasiga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat organlari tomonidan insonga nisbatan qo‘llaniladigan huquqiy ta’sir choralari qaysi prinsipga asoslanishi kerak?",
+      "options": [
+        "Maksimal jazolash prinsipiga",
+        "Mutanosiblik prinsipiga",
+        "Yopiq muhokama prinsipiga",
+        "Ma’muriy ixtiyoriylik prinsipiga"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Insonning huquq va erkinliklari qanday asosda va qaysi maqsadlarda cheklanishi mumkin?",
+      "options": [
+        "Idoraviy buyruq asosida iqtisodiy tejamkorlik maqsadida",
+        "Mahalliy kengash qarori bilan har qanday vaziyatda",
+        "Faqat qonunga muvofiq hamda konstitutsiyaviy tuzum, aholi sog‘lig‘i, ijtimoiy axloq, boshqa shaxslarning huquqlari, jamoat xavfsizligi va tartibini himoya qilish maqsadida zarur bo‘lgan doirada",
+        "Faqat Prezident farmoni asosida muddatsiz tartibda"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Hech kimga uning roziligisiz qanday majburiyat yuklatilishi mumkin emas?",
+      "options": [
+        "Jamoat birlashmalariga a’zo bo‘lishdan tashqari barcha majburiyatlar",
+        "Soliq to‘lash majburiyati",
+        "Harbiy xizmatni o‘tash majburiyati",
+        "Qonunchilikda belgilanmagan majburiyat"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasida fuqarolik tizimi qanday asosda tashkil etilgan?",
+      "options": [
+        "Butun hududida yagona fuqarolik o‘rnatiladi va u qanday asoslarda ega bo‘linganidan qat’i nazar, hamma uchun tengdir",
+        "Viloyatlar va Toshkent shahri uchun alohida fuqarolik belgilanadi",
+        "Tug‘ilish bo‘yicha olingan fuqarolik keyin olingan fuqarolikdan ustun turadi",
+        "Xorijiy davlat fuqaroligi bilan teng huquqli hisoblanadi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Qoraqalpog‘iston Respublikasining fuqarosi O‘zbekiston Respublikasi fuqaroligiga nisbatan qanday maqomga ega?",
+      "options": [
+        "Alohida ariza berganidan keyingina O‘zbekiston fuqaroligini oladi",
+        "Ayni vaqtda O‘zbekiston Respublikasining fuqarosi hisoblanadi",
+        "Faqat Qoraqalpog‘iston hududida fuqarolik huquqlaridan foydalanadi",
+        "Ikki fuqarolikka ega shaxs deb e’tirof etiladi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi fuqarosini O‘zbekistondan tashqariga majburiy chiqarib yuborish yoki boshqa davlatga berib yuborish (ekstraditsiya) masalasi Konstitutsiyada qanday hal etilgan?",
+      "options": [
+        "Faqat og‘ir jinoyat sodir etgan hollarda mumkin",
+        "Vazirlar Mahkamasi qarori bilan amalga oshiriladi",
+        "O‘zbekiston Respublikasi fuqarosi O‘zbekistondan tashqariga majburiy chiqarib yuborilishi yoki boshqa davlatga berib yuborilishi mumkin emas",
+        "Ikki tomonlama shartnoma mavjud bo‘lsa, har qanday holda mumkin"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat xorijda yashayotgan vatandoshlarga nisbatan Konstitutsiyaga ko‘ra qanday g‘amxo‘rlik ko‘rsatadi?",
+      "options": [
+        "Ularni majburiy tartibda mamlakatga qaytarish choralarini ko‘radi",
+        "Ularga faqat saylov kunlari konsullik xizmati ko‘rsatadi",
+        "Ularning xorijdagi mulkini davlat ro‘yxatidan o‘tkazadi",
+        "Xalqaro huquq normalariga muvofiq ular bilan aloqalarni saqlab qolish hamda rivojlantirish to‘g‘risida g‘amxo‘rlik qiladi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi hududidagi chet el fuqarolarining va fuqaroligi bo‘lmagan shaxslarning huquq va erkinliklari nimaga muvofiq ta’minlanadi?",
+      "options": [
+        "Xalqaro huquq normalariga muvofiq",
+        "Faqat ular kelgan davlat qonunchiligiga muvofiq",
+        "Mahalliy hokimliklar nizomlariga muvofiq",
+        "Boshpanaga oid ichki idoraviy yo‘riqnomalarga muvofiq"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Konstitutsiyaning 25-moddasiga binoan O‘zbekiston Respublikasida qaysi jazo turi qat’iyan taqiqlanadi?",
+      "options": [
+        "Umrbod ozodlikdan mahrum qilish jazosi",
+        "O‘lim jazosi",
+        "Mol-mulkni musodara qilish jazosi",
+        "Majburiy jamoat ishlari jazosi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Inson sha’ni va qadr-qimmati daxlsizligi doirasida hech kimda uning roziligisiz nimalar o‘tkazilishi mumkin emas?",
+      "options": [
+        "Profilaktik suhbatlar va hujjat tekshiruvlari",
+        "Mehnat faoliyatini attestatsiyadan o‘tkazish",
+        "Tibbiy va ilmiy tajribalar",
+        "Soliq tekshiruvlari va inventarizatsiya"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qiynoqlar, zo‘ravonlik va shafqatsiz muomala masalasi Konstitutsiyada qanday mustahkamlangan?",
+      "options": [
+        "Alohida tergov zarurati bo‘lganda istisno qilinishi mumkin",
+        "Faqat harbiy holat davrida qo‘llanilishiga yo‘l qo‘yiladi",
+        "Prokuror ruxsati bilan cheklangan shaklda qo‘llaniladi",
+        "Hech kim qiynoqqa solinishi, zo‘ravonlikka, boshqa shafqatsiz, g‘ayriinsoniy yoki inson qadr-qimmatini kamsituvchi muomalaga yoxud jazoga duchor etilishi mumkin emas"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Yangi tahrirdagi Konstitutsiyaning 27-moddasiga ko‘ra, shaxs sudning qarorisiz ko‘pi bilan necha soatdan ortiq ushlab turilishi mumkin emas?",
+      "options": [
+        "48 soatdan ortiq",
+        "72 soatdan ortiq",
+        "24 soatdan ortiq",
+        "96 soatdan ortiq"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Shaxsni ushlash chog‘ida unga tushunarli tilda nimalar tushuntirilishi shart?",
+      "options": [
+        "Faqat tergovchining ism-sharifi va ish joyi",
+        "Uning huquqlari va ushlab turilishi asoslari",
+        "Faqat jazo muddatining eng kam miqdori",
+        "Sud majlisining aniq sanasi va vaqti"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Hibsga olishga, qamoqqa olishga va qamoqda saqlashga Konstitutsiyaga muvofiq faqat kimning qaroriga ko‘ra yo‘l qo‘yiladi?",
+      "options": [
+        "Prokurorning qaroriga ko‘ra",
+        "Ichki ishlar bo‘limi boshlig‘ining qaroriga ko‘ra",
+        "Sudning qaroriga ko‘ra",
+        "Tergovchining qaroriga ko‘ra"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Aybsizlik prezumpsiyasiga ko‘ra, jinoyat sodir etganlikda ayblanayotgan shaxs qachon aybdor deb hisoblanadi?",
+      "options": [
+        "Gumon qilinuvchi sifatida ushlangan paytdan boshlab",
+        "Tergov organi ayblov xulosasini tasdiqlagan paytdan boshlab",
+        "Shaxs aybini tan olgan bayonot yozgan paytdan boshlab",
+        "Uning aybi qonunda nazarda tutilgan tartibda oshkora sud muhokamasi yo‘li bilan isbotlanmaguncha va sudning qonuniy kuchga kirgan hukmi bilan aniqlanmaguncha aybsiz deb hisoblanadi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Aybdorlikka oid barcha shubhalarni bartaraf etish imkoniyatlari tugagan bo‘lsa, ular kimning foydasiga hal qilinishi kerak?",
+      "options": [
+        "Gumon qilinuvchining, ayblanuvchining, sudlanuvchining yoki mahkumning foydasiga",
+        "Ayblov tomoni va tergov organining foydasiga",
+        "Ekspertiza muassasasining foydasiga",
+        "Jabrlanuvchining moddiy talablari foydasiga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi o‘zining aybsizligini isbotlashi shartmi?",
+      "options": [
+        "Ha, aybsizligini isbotlash majburiyati ayblanuvchiga yuklanadi",
+        "Yo‘q, u o‘zining aybsizligini isbotlashi shart emas va istalgan vaqtda sukut saqlash huquqidan foydalanishi mumkin",
+        "Faqat og‘ir jinoyatlar bo‘yicha isbotlashi shart",
+        "Faqat birinchi sud majlisida isbotlashi shart"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Agar shaxsning o‘z aybini tan olganligi unga qarshi yagona dalil bo‘lsa, Konstitutsiyaning 28-moddasiga ko‘ra qanday oqibat kelib chiqadi?",
+      "options": [
+        "Jazo muddati ikki baravarga qisqartiriladi",
+        "U shartli ravishda aybdor deb topiladi",
+        "U aybdor deb topilishi yoki jazoga tortilishi mumkin emas",
+        "Ish qayta tergovsiz darhol sud hukmiga o‘tkaziladi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Shaxsning sudlanganligi va bundan kelib chiqadigan huquqiy oqibatlar kimlarning huquqlarini cheklash uchun asos bo‘lishi mumkin emas?",
+      "options": [
+        "Faqat voyaga yetmagan farzandlarining",
+        "Faqat ish beruvchining",
+        "Faqat sudlangan shaxsning o‘zining",
+        "Uning qarindoshlarining huquqlarini"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Guvohlik berish masalasida Konstitutsiya fuqarolarga qanday kafolat beradi?",
+      "options": [
+        "Hech kim o‘ziga va yaqin qarindoshlariga qarshi guvohlik berishga majbur emas",
+        "Faqat ota-onaga qarshi guvohlik berishdan bosh tortish mumkin",
+        "Guvohlik berishdan bosh tortish faqat sud majlisida taqiqlanadi",
+        "Har bir shaxs barcha qarindoshlari yuzasidan guvohlik berishga majbur"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Jinoyat protsessida shaxs qaysi paytdan e’tiboran o‘z tanloviga ko‘ra advokat yordamidan foydalanish huquqiga ega?",
+      "options": [
+        "Faqat ayblov e’lon qilingandan uch kun o‘tgach",
+        "Jinoyat protsessining har qanday bosqichida, shaxs ushlanganida esa uning harakatlanish erkinligi huquqi amalda cheklangan paytdan e’tiboran",
+        "Faqat birinchi instansiya sudi boshlangandan keyin",
+        "Faqat prokuror ruxsat bergan paytdan e’tiboran"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Qonunda nazarda tutilgan hollarda malakali yuridik yordam kimning hisobidan ko‘rsatiladi?",
+      "options": [
+        "Advokatlar palatasining shaxsiy jamg‘armasi hisobidan",
+        "Mahalla fuqarolar yig‘ini hisobidan",
+        "Davlat hisobidan",
+        "Ish beruvchi tashkilot hisobidan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Har kim o‘z shaxsiga doir ma’lumotlar bo‘yicha qanday konstitutsiyaviy huquqqa ega?",
+      "options": [
+        "Faqat pasport ma’lumotlarini o‘zgartirish huquqiga ega",
+        "Barcha shaxsiy ma’lumotlarni ommaviy axborot vositalarida chop etishni talab qilish huquqiga ega",
+        "Shaxsiy ma’lumotlar faqat vafotidan keyin yo‘q qilinishini talab qilish huquqiga ega",
+        "Shaxsiga doir noto‘g‘ri ma’lumotlarni tuzatishni, o‘zi to‘g‘risida qonunga xilof yo‘l bilan to‘plangan yoki huquqiy asoslarga ega bo‘lmay qolgan ma’lumotlarni yo‘q qilishni talab qilish huquqiga ega"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Yozishmalar, telefon orqali so‘zlashuvlar, pochta, elektron va boshqa xabarlar sir saqlanishi huquqini cheklashga qanday holda yo‘l qo‘yiladi?",
+      "options": [
+        "Faqat qonunga muvofiq va sudning qaroriga asosan",
+        "Operativ-qidiruv bo‘limi boshlig‘ining og‘zaki topshirig‘i bilan",
+        "Aloqa operatorining ichki tartibi asosida",
+        "Ish beruvchining talabi bilan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Hech kimning turar joyiga qonunda nazarda tutilgan hollardan va tartibdan tashqari kirish, tintuv o‘tkazish yoki ko‘zdan kechirish mumkin emasligi qaysi huquqning mazmunini tashkil etadi?",
+      "options": [
+        "Mehnat erkinligi huquqi",
+        "Uy-joy daxlsizligi huquqi",
+        "Siyosiy faoliyat huquqi",
+        "Ta’lim olish huquqi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Harakatlanish erkinligi doirasida O‘zbekiston Respublikasi hududida qonuniy asoslarda bo‘lib turgan har bir shaxs qanday huquqqa ega?",
+      "options": [
+        "Faqat doimiy ro‘yxatga olingan tuman doirasida yashash huquqiga",
+        "Chet elga chiqish uchun har safar sud ruxsatini olish huquqiga",
+        "Respublika bo‘ylab erkin harakatlanish, turar va yashash joyini tanlash, O‘zbekistondan tashqariga chiqish hamda O‘zbekiston fuqarosining moneliksiz qaytib kelish huquqiga",
+        "Faqat mehnat shartnomasi bo‘lgan hududga ko‘chib o‘tish huquqiga"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Internet jahon axborot tarmog‘idan foydalanish masalasi yangi tahrirdagi Konstitutsiyada qanday aks ettirilgan?",
+      "options": [
+        "Internetdan foydalanish faqat davlat tashkilotlari xodimlari uchun kafolatlanadi",
+        "Internet tarmog‘iga ulanish barcha uchun majburiy burch deb belgilangan",
+        "Internet faoliyati faqat xususiy operatorlar zimmasiga yuklatilgan",
+        "Davlat Internet jahon axborot tarmog‘idan foydalanishni ta’minlash uchun shart-sharoitlar yaratadi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Vijdon erkinligi prinsipiga ko‘ra, O‘zbekistonda diniy qarashlarni majburan singdirishga munosabat qanday?",
+      "options": [
+        "Diniy qarashlarni majburan singdirishga yo‘l qo‘yilmaydi",
+        "Mahalliy hokimlik roziligi bilan ruxsat etiladi",
+        "Faqat ta’lim muassasalarida tatbiq etilishi mumkin",
+        "Qonunda tartibga solinmagan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat organlari, tashkilotlar va mansabdor shaxslar har kimga qanday materiallar bilan tanishish imkoniyatini yaratib berishga majbur?",
+      "options": [
+        "Boshqa fuqarolarning shaxsiy yozishmalari bilan",
+        "O‘zining huquq va erkinliklariga daxldor hujjatlar, qarorlar va boshqa materiallar bilan",
+        "Davlat sirini tashkil etuvchi maxfiy arxivlar bilan",
+        "Sudyalarning maslahatxona yozuvlari bilan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi fuqarolarining jamiyat va davlat ishlarini boshqarishda ishtirok etish shakllari qaysilar?",
+      "options": [
+        "Faqat siyosiy partiyalar orqali",
+        "Faqat umumxalq referendumi orqali",
+        "Bevosita hamda o‘z vakillari orqali",
+        "Faqat davlat xizmatiga kirish orqali"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi fuqarolari davlat xizmatiga kirishda qanday huquqqa ega?",
+      "options": [
+        "Faqat poytaxt aholisi ustuvor huquqqa ega",
+        "Ijtimoiy kelib chiqishiga qarab imtiyozli huquqqa ega",
+        "Faqat yuridik ma’lumotga ega shaxslar huquqqa ega",
+        "Teng huquqqa ega"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Fuqarolar o‘z ijtimoiy faolliklarini qonunga muvofiq qanday shakllarda amalga oshirish huquqiga ega?",
+      "options": [
+        "Mitinglar, yig‘ilishlar va namoyishlar o‘tkazish orqali",
+        "Davlat binolarini ruxsatsiz egallash orqali",
+        "Transport yo‘llarini to‘sib qo‘yish orqali",
+        "Majburiy ish tashlashga undash orqali"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Hokimiyat organlari mitinglar, yig‘ilishlar va namoyishlar o‘tkazishni faqat qanday nuqtai nazardan to‘xtatish yoki taqiqlash huquqiga ega?",
+      "options": [
+        "Siyosiy maqsadga muvofiqlik nuqtai nazaridan",
+        "Xavfsizlik nuqtai nazaridan",
+        "Iqtisodiy zarar nuqtai nazaridan",
+        "Mahalliy budjet taqchilligi nuqtai nazaridan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Siyosiy partiyalarga, kasaba uyushmalariga va boshqa jamoat birlashmalariga uyushish huquqi kimlarga tegishli?",
+      "options": [
+        "Barcha xorijiy sayyohlarga",
+        "Faqat davlat xizmatchilariga",
+        "O‘zbekiston Respublikasi fuqarolariga",
+        "Faqat xususiy tadbirkorlarga"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat organlariga, fuqarolarning o‘zini o‘zi boshqarish organlariga, mansabdor shaxslarga yoki xalq vakillariga murojaat qilish huquqi qanday shakllarda amalga oshiriladi?",
+      "options": [
+        "Faqat elektron pochta orqali yakka tartibda",
+        "Faqat advokat ishtirokida yozma shaklda",
+        "Faqat ommaviy axborot vositalari orqali",
+        "Bevosita o‘zi yoki boshqalar bilan birgalikda arizalar, takliflar va shikoyatlar bilan murojaat qilish orqali"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Fuqarolarning arizalari, takliflari va shikoyatlari qanday tartibda ko‘rib chiqilishi shart?",
+      "options": [
+        "Qonunda belgilangan tartibda va muddatlarda",
+        "Mansabdor shaxsning xohishiga ko‘ra belgilangan muddatda",
+        "Faqat yil yakunida umumlashtirilgan holda",
+        "Har bir murojaat bo‘yicha sud majlisi o‘tkazilgan holda"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Har kimning mulkdor bo‘lish huquqi doirasida qonun bilan nimalar kafolatlanadi?",
+      "options": [
+        "Soliq to‘lashdan umrbod ozod qilish",
+        "Bank operatsiyalarining, omonatlarning va hisobvaraqlarning siri, shuningdek meros huquqi",
+        "Barcha mol-mulkni davlat hisobidan sug‘urtalash",
+        "Xorijiy valyutani cheklovsiz emissiya qilish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Mehnatga haq to‘lashning eng kam miqdori nimani hisobga olgan holda belgilanishi shart?",
+      "options": [
+        "Korxonaning bir oylik sof foydasini",
+        "Faqat hududiy o‘rtacha ish haqini",
+        "Insonning munosib turmush darajasini ta’minlash zaruratini",
+        "Xorijiy davlatlardagi soliq stavkalarini"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Ayollarni homiladorligi yoki bolasi borligi sababli ishga qabul qilishni rad etish, ishdan bo‘shatish va ularning ish haqini kamaytirish Konstitutsiyaga ko‘ra qanday baholanadi?",
+      "options": [
+        "Ish beruvchining ixtiyoriga bog‘liq",
+        "Sinov muddati davomida ruxsat etiladi",
+        "Faqat davlat muassasalarida taqiqlanadi",
+        "Taqiqlanadi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Sud qarori bilan tayinlangan jazoni ijro etish tartibidan hamda qonunda nazarda tutilgan boshqa hollardan tashqari, majburiy mehnat qanday maqomga ega?",
+      "options": [
+        "Taqiqlanadi",
+        "Mahalliy hokimlik qarori bilan ruxsat etiladi",
+        "Mavsumiy ishlarda qo‘llaniladi",
+        "Faqat shartnoma bo‘lmasa qo‘llaniladi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Konstitutsiyaga ko‘ra, bolalar mehnatining qaysi shakllari taqiqlanadi?",
+      "options": [
+        "Faqat tungi vaqtdagi yengil mehnat",
+        "Bolaning sog‘lig‘iga, xavfsizligiga, axloqiga, aqliy va jismoniy rivojlanishiga xavf soluvchi, shuningdek uning ta’lim olishiga to‘sqinlik qiluvchi har qanday shakllari",
+        "Faqat sanoat korxonalaridagi amaliyot",
+        "Oilaviy tadbirkorlikda yordam berishning barcha turlari"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Konstitutsiyaga muvofiq pensiyalar, nafaqalar va boshqa turdagi ijtimoiy yordamning miqdorlari nimadan oz bo‘lishi mumkin emas?",
+      "options": [
+        "Oldingi ish haqining yarmidan",
+        "Davlat byudjetining bir foizidan",
+        "Rasman belgilangan eng kam iste’mol xarajatlaridan",
+        "Bozordagi o‘rtacha ijara narxidan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Uy-joy huquqiga ko‘ra, uy-joyidan mahrum etilgan mulkdorga qanday kafolat beriladi?",
+      "options": [
+        "Besh yil ichida qisman kompensatsiya to‘lanadi",
+        "Zarar faqat ko‘chmas mulk sotilgandan keyin qoplanadi",
+        "Kompensatsiya miqdori sudsiz belgilanadi",
+        "Uy-joyning qiymati hamda u ko‘rgan zararlarning o‘rni qonunda nazarda tutilgan hollarda va tartibda oldindan hamda teng qiymatda qoplanishi ta’minlanadi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Hech kim sudning qarorisiz va qonunga zid tarzda nimasidan mahrum etilishi mumkin emas?",
+      "options": [
+        "Uy-joyidan",
+        "Soliq imtiyozlaridan",
+        "Haydovchilik guvohnomasidan",
+        "Xizmat telefonidan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Sog‘liqni saqlash sohasida O‘zbekiston Respublikasi fuqarolari qanday konstitutsiyaviy huquqqa ega?",
+      "options": [
+        "Faqat xususiy sug‘urta hisobidan davolanish huquqiga",
+        "Davlat hisobidan tibbiy yordamning qonunda belgilangan kafolatlangan hajmini olish huquqiga",
+        "Barcha dorilarni cheklovsiz bepul olish huquqiga",
+        "Faqat mehnat staji bo‘lsa tibbiy yordam olish huquqiga"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Har kimning qulay atrof-muhitga, uning holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqi Konstitutsiyaning qaysi huquqlar turkumiga kiradi?",
+      "options": [
+        "Siyosiy huquqlarga",
+        "Fuqarolik maqomiga oid huquqlarga",
+        "Ekologik huquqlarga",
+        "Mehnat huquqlariga"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Yangi tahrirdagi Konstitutsiyada qaysi mintaqaning ekologik tizimini muhofaza qilish hamda tiklash alohida konstitutsiyaviy norma sifatida belgilangan?",
+      "options": [
+        "Farg‘ona vodiysi mintaqasi",
+        "Zarafshon vohasi mintaqasi",
+        "Surxon-Sherobod mintaqasi",
+        "Orolbo‘yi mintaqasi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Konstitutsiyaga ko‘ra, davlat qaysi ta’lim bosqichlarining bepul bo‘lishini kafolatlaydi?",
+      "options": [
+        "Bepul umumiy o‘rta ta’lim va boshlang‘ich professional ta’limni",
+        "Barcha oliy ta’lim muassasalarida to‘liq bepul ta’limni",
+        "Faqat boshlang‘ich sinflarda bepul ta’limni",
+        "Faqat maktabgacha ta’limni"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ta’lim tashkilotlarida alohida ta’lim ehtiyojlariga ega bo‘lgan bolalar uchun Konstitutsiyada qanday ta’lim kafolatlangan?",
+      "options": [
+        "Faqat uyda yakka tartibda o‘qitish",
+        "Inklyuziv ta’lim va tarbiya",
+        "Faqat pullik maxsus maktablarda o‘qitish",
+        "Masofaviy test tizimi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "2023-yilgi yangi tahrirdagi Konstitutsiyaga muvofiq oliy ta’lim tashkilotlariga qanday huquqlar berilgan?",
+      "options": [
+        "Vazirlik ruxsatisiz yangi soliqlar joriy etish huquqi",
+        "O‘z talabalarini ma’muriy javobgarlikka tortish huquqi",
+        "Qonunga muvofiq akademik erkinlik, o‘zini o‘zi boshqarish, tadqiqotlar o‘tkazish va o‘qitish erkinligi huquqi",
+        "Umumiy o‘rta ta’lim dasturlarini bekor qilish huquqi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Fuqarolarning davlat ta’lim tashkilotlarida oliy ma’lumot olish huquqi Konstitutsiyada qanday tartibda belgilangan?",
+      "options": [
+        "Imtihonsiz va tanlovsiz barcha fuqarolar uchun",
+        "Faqat to‘lov-kontrakt asosida",
+        "Faqat davlat xizmatchilarining farzandlari uchun",
+        "Tanlov asosida davlat hisobidan bepul oliy ma’lumot olishga haqli"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Yangi tahrirdagi Konstitutsiyada o‘qituvchilarning maqomi yuzasidan davlatning qanday majburiyati mustahkamlangan?",
+      "options": [
+        "O‘qituvchilarning sha’ni va qadr-qimmatini himoya qilish, ularning ijtimoiy va moddiy farovonligi, kasbiy jihatdan o‘sishi to‘g‘risida g‘amxo‘rlik qilish",
+        "O‘qituvchilarni har yili boshqa hududga majburiy rotatsiya qilish",
+        "O‘qituvchilarga tadbirkorlik bilan shug‘ullanishni taqiqlash",
+        "O‘qituvchilar ish haqini faqat ota-onalar jamg‘armasidan to‘lash"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Konstitutsiyaga ko‘ra, ilmiy, texnikaviy va badiiy ijod erkinligi hamda intellektual mulk qanday muhofaza qilinadi?",
+      "options": [
+        "Faqat ro‘yxatdan o‘tgan korxonalar uchun amal qiladi",
+        "Intellektual mulk qonun bilan muhofaza qilinadi",
+        "Ilmiy asarlar faqat davlat mulki hisoblanadi",
+        "Madaniyat yutuqlaridan foydalanish faqat ruxsatnoma asosida bo‘ladi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Konstitutsiyaning X bobiga ko‘ra, insonning huquq va erkinliklarini ta’minlash davlatning qanday maqsadi hisoblanadi?",
+      "options": [
+        "Qo‘shimcha maqsadi",
+        "Vaqtinchalik vazifasi",
+        "Oliy maqsadi",
+        "Tavsiyaviy yo‘nalishi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Har kim o‘z huquq va erkinliklarini himoya qilish uchun qanday usullardan foydalanishga haqli?",
+      "options": [
+        "Faqat ma’muriy shikoyat berish usulidan",
+        "Faqat yuqori tashkilotga murojaat qilish usulidan",
+        "Faqat advokat orqali ariza topshirish usulidan",
+        "Qonunda taqiqlanmagan barcha usullar bilan himoya qilishga haqli"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Agar davlatning huquqiy himoyaga doir barcha ichki vositalaridan foydalanib bo‘lingan bo‘lsa, har kim qayerga murojaat qilishga haqli?",
+      "options": [
+        "O‘zbekiston Respublikasining xalqaro shartnomalariga muvofiq insonning huquq va erkinliklarini himoya qiluvchi xalqaro organlarga",
+        "Boshqa davlatning ichki sudlariga",
+        "Xorijiy elchixonalarning savdo vakolatxonalariga",
+        "Xalqaro tijorat banklariga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat organlarining yoxud ular mansabdor shaxslarining qonunga xilof qarorlari, harakatlari yoki harakatsizligi tufayli yetkazilgan zararning o‘rni kim tomonidan qoplanadi?",
+      "options": [
+        "Jabrlanuvchining sug‘urta kompaniyasi tomonidan",
+        "Davlat tomonidan",
+        "Faqat jamoat jamg‘armalari tomonidan",
+        "Sud xarajatlari hisobidan qisman"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Inson huquqlari bo‘yicha milliy institutlarning vazifasi nimadan iborat?",
+      "options": [
+        "Sud hokimiyatining o‘rnini bosish va hukm chiqarish",
+        "Soliq yig‘ilishini nazorat qilish",
+        "Inson huquq va erkinliklarini himoya qilishning mavjud shakllarini to‘ldirish, fuqarolik jamiyatini rivojlantirish va inson huquqlari madaniyatini yuksaltirishga ko‘maklashish",
+        "Davlat budjeti loyihasini tasdiqlash"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Mehnatga layoqatsiz va yolg‘iz keksalar, nogironligi bo‘lgan shaxslar hamda aholining ijtimoiy jihatdan ehtiyojmand boshqa toifalarining huquqlari kimning himoyasidadir?",
+      "options": [
+        "Faqat xayriya jamg‘armalarining",
+        "Faqat yaqin qarindoshlarining",
+        "Faqat kasaba uyushmalarining",
+        "Davlat himoyasidadir"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Xotin-qizlar va erkaklarning teng huquqliligi yuzasidan davlatning konstitutsiyaviy majburiyati nimadan iborat?",
+      "options": [
+        "Jamiyat hamda davlat ishlarini boshqarishda, shuningdek jamiyat va davlat hayotining boshqa sohalarida teng huquq va imkoniyatlarni ta’minlash",
+        "Faqat ta’lim muassasalarida teng kvota ajratish",
+        "Faqat xususiy sektorda ish haqini tenglashtirish",
+        "Siyosiy partiyalar sonini cheklash"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Konstitutsiyaning XI bobiga ko‘ra, O‘zbekiston xalqining tarixiy, ma’naviy, madaniy, ilmiy va tabiat merosini avaylab-asrash kimning burchidir?",
+      "options": [
+        "Faqat Madaniyat vazirligi xodimlarining",
+        "O‘zbekiston Respublikasi fuqarolarining",
+        "Faqat muzey va kutubxona rahbarlarining",
+        "Faqat arxeologik ekspeditsiya a’zolarining"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Fuqarolar qonun bilan belgilangan soliqlar va yig‘imlarni to‘lash burchini bajarishda soliq tizimiga nisbatan qanday konstitutsiyaviy talab qo‘yilgan?",
+      "options": [
+        "Soliqlar har yili ko‘paytirib borilishi kerak",
+        "Soliqlar faqat naqd pulda to‘lanishi shart",
+        "Soliqlar va yig‘imlar adolatli bo‘lishi hamda fuqarolarning konstitutsiyaviy huquqlarini amalga oshirishiga monelik qilmasligi kerak",
+        "Soliqlardan ozod etish faqat og‘zaki farmoyish bilan belgilanadi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasini himoya qilish burchi Konstitutsiyaning 64-moddasiga ko‘ra qanday tartibda ado etiladi?",
+      "options": [
+        "Faqat ko‘ngilli jamoat tuzilmalarida ishtirok etish orqali",
+        "Faqat favqulodda holat e’lon qilinganda",
+        "Faqat chegaradosh hududlarda yashovchi fuqarolar tomonidan",
+        "Qonunda belgilangan tartibda harbiy yoki muqobil xizmatni o‘tash orqali"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Konstitutsiyaning 60-moddasiga ko‘ra, fuqarolar Konstitutsiya va qonunlarga rioya etish bilan birga yana nimalarni hurmat qilishga majburdirlar?",
+      "options": [
+        "Boshqa insonlarning huquqlari, erkinliklari, sha’ni va qadr-qimmatini",
+        "Faqat davlat korxonalarining ichki nizomlarini",
+        "Faqat yuqori mansabdor shaxslarning shaxsiy fikrlarini",
+        "Xorijiy investorlarning tijorat sirlarini"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Fuqarolarning atrof-muhitga munosabati Konstitutsiyaning XI bobida qanday belgilangan?",
+      "options": [
+        "Atrof-muhitni muhofaza qilish faqat sanoat korxonalarining vazifasidir",
+        "Fuqarolar atrof-muhitga ehtiyotkorona munosabatda bo‘lishga majburdirlar",
+        "Tabiatni muhofaza qilish ixtiyoriy ijtimoiy tashabbus hisoblanadi",
+        "Faqat qishloq xo‘jaligi xodimlari tabiatni asrashga majbur"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Konstitutsiyaning III bo‘limi (65-modda)ga ko‘ra, O‘zbekiston iqtisodiyotining negizini nima tashkil etadi?",
+      "options": [
+        "Faqat davlat mulki va markazlashgan rejalashtirish",
+        "Faqat xorijiy investitsiyalar",
+        "Fuqarolar farovonligini oshirishga qaratilgan xilma-xil shakldagi mulk",
+        "Faqat kooperativ va shirkat mulki"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Xususiy mulkning daxlsizligi va himoya qilinishi yuzasidan Konstitutsiyada qanday prinsip belgilangan?",
+      "options": [
+        "Xususiy mulk faqat o‘n yil muddatga daxlsiz hisoblanadi",
+        "Mulkdor huquqlari har besh yilda qayta tasdiqlanadi",
+        "Davlat xususiy mulkni istalgan paytda kompensatsiyasiz olib qo‘yishi mumkin",
+        "Xususiy mulk daxlsizdir, mulkdor o‘z mol-mulkidan faqat qonunda nazarda tutilgan hollarda va tartibdagina sudning qarori asosida mahrum etilishi mumkin"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Mulkdor o‘ziga tegishli mol-mulkdan foydalanganda qaysi cheklovlarga rioya etishi shart?",
+      "options": [
+        "Atrof-muhitga zarar yetkazmasligi, boshqa shaxslarning, jamiyat va davlatning huquqlarini hamda qonuniy manfaatlarini buzmasligi kerak",
+        "Mol-mulkdan faqat davlat ruxsat bergan sohada foydalanishi kerak",
+        "Har yili foydaning kamida yarmini xayriyaga sarflashi kerak",
+        "Mol-mulkni faqat yaqin qarindoshlariga ijaraga berishi kerak"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Konstitutsiyaning 67-moddasiga ko‘ra, O‘zbekistonda monopol faoliyat qanday tartibga solinadi?",
+      "options": [
+        "Davlat tomonidan rag‘batlantiriladi",
+        "Monopol faoliyat qonun bilan tartibga solinadi va cheklanadi",
+        "Faqat qishloq xo‘jaligida qo‘llaniladi",
+        "Umuman qonunchilik bilan tartibga solinmaydi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Konstitutsiyaning 68-moddasiga ko‘ra, yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslar qanday boylik hisoblanadi?",
+      "options": [
+        "Faqat mahalliy hokimliklar mulki",
+        "Xususiy korporatsiyalar mulki",
+        "Umummilliy boylikdir, ulardan oqilona foydalanish zarur va ular davlat muhofazasidadir",
+        "Faqat qazib oluvchi tashkilotlar tasarrufidagi mulk"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Konstitutsiyaning 68-moddasiga muvofiq yer xususiy mulk bo‘lishi mumkinmi?",
+      "options": [
+        "Yo‘q, yer hech qanday sharoitda xususiy mulk bo‘lishi mumkin emas",
+        "Faqat chet el fuqarolari uchun xususiy mulk bo‘lishi mumkin",
+        "Faqat o‘rmon fondiga qarashli yerlar xususiy mulk bo‘lishi mumkin",
+        "Ha, yer qonunda nazarda tutilgan shartlar asosida va tartibda xususiy mulk bo‘lishi mumkin"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Konstitutsiyaning XIII bobiga ko‘ra, fuqarolik jamiyati institutlari tarkibiga nimalar kiradi?",
+      "options": [
+        "Jamoat birlashmalari va boshqa nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari, ommaviy axborot vositalari",
+        "Vazirliklar, davlat qo‘mitalari va prokuratura organlari",
+        "Tijorat banklari, soliq inspeksiyasi va bojxona xizmati",
+        "Harbiy qismlar va ichki ishlar organlari"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Jamoat birlashmalarini tarqatib yuborish, ularning faoliyatini taqiqlash yoki cheklash faqat qaysi organning qarori asosida amalga oshiriladi?",
+      "options": [
+        "Adliya vazirligi qarori asosida",
+        "Sudning qarori asosida",
+        "Viloyat hokimining qarori asosida",
+        "Soliq qo‘mitasi qarori asosida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Konstitutsiyaga ko‘ra, qanday jamoat birlashmalarini tuzish va ularning faoliyati taqiqlanadi?",
+      "options": [
+        "Xayriya, sport va ilmiy jamiyatlar",
+        "Kasaba uyushmalari va ijodiy uyushmalar",
+        "Konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirishni maqsad qiluvchi, urushni, ijtimoiy, milliy, irqiy va diniy adovatni targ‘ib qiluvchi, maxfiy jamiyatlar va harbiylashtirilgan birlashmalar",
+        "Nogironligi bo‘lgan shaxslar va faxriylar tashkilotlari"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Diniy tashkilotlar va davlat o‘rtasidagi munosabat Konstitutsiyada qanday belgilangan?",
+      "options": [
+        "Diniy tashkilotlar davlat hokimiyati tizimiga kiritilgan",
+        "Davlat diniy tashkilotlarning ichki boshqaruvini amalga oshiradi",
+        "Diniy tashkilotlar qonun oldida turlicha imtiyozlarga ega",
+        "Diniy tashkilotlar davlatdan ajratilgan hamda qonun oldida tengdirlar; davlat diniy tashkilotlarning faoliyatiga aralashmaydi"
+      ],
+      "answer": "D"
+    }
+  ]
+}

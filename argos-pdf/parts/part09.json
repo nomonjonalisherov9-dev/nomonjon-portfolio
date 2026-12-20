@@ -1,0 +1,1005 @@
+{
+  "moduleTitle": "9-bo‘lim. Davlat tili (o‘zbek tili imlosi, rasmiy uslub) va ma’naviyat-ma’rifat",
+  "questions": [
+    {
+      "q": "O‘zbekiston Respublikasining «Davlat tili haqida»gi Qonuni dastlab qachon qabul qilingan?",
+      "options": [
+        "1989-yil 21-oktabrda",
+        "1991-yil 1-sentabrda",
+        "1993-yil 2-sentabrda",
+        "1995-yil 21-dekabrda"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunning yangi tahriri qachon qabul qilingan?",
+      "options": [
+        "1993-yil 2-sentabrda",
+        "1995-yil 21-dekabrda",
+        "1997-yil 29-avgustda",
+        "2000-yil 15-iyunda"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Konstitutsiyasining nechanchi moddasida davlat tili haqidagi norma belgilangan?",
+      "options": [
+        "1-moddasida",
+        "2-moddasida",
+        "4-moddasida",
+        "8-moddasida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekistonda «O‘zbek tili bayrami kuni» qaysi sanada nishonlanadi?",
+      "options": [
+        "2-sentabrda",
+        "8-dekabrda",
+        "1-oktabrda",
+        "21-oktabrda"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Lotin yozuviga asoslangan o‘zbek alifbosini joriy etish to‘g‘risida»gi Qonun qachon qabul qilingan?",
+      "options": [
+        "1993-yil 2-sentabrda",
+        "1989-yil 21-oktabrda",
+        "1995-yil 24-avgustda",
+        "1996-yil 1-sentabrda"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonun nechta moddadan iborat?",
+      "options": [
+        "18 ta",
+        "24 ta",
+        "30 ta",
+        "36 ta"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunga ko‘ra, o‘zbek tiliga davlat tili maqomi berilishi respublikada yashovchi boshqa millat va elatlarning qaysi huquqlariga monelik qilmaydi?",
+      "options": [
+        "Xorijiy fuqarolik olish huquqiga",
+        "Chet elda ta’lim olish huquqiga",
+        "O‘z ona tilini qo‘llashdan iborat konstitutsiyaviy huquqlariga",
+        "Tijorat faoliyati bilan shug‘ullanish huquqiga"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunning 7-moddasiga muvofiq, davlat tili rasmiy amal qiladigan doiralarda nimalarga rioya etiladi?",
+      "options": [
+        "Hududiy sheva me’yorlariga",
+        "Faqat tarixiy yozma manbalarga",
+        "Xalqaro standart til qoidalariga",
+        "O‘zbek adabiy tilining amaldagi ilmiy qoidalari va normalariga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunning 8-moddasiga ko‘ra, O‘zbekiston Respublikasining qonunlari va davlat boshqaruvi organlari hujjatlari qaysi tilda qabul qilinadi va e’lon etiladi?",
+      "options": [
+        "Davlat tilida (boshqa tillarda tarjimalari e’lon qilinishi mumkin)",
+        "Faqat o‘zbek va rus tillarida",
+        "Faqat davlat tilida, tarjima qilish taqiqlanadi",
+        "BMTning barcha rasmiy tillarida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunga muvofiq, O‘zbekiston Respublikasida notarial harakatlar qaysi tilda amalga oshiriladi?",
+      "options": [
+        "Murojaat qiluvchi tanlagan istalgan tilda",
+        "Davlat tilida (fuqarolarning talabiga ko‘ra rasmiylashtirilgan hujjat matni davlat notariusi yoki notarial harakatni bajaruvchi shaxs tomonidan rus tilida yoki imkoniyat bo‘lgan taqdirda boshqa maqbul tilda beriladi)",
+        "Faqat rus tilida",
+        "Faqat ingliz va o‘zbek tillarida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunning 15-moddasiga ko‘ra, O‘zbekistonda yashovchi shaxslar o‘z ismi, ota ismi va familiyasini qanday yozish huquqiga ega?",
+      "options": [
+        "Faqat xalqaro pasport standartiga ko‘ra",
+        "Faqat rus tilidagi qo‘shimchalar bilan",
+        "Millatidan qat’i nazar, milliy-tarixiy an’analarga muvofiq",
+        "Faqat lotincha qisqartma shaklida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunning 20-moddasiga ko‘ra, lavhalar, e’lonlar, narxnomalar va boshqa ko‘rgazmali axborot matnlari qanday rasmiylashtiriladi?",
+      "options": [
+        "Faqat xorijiy tilda",
+        "Tadbirkor xohishiga ko‘ra istalgan tilda",
+        "O‘zbek va ingliz tillarida majburiy tartibda",
+        "Davlat tilida rasmiylashtiriladi va e’lon qilinadi (boshqa tillarda tarjimasi berilishi mumkin)"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunning 22-moddasiga binoan, respublikaning ma’muriy-hududiy birliklari, maydonlari, ko‘chalari va geografik obyektlari nomlari qaysi tilda aks ettiriladi?",
+      "options": [
+        "Davlat tilida",
+        "Mahalliy shevada",
+        "Ikki tilda teng shriftda",
+        "Faqat xalqaro transkripsiyada"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunning 24-moddasida nima taqiqlangan?",
+      "options": [
+        "Xorijiy tillarni o‘rganish",
+        "Davlat tiliga yoki boshqa tillarga mensimay yoki xusumat bilan qarash",
+        "Hujjatlarni tarjima qilish",
+        "Ilmiy atamalarni o‘zlashtirish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Prezidentining 2020-yil 20-oktabrdagi «Mamlakatimizda o‘zbek tilini yanada rivojlantirish va til siyosatini takomillashtirish chora-tadbirlari to‘g‘risida»gi PF-6084-son Farmoni bilan tasdiqlangan konsepsiya qaysi yillarni qamrab oladi?",
+      "options": [
+        "2020–2025-yillarni",
+        "2021–2026-yillarni",
+        "2020–2030-yillarni",
+        "2022–2032-yillarni"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Vazirlar Mahkamasining 2021-yil 10-fevraldagi 61-son qarori qaysi masalaga bag‘ishlangan?",
+      "options": [
+        "O‘zbek tili izohli lug‘atini nashr etishga",
+        "Xorijiy tillarni o‘qitishni kuchaytirishga",
+        "Davlat xizmatchilarini attestatsiyadan o‘tkazishga",
+        "Lotin yozuviga asoslangan o‘zbek alifbosiga bosqichma-bosqich to‘liq o‘tishni ta’minlash chora-tadbirlariga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining nechanchi moddasida davlat tili to‘g‘risidagi qonunchilikni buzish uchun javobgarlik belgilangan?",
+      "options": [
+        "42-moddasida",
+        "54-moddasida",
+        "125-moddasida",
+        "194-moddasida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunning 14-moddasiga ko‘ra, fuqarolar davlat tashkilotlariga arizalar, takliflar va shikoyatlar bilan qaysi tillarda murojaat qilish huquqiga ega?",
+      "options": [
+        "Faqat davlat tilida",
+        "Davlat tilida va boshqa tillarda",
+        "Faqat o‘zbek va ingliz tillarida",
+        "Faqat notarius tasdiqlagan tarjimada"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Davlat tili haqida»gi Qonunning 9-moddasiga ko‘ra, davlat hokimiyati va boshqaruv organlarida ish qanday yuritiladi?",
+      "options": [
+        "Faqat rus tilida yuritiladi",
+        "Xodimlarning xohishiga ko‘ra yuritiladi",
+        "Davlat tilida yuritiladi va zaruriyatga qarab boshqa tillarga tarjima qilinishi ta’minlanadi",
+        "Ikki tilda parallel ravishda majburiy yuritiladi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining «O‘zbek tili bayrami kunini belgilash to‘g‘risida»gi Qonuni qachon qabul qilingan?",
+      "options": [
+        "2019-yil 21-oktabrda",
+        "2021-yil 10-fevralda",
+        "2018-yil 15-iyulda",
+        "2020-yil 10-aprelda"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Lotin yozuviga asoslangan amaldagi o‘zbek alifbosida nechta harf va harf birikmasi mavjud?",
+      "options": [
+        "26 ta harf va 3 ta harf birikmasi (jami 29 ta)",
+        "28 ta harf va 4 ta harf birikmasi (jami 32 ta)",
+        "29 ta harf va 2 ta harf birikmasi (jami 31 ta)",
+        "30 ta harf va 3 ta harf birikmasi (jami 33 ta)"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Lotin yozuviga asoslangan o‘zbek alifbosidagi harf birikmalari to‘g‘ri ko‘rsatilgan qatorni toping.",
+      "options": [
+        "sh, ch, yo",
+        "sh, ch, ng",
+        "ts, sh, ch",
+        "ng, ye, yu"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbek adabiy tilida nechta unli tovush mavjud?",
+      "options": [
+        "5 ta",
+        "7 ta",
+        "6 ta",
+        "8 ta"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«O‘zbek tilining asosiy imlo qoidalarini tasdiqlash haqida»gi Vazirlar Mahkamasi qarori qachon qabul qilingan?",
+      "options": [
+        "1993-yil 2-sentabrda",
+        "1994-yil 16-iyunda",
+        "1996-yil 10-sentabrda",
+        "1995-yil 24-avgustda"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Quyidagi qaysi qatorda tutuq belgisi (’) noto‘g‘ri qo‘llangan?",
+      "options": [
+        "mo‘tabar, mo‘jiza, mo‘tadil",
+        "ta’lim, ta’sir, e’lon",
+        "san’at, sur’at, mas’ul",
+        "me’yor, ne’mat, a’lo"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Qaysi qatordagi barcha so‘zlarda tutuq belgisi (’) yozilishi shart?",
+      "options": [
+        "mutolaa, muomala, taassurot",
+        "qat’iy, jur’at, mas’uliyat",
+        "mo‘jiza, shubha, taajjub",
+        "maosh, saodat, maorif"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Quyidagi qaysi so‘zda tutuq belgisi (’) s va h harflarini sh birikmasidan ajratib talaffuz qilish uchun qo‘yiladi?",
+      "options": [
+        "oshxona",
+        "maslahat",
+        "as’hob",
+        "shoshilinch"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Quyidagi so‘zlardan qaysi biri imlo qoidalariga ko‘ra to‘g‘ri yozilgan?",
+      "options": [
+        "sentiyabr",
+        "sentyabr",
+        "sentiyabir",
+        "sentabr"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Quyidagi qatordan imloviy jihatdan to‘g‘ri yozilgan so‘zlar guruhini toping.",
+      "options": [
+        "oktabr, budjet, ssenariy",
+        "oktyabr, byudjet, senariy",
+        "oktabr, byudjet, ssenariy",
+        "oktyabr, budjet, senariy"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Amaldagi imlo qoidalariga muvofiq to‘g‘ri yozilgan qatorni aniqlang.",
+      "options": [
+        "rejissyor, dirijyor, konsert",
+        "rejissor, dirijor, konsert",
+        "rejissor, dirijyor, kontsert",
+        "rejissyor, dirijor, kontsert"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Quyidagi qaysi qatorda barcha so‘zlar imloviy xatosiz yozilgan?",
+      "options": [
+        "tashabbus, mutaxasis, mudofaa",
+        "tashabus, mutaxassis, mudofa",
+        "tashabbus, mutaxassis, mudofaa",
+        "tashabbus, mutaxassis, mudofa"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Quyidagi so‘zlarning qaysi birida imloviy xatoga yo‘l qo‘yilgan?",
+      "options": [
+        "muvaffaqiyat",
+        "taassurot",
+        "e’tirof",
+        "masuliyat"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Lotin yozuviga asoslangan o‘zbek imlo qoidalariga ko‘ra, «tarjima» va «hol» so‘zlari izofa bilan qanday to‘g‘ri yoziladi?",
+      "options": [
+        "tarjimayi hol",
+        "tarjimai hol",
+        "tarjima-yi hol",
+        "tarjimayihol"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Amaldagi o‘zbek imlosiga muvofiq to‘g‘ri yozilgan birikmani toping.",
+      "options": [
+        "nuqtai nazar",
+        "nuqtayi nazar",
+        "nuqta-i nazar",
+        "nuqtayinazar"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Quyidagi qaysi so‘zlar qo‘shib yoziladi?",
+      "options": [
+        "hech kim, har bir, hech qanday",
+        "ota ona, katta kichik, asta sekin",
+        "biroz, birpas, birmuncha",
+        "hamma vaqt, har kim, bir necha"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Chiziqcha bilan yoziladigan so‘zlar qatorini toping.",
+      "options": [
+        "xushxabar, umumbashariy, bugun",
+        "har xil, hech qachon, bir oz",
+        "qo‘lqop, bilaguzuk, to‘yboshi",
+        "yuzma-yuz, asta-sekin, rang-barang"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Tartib sonlarning yozilishiga oid qaysi variant imlo qoidalariga to‘liq mos keladi?",
+      "options": [
+        "9-sinf, XXI asr, 2024-yil",
+        "9 sinf, XXI-asr, 2024 yil",
+        "9-sinf, XXI-asr, 2024-yil",
+        "9-nchi sinf, XXI asr, 2024 yil"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Bayram va muhim sanalarning nomlari imlo qoidalariga ko‘ra qanday to‘g‘ri yoziladi?",
+      "options": [
+        "Mustaqillik Kuni, Navro‘z Bayrami",
+        "Mustaqillik kuni, Xotira va qadrlash kuni",
+        "mustaqillik kuni, navro‘z bayrami",
+        "Xotira Va Qadrlash Kuni"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Bosh harflar imlosiga ko‘ra to‘g‘ri yozilgan qatorni aniqlang.",
+      "options": [
+        "O‘zbekiston respublikasi vazirlar mahkamasi",
+        "O‘zbekiston Respublikasi vazirlar Mahkamasi",
+        "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+        "O‘zbekiston respublikasi Vazirlar Mahkamasi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Bo‘g‘in ko‘chirish qoidalariga ko‘ra qaysi so‘z noto‘g‘ri bo‘g‘inlarga ajratilgan?",
+      "options": [
+        "o‘-qing",
+        "ko‘-cha",
+        "dav-la-ti-miz",
+        "Tos-hkent"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Ikki harf birikmasi («sh», «ch», «ng») bo‘g‘in ko‘chirishda qanday taqsimlanadi?",
+      "options": [
+        "Ajratilmaydi, birgalikda keyingi satrga ko‘chiriladi yoki oldingi satrda qoldiriladi",
+        "Har doim ikkiga bo‘linib, alohida satrlarga ko‘chiriladi",
+        "Faqat «ng» birikmasi ajratiladi, qolganlari ajratilmaydi",
+        "Faqat so‘z oxiridagina ajratiladi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Til — millat ko‘zgusi» gapida ega va kesim orasiga qanday tinish belgisi qo‘yilgan va nima sababdan?",
+      "options": [
+        "Defis — qo‘shma so‘z hosil qilgani uchun",
+        "Tire — ot-kesim bog‘lamasiz kelgani uchun",
+        "Ikki nuqta — izoh berilgani uchun",
+        "Vergul — uyushiq bo‘laklar borligi uchun"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Uyushiq bo‘laklardan oldin kelgan umumlashtiruvchi so‘zdan keyin qaysi tinish belgisi qo‘yiladi?",
+      "options": [
+        "Nuqtali vergul (;)",
+        "Tire (—)",
+        "Ikki nuqta (:)",
+        "Undov belgisi (!)"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Ko‘chirma gap muallif gapidan keyin kelsa, muallif gapidan so‘ng qaysi tinish belgisi qo‘yiladi?",
+      "options": [
+        "Vergul",
+        "Nuqtali vergul",
+        "Qavs",
+        "Ikki nuqta"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Qaysi qatorda «h» va «x» harflarining yozilishida xatolik mavjud emas?",
+      "options": [
+        "hamkorlik, xulosa, huquq, xizmat",
+        "xamkorlik, hulosa, xuquq, hizmat",
+        "hamkorlik, hulosa, huquq, hizmat",
+        "xamkorlik, xulosa, huquq, xizmat"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Quyidagi qaysi qatorda «u» va «o‘» harflari imlo qoidalariga muvofiq to‘g‘ri yozilgan?",
+      "options": [
+        "muhofaza, mo‘ammo, muhit",
+        "muhofaza, muammo, muhit",
+        "mo‘hofaza, muammo, mo‘hit",
+        "muhofaza, muammo, mo‘hit"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Qaysi qatorda «-ga», «-ka», «-qa» qo‘shimchalarining qo‘shilishida imlo qoidasi buzilmagan?",
+      "options": [
+        "bog‘ga, bargga, qishloqga",
+        "boqqa, barga, qishloqga",
+        "bog‘ga, bargga, qishloqqa",
+        "bog‘qa, bargqa, qishloqqa"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qaysi qatorda qo‘sh undoshli barcha so‘zlar to‘g‘ri yozilgan?",
+      "options": [
+        "komisiya, millat, taffakkur",
+        "komissiya, milat, tafakkur",
+        "komisiya, millat, tafakkur",
+        "komissiya, millat, tafakkur"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbek adabiy tilida nechta asosiy nutq uslubi ajratiladi?",
+      "options": [
+        "5 ta (so‘zlashuv, rasmiy-idoraviy, ilmiy, publitsistik, badiiy)",
+        "3 ta (og‘zaki, yozma, badiiy)",
+        "4 ta (ilmiy, badiiy, so‘zlashuv, diniy)",
+        "6 ta (rasmiy, ilmiy, badiiy, publitsistik, sheva, argo)"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Rasmiy-idoraviy uslubning eng muhim belgilarini ko‘rsating.",
+      "options": [
+        "Obrazlilik, his-hayajon, sheva unsurlari",
+        "Aniqlik, ixchamlik, xolislik, qoliplashgan (standart) iboralar",
+        "Majoziy ma’nolar, badiiy tasvir vositalari",
+        "Erkin so‘z tartibi va undov so‘zlarning ko‘pligi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Qaysi hujjat turi farmoyish hujjatlari guruhiga kiradi?",
+      "options": [
+        "Ariza, ma’lumotnoma",
+        "Tarjimayi hol, tavsifnoma",
+        "Buyruq, farmoyish, qaror",
+        "Taklifnoma, tabriknoma"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qaysi hujjatlar tashkiliy hujjatlar sirasiga kiradi?",
+      "options": [
+        "Tilxat, ishonchnoma, dalolatnoma",
+        "Xizmat xati, bildirishnoma, tushuntirish xati",
+        "Ma’lumotnoma, hisobot, ariza",
+        "Nizom, ustav, yo‘riqnoma, shartnoma"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Yig‘ilish yoki majlisning borishi, kun tartibi, muhokamalar va qabul qilingan qarorlarni qayd etuvchi rasmiy hujjat qanday nomlanadi?",
+      "options": [
+        "Bayonnoma",
+        "Dalolatnoma",
+        "Bildirishnoma",
+        "Farmoyish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Muayyan voqea, hodisa yoki holatni (masalan, inventarizatsiya, tekshiruv natijasini) bir necha shaxs (komissiya) ishtirokida tasdiqlash uchun tuziladigan hujjat nima deb ataladi?",
+      "options": [
+        "Bayonnoma",
+        "Dalolatnoma",
+        "Tavsiyanoma",
+        "Tushuntirish xati"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Xodimning ish faoliyati, kasbiy malakasi, shaxsiy va ma’naviy fazilatlariga rahbariyat tomonidan beriladigan rasmiy bahoni aks ettiruvchi hujjat qaysi?",
+      "options": [
+        "Tarjimayi hol",
+        "Ma’lumotnoma",
+        "Tavsifnoma",
+        "Ariza"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Biror shaxs yoki tashkilotga boshqa shaxs nomidan ma’lum harakatlarni amalga oshirish (hujjat, mablag‘ yoki mulk olish) vakolatini beruvchi hujjat qanday ataladi?",
+      "options": [
+        "Tilxat",
+        "Kafolat xati",
+        "Shartnoma",
+        "Ishonchnoma"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Pul, hujjat yoki moddiy boylikning olinganligini tasdiqlab, beruvchiga topshiriladigan rasmiy hujjat qaysi?",
+      "options": [
+        "Tilxat",
+        "Ishonchnoma",
+        "Dalolatnoma",
+        "Hisobot"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Xodimning mehnat intizomini buzishi yoki topshiriqni bajarmasligi sabablarini bayon qilib, rahbarga yozadigan hujjati nima deyiladi?",
+      "options": [
+        "Bildirishnoma",
+        "Tushuntirish xati",
+        "Ariza",
+        "Tavsiyanoma"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Rahbariyatga ma’lum bir masala, holat yoki voqea haqida xabar berish va taklif kiritish maqsadida yoziladigan ichki xizmat hujjati qaysi?",
+      "options": [
+        "Tilxat",
+        "Bayonnoma",
+        "Bildirishnoma",
+        "Ustav"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Bayonnomaning asosiy matn qismi qanday an’anaviy bo‘limlardan iborat bo‘ladi?",
+      "options": [
+        "Kirish, asosiy qism, ilova",
+        "Murojaat, iltimos, imzo",
+        "Shaxsiy ma’lumot, mehnat faoliyati, xulosa",
+        "Kun tartibi, Eshitildi, So‘zga chiqdilar, Qaror qilindi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Arizada murojaat etilayotgan mansabdor shaxsning lavozimi va ismi-sharifi hujjat varag‘ining qaysi qismiga yoziladi?",
+      "options": [
+        "Yuqori o‘ng burchagiga",
+        "Yuqori chap burchagiga",
+        "Markaziga, sarlavhadan keyin",
+        "Pastki chap burchagiga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Xizmat xatlarining qaysi turi biror majburiyatning bajarilishini (masalan, to‘lovni amalga oshirishni) rasman kafolatlash uchun yoziladi?",
+      "options": [
+        "Ilova xat",
+        "Kafolat xati",
+        "Eslatma xat",
+        "So‘rov xati"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Rasmiy hujjatlarda qaysi so‘z va birikmalardan foydalanish maqsadga muvofiq?",
+      "options": [
+        "«Menimcha», «balki», «hoynahoy»",
+        "«Ko‘nglim sezishicha», «xuddi shu kabi»",
+        "«...ga muvofiq», «...ni inobatga olib», «ma’lum qilamizki»",
+        "«Voy-dod», «barakalla», «juda zo‘r»"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Quyidagi qaysi hujjat shaxsning o‘z hayoti va faoliyatini xronologik tartibda bayon etishi asosida tuziladi?",
+      "options": [
+        "Tavsifnoma",
+        "Ma’lumotnoma",
+        "Dalolatnoma",
+        "Tarjimayi hol"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Hujjatning haqiqiyligi va yuridik kuchini tasdiqlovchi zaruriy unsurlar majmuyi ish yuritishda nima deb ataladi?",
+      "options": [
+        "Rekvizitlar",
+        "Tezislar",
+        "Annotatsiya",
+        "Sitatalar"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Buyruq matnining farmoyish qismi odatda qaysi so‘z bilan boshlanadi?",
+      "options": [
+        "«ILTIMOS QILAMAN:»",
+        "«BUYURAMAN:»",
+        "«XULOSA QILAMAN:»",
+        "«TAKLIF ETAMAN:»"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Tasdiqlayman» ustxati rasmiy hujjatning qaysi qismida joylashtiriladi?",
+      "options": [
+        "Hujjatning pastki o‘ng burchagida",
+        "Matnning o‘rtasida",
+        "Hujjatning yuqori o‘ng burchagida",
+        "Orqa betining pastki qismida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qaysi gap rasmiy-idoraviy uslub talablariga to‘liq mos keladi?",
+      "options": [
+        "Tezda kelib, qog‘ozlarni olib ketinglar.",
+        "Bu masalani o‘ylab ko‘rishimiz kerak bo‘ladi-da.",
+        "Hamma xodimlar majlisga kechikmay kirishsin-chi.",
+        "Mazkur qaror ijrosini nazorat qilish bo‘lim boshlig‘i zimmasiga yuklansin."
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbek tilida shakli bir xil, ammo ma’nolari butunlay har xil bo‘lgan so‘zlar nima deb ataladi?",
+      "options": [
+        "Omonimlar",
+        "Sinonimlar",
+        "Antonimlar",
+        "Paronimlar"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Talaffuzi o‘xshash, biroq yozilishi va ma’nosi har xil bo‘lgan so‘zlar juftligi nima deyiladi?",
+      "options": [
+        "Sinonimlar",
+        "Paronimlar",
+        "Omonimlar",
+        "Eskirgan so‘zlar"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Quyidagi qaysi qatorda paronim so‘zlar juftligi berilgan?",
+      "options": [
+        "yoz (fasl) — yoz (fe’l)",
+        "ozod — hur — erkin",
+        "afzal — abzal, ta’rif — tarif",
+        "tinchlik — urush"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Xizmat haqi stavkalarining belgilangan ro‘yxati» ma’nosini anglatuvchi so‘z qaysi?",
+      "options": [
+        "Ta’rif",
+        "Ta’lim",
+        "Tashrif",
+        "Tarif"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Adresat» va «adresant» paronimlarining farqi nimada?",
+      "options": [
+        "Adresat — xat/jo‘natma oluvchi, adresant — xat/jo‘natma yuboruvchi",
+        "Adresat — pochta bo‘limi, adresant — xat tashuvchi",
+        "Adresat — yuboruvchi, adresant — oluvchi",
+        "Ikkalasi ham bir xil ma’noni bildiruvchi sinonimlardir"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Quyidagi qaysi qatorda sinonim (ma’nodosh) so‘zlar berilgan?",
+      "options": [
+        "baland — past",
+        "buyuk — ulug‘ — azim",
+        "asir — asr",
+        "ot (ism) — ot (hayvon)"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Quyidagi qaysi qatorda antonim (zid ma’noli) so‘zlar juftligi to‘g‘ri ko‘rsatilgan?",
+      "options": [
+        "adolat — haqiqat",
+        "do‘st — o‘rtoq",
+        "taraqqiyot — tanazzul",
+        "xushmuomala — muloyim"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Qo‘li ochiq» frazeologik iborasining ma’nosi nima?",
+      "options": [
+        "Ishsiz yurgan kishi",
+        "Hech narsani yashirmaydigan",
+        "Qo‘lida quroli yo‘q",
+        "Saxiy, bag‘ri keng, muruvvatli"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Tishini tishiga qo‘ymoq» iborasi qanday ma’noni anglatadi?",
+      "options": [
+        "Chidamoq, sabr-toqat qilmoq",
+        "Juda qattiq g‘azablanmoq",
+        "O‘z fikridan qaytmoq",
+        "Shoshilib qaror qabul qilmoq"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Yerga urmoq» iborasining ma’nosi qaysi javobda to‘g‘ri berilgan?",
+      "options": [
+        "Dehqonchilik bilan shug‘ullanmoq",
+        "Kamsitmoq, qadr-qimmatini tushirmoq",
+        "Yiqilib tushmoq",
+        "Biror ishni boshlamoq"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Kapalagi uchib ketmoq» iborasining ma’nodosh varianti qaysi?",
+      "options": [
+        "Xursand bo‘lmoq",
+        "Xotirjam bo‘lmoq",
+        "Qattiq qo‘rqib ketmoq, cho‘chimoq",
+        "Uzoq safarga otlanmoq"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Quyidagi o‘zlashma so‘zlardan qaysi birining o‘zbekcha muqobili noto‘g‘ri berilgan?",
+      "options": [
+        "avtor — muallif",
+        "dokument — hujjat",
+        "protsent — foiz",
+        "spravka — bayonnoma"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Kompaniya» va «kampaniya» paronimlarining to‘g‘ri qo‘llanishi qaysi qatorda aks etgan?",
+      "options": [
+        "Saylov kampaniyasi; aksiyadorlik kompaniyasi",
+        "Saylov kompaniyasi; aksiyadorlik kampaniyasi",
+        "Ikkala holatda ham «kompaniya» yoziladi",
+        "Ikkala holatda ham «kampaniya» yoziladi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Bob» va «bop» paronimlaridan foydalanilgan to‘g‘ri gapni toping.",
+      "options": [
+        "Kitobning birinchi bopi menga juda bop keldi.",
+        "Asarning uchinchi bobi o‘quvchilar saviyasiga juda bop ekan.",
+        "Bu kiyim uning bo‘yiga bob tushdi.",
+        "Qonunning yangi bopi qabul qilindi."
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Qaysi qatorda «diplomat» va «diplomant» so‘zlarining ma’nosi to‘g‘ri izohlangan?",
+      "options": [
+        "Ikkalasi ham diplom ishini yozayotgan talabani bildiradi",
+        "Diplomat — talaba, diplomant — elchi",
+        "Diplomat — tashqi aloqalar vakili (elchi), diplomant — diplom ishi yoqlayotgan bitiruvchi yoki tanlov sovrindori",
+        "Diplomat — hujjat beruvchi, diplomant — hujjat oluvchi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Nutqda bir xil ma’noni anglatuvchi so‘zlarning o‘rinsiz takrorlanishi (masalan, «yangi innovatsiya», «oldindan prognoz») tilshunoslikda qanday xato sanaladi?",
+      "options": [
+        "Neologizm",
+        "Arxaizm",
+        "Metafora",
+        "Pleonasmlar (ortiqchalik) xatosi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Turkiy tilning boyligi, nafosati va imkoniyatlarini fors tili bilan qiyoslab ilmiy asoslab bergan Alisher Navoiy asari qaysi?",
+      "options": [
+        "«Muhokamat ul-lug‘atayn»",
+        "«Mahbub ul-qulub»",
+        "«Majolis un-nafois»",
+        "«Mezon ul-avzon»"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Devonu lug‘otit-turk» asarining muallifi kim?",
+      "options": [
+        "Yusuf Xos Hojib",
+        "Mahmud Koshg‘ariy",
+        "Ahmad Yugnakiy",
+        "Zamahshariy"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat boshqaruvi, adolat, axloq va komil inson fazilatlari haqida XI asrda yozilgan «Qutadg‘u bilig» («Saodatga boshlovchi bilim») asari muallifi kim?",
+      "options": [
+        "Ahmad Yassaviy",
+        "Alisher Navoiy",
+        "Yusuf Xos Hojib",
+        "Abu Nasr Forobiy"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Kuch — adolatdadir» shiori qaysi buyuk davlat arbobi va sarkardaning faoliyati hamda «Tuzuklar»iga asos bo‘lgan?",
+      "options": [
+        "Mirzo Ulug‘bek",
+        "Zahiriddin Muhammad Bobur",
+        "Jaloliddin Manguberdi",
+        "Amir Temur"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Fozil odamlar shahri» asarida adolatli davlat boshqaruvi va jamiyat rahbarining 12 ta fazilatini ilgari surgan alloma kim?",
+      "options": [
+        "Abu Nasr Forobiy",
+        "Abu Rayhon Beruniy",
+        "Ibn Sino",
+        "Imom al-Buxoriy"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Tarbiya bizlar uchun yo hayot — yo mamot, yo najot — yo halokat, yo saodat — yo falokat masalasidir» degan mashhur hikmat qaysi jadid ma’rifatparvariga tegishli?",
+      "options": [
+        "Mahmudxo‘ja Behbudiy",
+        "Abdulla Avloniy",
+        "Abdurauf Fitrat",
+        "Munavvarqori Abdurashidxonov"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Abdulla Avloniyning axloq va tarbiyaga bag‘ishlangan mashhur asari qanday nomlanadi?",
+      "options": [
+        "«Padarkush»",
+        "«O‘tkan kunlar»",
+        "«Turkiy guliston yoxud axloq»",
+        "«Kecha va kunduz»"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Prezidentining 2021-yil 26-martdagi PQ-5040-son qarori qaysi sohaga oid?",
+      "options": [
+        "Davlat fuqarolik xizmati to‘g‘risidagi qonunni joriy etishga",
+        "Oliy ta’lim tizimini xususiylashtirishga",
+        "Raqamli iqtisodiyotni rivojlantirishga",
+        "Ma’naviy-ma’rifiy ishlar tizimini tubdan takomillashtirish chora-tadbirlariga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Ma’naviyat» va «ma’rifat» tushunchalarining o‘zaro bog‘liqligi nimada?",
+      "options": [
+        "Ma’rifat — bilim va idrok orqali ma’naviyatni yuksaltirish vositasi, ma’naviyat esa insonning ichki ruhiy-axloqiy olamidir",
+        "Ma’naviyat faqat diniy bilimlarni, ma’rifat esa faqat tabiiy fanlarni anglatadi",
+        "Bu ikki tushuncha bir-biriga zid ma’noli tushunchalardir",
+        "Ma’rifat faqat moddiy boylik yaratishni, ma’naviyat esa dam olishni bildiradi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining Davlat madhiyasi matni va musiqasi mualliflari kimlar?",
+      "options": [
+        "Erkin Vohidov she’ri, Ikrom Akbarov musiqasi",
+        "Abdulla Oripov she’ri, Mutal Burhonov musiqasi",
+        "Hamid Olimjon she’ri, Yunus Rajabiy musiqasi",
+        "G‘afur G‘ulom she’ri, Sulaymon Yudakov musiqasi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining Davlat bayrog‘i qachon qabul qilingan?",
+      "options": [
+        "1991-yil 31-avgustda",
+        "1992-yil 2-iyulda",
+        "1991-yil 18-noyabrda",
+        "1992-yil 10-dekabrda"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining Davlat gerbi qachon qabul qilingan?",
+      "options": [
+        "1991-yil 18-noyabrda",
+        "1991-yil 29-dekabrda",
+        "1992-yil 8-dekabrda",
+        "1992-yil 2-iyulda"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«O‘tkan kunlar» va «Mehrobdan chayon» romanlari muallifi, o‘zbek romanchiligi asoschisi kim?",
+      "options": [
+        "Abdulla Qodiriy",
+        "Abdulhamid Cho‘lpon",
+        "Oybek",
+        "G‘afur G‘ulom"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Ma’rifat» so‘zining lug‘aviy ma’nosi nima?",
+      "options": [
+        "Boylik va martaba",
+        "Bilim, tanish, ilm-fan va madaniyat orqali kamolotga yetish",
+        "Harbiy intizom va qat’iyat",
+        "Moddiy ishlab chiqarish jarayoni"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbek xalqining qaysi milliy qadriyati ko‘pchilik bo‘lib, o‘zaro beg‘araz yordam asosida bunyodkorlik va obodonlashtirish ishlarini amalga oshirish an’anasini ifodalaydi?",
+      "options": [
+        "Lof",
+        "Askiya",
+        "Hashar",
+        "Baxshichilik"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisi faoliyatida ma’naviyat va til madaniyatining asosiy mezoni nima hisoblanadi?",
+      "options": [
+        "Fuqarolar bilan muloqotda rasmiyatchilik va befarqlik qilish",
+        "Faqat chet tillarida murojaat qilish",
+        "Shaxsiy manfaatlarni ustun qo‘yish",
+        "Davlat tiliga hurmat, xushmuomalalik, halollik va xalqqa sadoqat bilan xizmat qilish"
+      ],
+      "answer": "D"
+    }
+  ]
+}

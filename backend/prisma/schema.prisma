@@ -1,0 +1,148 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  ADMIN
+  EDITOR
+}
+
+enum MessageStatus {
+  NEW
+  READ
+  ARCHIVED
+}
+
+model User {
+  id                 String   @id @default(cuid())
+  email              String   @unique
+  passwordHash       String
+  name               String
+  role               Role     @default(EDITOR)
+  isActive           Boolean  @default(true)
+  mustChangePassword Boolean  @default(false)
+  refreshTokenHash   String?
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  @@map("users")
+}
+
+model SiteSetting {
+  id               String   @id @default("default")
+  brandName        String   @default("No'monjon")
+  logoBadge        String   @default("NO")
+  logoUrl          String?
+  heroImageUrl     String?
+  isAvailable      Boolean  @default(true)
+  availabilityText Json
+  heroTitle        Json
+  heroSubtitle     Json
+  heroDescription  Json
+  aboutTitle       Json
+  aboutText        Json
+  footerText       Json
+  seoTitle         Json
+  seoDescription   Json
+  email            String?
+  phone            String?
+  telegramUrl      String?
+  githubUrl        String?
+  linkedinUrl      String?
+  telegramBotToken String?
+  telegramChatId   String?
+  updatedAt        DateTime @updatedAt
+
+  @@map("site_settings")
+}
+
+model Technology {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  iconUrl   String?
+  category  String?
+  order     Int      @default(0)
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([order])
+  @@map("technologies")
+}
+
+model Experience {
+  id             String    @id @default(cuid())
+  company        String
+  companyLogoUrl String?
+  role           Json
+  description    Json
+  startDate      DateTime
+  endDate        DateTime?
+  isCurrent      Boolean   @default(false)
+  techStack      String[]  @default([])
+  order          Int       @default(0)
+  isActive       Boolean   @default(true)
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  @@index([order])
+  @@map("experiences")
+}
+
+model Project {
+  id               String   @id @default(cuid())
+  slug             String   @unique
+  title            Json
+  shortDescription Json
+  fullDescription  Json
+  coverImageUrl    String?
+  galleryUrls      String[] @default([])
+  liveUrl          String?
+  githubUrl        String?
+  techStack        String[] @default([])
+  order            Int      @default(0)
+  isFeatured       Boolean  @default(false)
+  isPublished      Boolean  @default(true)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([order])
+  @@index([isPublished])
+  @@map("projects")
+}
+
+model Service {
+  id          String   @id @default(cuid())
+  title       Json
+  description Json
+  iconName    String?
+  order       Int      @default(0)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([order])
+  @@map("services")
+}
+
+model ContactMessage {
+  id        String        @id @default(cuid())
+  name      String
+  email     String
+  phone     String?
+  message   String
+  status    MessageStatus @default(NEW)
+  ipAddress String?
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+
+  @@index([status])
+  @@index([createdAt])
+  @@map("contact_messages")
+}

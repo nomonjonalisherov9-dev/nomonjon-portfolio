@@ -1,0 +1,5106 @@
+{
+  "title": "Rus tilida eng ko'p ishlatiladigan TOP 1000 ta so'z va kundalik iboralar",
+  "subtitle": "O'zbekcha tarjimasi va o'qilish (talaffuz) yo'riqnomasi bilan 20 ta kundalik mavzu bo'yicha tartiblangan mukammal qo'llanma",
+  "categories": [
+    {
+      "name": "1. Salomlashish va odob iboralari",
+      "words": [
+        {
+          "ru": "Здравствуйте",
+          "pron": "zdrastvuyte",
+          "uz": "Assalomu alaykum / Salom (rasmiy)"
+        },
+        {
+          "ru": "Привет",
+          "pron": "privet",
+          "uz": "Salom (norasmiy)"
+        },
+        {
+          "ru": "Доброе утро",
+          "pron": "dobroye utro",
+          "uz": "Xayrli tong"
+        },
+        {
+          "ru": "Добрый день",
+          "pron": "dobriy den'",
+          "uz": "Xayrli kun"
+        },
+        {
+          "ru": "Добрый вечер",
+          "pron": "dobriy vecher",
+          "uz": "Xayrli kech"
+        },
+        {
+          "ru": "Спокойной ночи",
+          "pron": "spakoynoy nochi",
+          "uz": "Xayrli tun"
+        },
+        {
+          "ru": "До свидания",
+          "pron": "da svidaniya",
+          "uz": "Xayr (rasmiy)"
+        },
+        {
+          "ru": "Пока",
+          "pron": "paka",
+          "uz": "Xayr / Ko'rishguncha (norasmiy)"
+        },
+        {
+          "ru": "Увидимся",
+          "pron": "uvidimsya",
+          "uz": "Ko'rishguncha"
+        },
+        {
+          "ru": "До завтра",
+          "pron": "da zavtra",
+          "uz": "Ertagacha"
+        },
+        {
+          "ru": "Всего доброго",
+          "pron": "vsevo dobrovo",
+          "uz": "Barcha yaxshiliklarni tilayman"
+        },
+        {
+          "ru": "Счастливого пути",
+          "pron": "schastlivovo puti",
+          "uz": "Oq yo'l"
+        },
+        {
+          "ru": "Как дела?",
+          "pron": "kak dela?",
+          "uz": "Ishlar qalay? / Qalaysiz?"
+        },
+        {
+          "ru": "Как вы поживаете?",
+          "pron": "kak vi pajivayete?",
+          "uz": "Ahvollaringiz qanday? (rasmiy)"
+        },
+        {
+          "ru": "Всё хорошо",
+          "pron": "vsyo xarasho",
+          "uz": "Hammasi yaxshi"
+        },
+        {
+          "ru": "Отлично",
+          "pron": "atlichno",
+          "uz": "A'lo"
+        },
+        {
+          "ru": "Нормально",
+          "pron": "narmal'no",
+          "uz": "Yaxshi / O'rtacha"
+        },
+        {
+          "ru": "Так себе",
+          "pron": "tak sebe",
+          "uz": "Shunchaki / Unchalik emas"
+        },
+        {
+          "ru": "Спасибо",
+          "pron": "spasibo",
+          "uz": "Rahmat"
+        },
+        {
+          "ru": "Большое спасибо",
+          "pron": "bal'shoye spasibo",
+          "uz": "Katta rahmat"
+        },
+        {
+          "ru": "Благодарю вас",
+          "pron": "blagadaryu vas",
+          "uz": "Sizdan minnatdorman"
+        },
+        {
+          "ru": "Пожалуйста",
+          "pron": "pajalusta",
+          "uz": "Iltimos / Arzimaydi / Marhamat"
+        },
+        {
+          "ru": "Не за что",
+          "pron": "ne za shto",
+          "uz": "Arzimaydi"
+        },
+        {
+          "ru": "Извините",
+          "pron": "izvinite",
+          "uz": "Kechirasiz (rasmiy)"
+        },
+        {
+          "ru": "Простите",
+          "pron": "prastite",
+          "uz": "Kechiring / Uzr so'rayman"
+        },
+        {
+          "ru": "Ничего страшного",
+          "pron": "nichevo strashnovo",
+          "uz": "Hechqisi yo'q / Zarari yo'q"
+        },
+        {
+          "ru": "Будьте добры",
+          "pron": "bud'te dobri",
+          "uz": "Iltimos / Marhamat qilib"
+        },
+        {
+          "ru": "Разрешите войти?",
+          "pron": "razreshite vayti?",
+          "uz": "Kirishga ruxsat bering?"
+        },
+        {
+          "ru": "Добро пожаловать",
+          "pron": "dabro pajalovat'",
+          "uz": "Xush kelibsiz"
+        },
+        {
+          "ru": "Приятно познакомиться",
+          "pron": "priyatno paznakomitsya",
+          "uz": "Tanishganimdan xursandman"
+        },
+        {
+          "ru": "Меня зовут...",
+          "pron": "menya zavut...",
+          "uz": "Mening ismim..."
+        },
+        {
+          "ru": "Как вас зовут?",
+          "pron": "kak vas zavut?",
+          "uz": "Ismingiz nima? (rasmiy)"
+        },
+        {
+          "ru": "Очень приятно",
+          "pron": "ochen' priyatno",
+          "uz": "Juda yoqimli / Xursandman"
+        },
+        {
+          "ru": "Поздравляю",
+          "pron": "pazdravlyayu",
+          "uz": "Tabriklayman"
+        },
+        {
+          "ru": "С днём рождения!",
+          "pron": "s dnyom rajdeniya!",
+          "uz": "Tug'ilgan kuningiz bilan!"
+        },
+        {
+          "ru": "С праздником!",
+          "pron": "s prazdnikam!",
+          "uz": "Bayramingiz bilan!"
+        },
+        {
+          "ru": "Желаю удачи",
+          "pron": "jelayu udachi",
+          "uz": "Omad tilayman"
+        },
+        {
+          "ru": "Будьте здоровы",
+          "pron": "bud'te zdarovi",
+          "uz": "Sog' bo'ling"
+        },
+        {
+          "ru": "Приятного аппетита",
+          "pron": "priyatnovo appetita",
+          "uz": "Yoqimli ishtaha"
+        },
+        {
+          "ru": "Прошу прощения",
+          "pron": "prashu prashcheniya",
+          "uz": "Uzr so'rayman"
+        },
+        {
+          "ru": "Я согласен",
+          "pron": "ya saglasen",
+          "uz": "Men roziman (erkak)"
+        },
+        {
+          "ru": "Конечно",
+          "pron": "kaneshno",
+          "uz": "Albatta"
+        },
+        {
+          "ru": "С удовольствием",
+          "pron": "s udavol'stviyem",
+          "uz": "Jon deb / Mamnuniyat bilan"
+        },
+        {
+          "ru": "К сожалению",
+          "pron": "k sajaleniyu",
+          "uz": "Afsuski"
+        },
+        {
+          "ru": "Может быть",
+          "pron": "mojet bit'",
+          "uz": "Balki / Bo'lishi mumkin"
+        },
+        {
+          "ru": "Не беспокойтесь",
+          "pron": "ne bespakoytes'",
+          "uz": "Xavotir olmang"
+        },
+        {
+          "ru": "Всего хорошего",
+          "pron": "vsevo xaroshevo",
+          "uz": "Yaxshi qoling / Xayr"
+        },
+        {
+          "ru": "Передайте привет",
+          "pron": "peredayte privet",
+          "uz": "Salom ayting"
+        },
+        {
+          "ru": "До скорой встречи",
+          "pron": "da skoray vstrechi",
+          "uz": "Tez orada ko'rishguncha"
+        },
+        {
+          "ru": "Удачи вам!",
+          "pron": "udachi vam!",
+          "uz": "Sizga omad!"
+        }
+      ]
+    },
+    {
+      "name": "2. Oila va qarindoshlar",
+      "words": [
+        {
+          "ru": "Семья",
+          "pron": "sem'ya",
+          "uz": "Oila"
+        },
+        {
+          "ru": "Родители",
+          "pron": "raditeli",
+          "uz": "Ota-ona"
+        },
+        {
+          "ru": "Мама",
+          "pron": "mama",
+          "uz": "Ona / Oyi"
+        },
+        {
+          "ru": "Папа",
+          "pron": "papa",
+          "uz": "Ota / Dada"
+        },
+        {
+          "ru": "Мать",
+          "pron": "mat'",
+          "uz": "Ona"
+        },
+        {
+          "ru": "Отец",
+          "pron": "atets",
+          "uz": "Ota"
+        },
+        {
+          "ru": "Сын",
+          "pron": "sin",
+          "uz": "O'g'il"
+        },
+        {
+          "ru": "Дочь",
+          "pron": "doch'",
+          "uz": "Qiz (farzand)"
+        },
+        {
+          "ru": "Ребёнок",
+          "pron": "rebyonak",
+          "uz": "Bola"
+        },
+        {
+          "ru": "Дети",
+          "pron": "deti",
+          "uz": "Bolalar"
+        },
+        {
+          "ru": "Брат",
+          "pron": "brat",
+          "uz": "Aka / Uka"
+        },
+        {
+          "ru": "Сестра",
+          "pron": "sestra",
+          "uz": "Opa / Singil"
+        },
+        {
+          "ru": "Старший брат",
+          "pron": "starshiy brat",
+          "uz": "Aka"
+        },
+        {
+          "ru": "Младший брат",
+          "pron": "mladshiy brat",
+          "uz": "Uka"
+        },
+        {
+          "ru": "Старшая сестра",
+          "pron": "starshaya sestra",
+          "uz": "Opa"
+        },
+        {
+          "ru": "Младшая сестра",
+          "pron": "mladshaya sestra",
+          "uz": "Singil"
+        },
+        {
+          "ru": "Бабушка",
+          "pron": "babushka",
+          "uz": "Buvi"
+        },
+        {
+          "ru": "Дедушка",
+          "pron": "dedushka",
+          "uz": "Buva / Bobo"
+        },
+        {
+          "ru": "Внук",
+          "pron": "vnuk",
+          "uz": "Nevara (o'g'il)"
+        },
+        {
+          "ru": "Внучка",
+          "pron": "vnuchka",
+          "uz": "Nevara (qiz)"
+        },
+        {
+          "ru": "Муж",
+          "pron": "muj",
+          "uz": "Er"
+        },
+        {
+          "ru": "Жена",
+          "pron": "jena",
+          "uz": "Xotin / Rafiqa"
+        },
+        {
+          "ru": "Супруги",
+          "pron": "suprugi",
+          "uz": "Er-xotin"
+        },
+        {
+          "ru": "Дядя",
+          "pron": "dyadya",
+          "uz": "Amaki / Tog'a"
+        },
+        {
+          "ru": "Тётя",
+          "pron": "tyotya",
+          "uz": "Amma / Xola"
+        },
+        {
+          "ru": "Племянник",
+          "pron": "plemyannik",
+          "uz": "Jiyan (o'g'il)"
+        },
+        {
+          "ru": "Племянница",
+          "pron": "plemyannitsa",
+          "uz": "Jiyan (qiz)"
+        },
+        {
+          "ru": "Двоюродный брат",
+          "pron": "dvayurodniy brat",
+          "uz": "Amakivachcha / Xolavachcha (o'g'il)"
+        },
+        {
+          "ru": "Двоюродная сестра",
+          "pron": "dvayurodnaya sestra",
+          "uz": "Amakivachcha / Xolavachcha (qiz)"
+        },
+        {
+          "ru": "Родственник",
+          "pron": "radstvennik",
+          "uz": "Qarindosh"
+        },
+        {
+          "ru": "Родня",
+          "pron": "radnya",
+          "uz": "Qarindosh-urug'lar"
+        },
+        {
+          "ru": "Свекровь",
+          "pron": "svekrov'",
+          "uz": "Qaynona (erning onasi)"
+        },
+        {
+          "ru": "Свёкор",
+          "pron": "svyokar",
+          "uz": "Qaynota (erning otasi)"
+        },
+        {
+          "ru": "Тёща",
+          "pron": "tyoshcha",
+          "uz": "Qaynona (xotinning onasi)"
+        },
+        {
+          "ru": "Тесть",
+          "pron": "test'",
+          "uz": "Qaynota (xotinning otasi)"
+        },
+        {
+          "ru": "Зять",
+          "pron": "zyat'",
+          "uz": "Kuyov"
+        },
+        {
+          "ru": "Невестка",
+          "pron": "nevestka",
+          "uz": "Kelin"
+        },
+        {
+          "ru": "Жених",
+          "pron": "jenix",
+          "uz": "Kuyov (to'yda)"
+        },
+        {
+          "ru": "Невеста",
+          "pron": "nevesta",
+          "uz": "Kelin (to'yda)"
+        },
+        {
+          "ru": "Свадьба",
+          "pron": "svad'ba",
+          "uz": "To'y"
+        },
+        {
+          "ru": "Брак",
+          "pron": "brak",
+          "uz": "Nikoh"
+        },
+        {
+          "ru": "Близнецы",
+          "pron": "bliznetsi",
+          "uz": "Egizaklar"
+        },
+        {
+          "ru": "Младенец",
+          "pron": "mladenets",
+          "uz": "Chaqaloq"
+        },
+        {
+          "ru": "Малыш",
+          "pron": "malish",
+          "uz": "Kichkintoy"
+        },
+        {
+          "ru": "Поколение",
+          "pron": "pakaleniye",
+          "uz": "Avlod"
+        },
+        {
+          "ru": "Предки",
+          "pron": "predki",
+          "uz": "Ajdodlar"
+        },
+        {
+          "ru": "Друг",
+          "pron": "drug",
+          "uz": "Do'st"
+        },
+        {
+          "ru": "Подруга",
+          "pron": "padruga",
+          "uz": "Dugona"
+        },
+        {
+          "ru": "Сосед",
+          "pron": "sased",
+          "uz": "Qo'shni"
+        },
+        {
+          "ru": "Знакомый",
+          "pron": "znakomiy",
+          "uz": "Tanish"
+        }
+      ]
+    },
+    {
+      "name": "3. Vaqt, kunlar, oylar va fasllar",
+      "words": [
+        {
+          "ru": "Время",
+          "pron": "vremya",
+          "uz": "Vaqt"
+        },
+        {
+          "ru": "Секунда",
+          "pron": "sekunda",
+          "uz": "Soniya / Sekund"
+        },
+        {
+          "ru": "Минута",
+          "pron": "minuta",
+          "uz": "Daqiqa / Minut"
+        },
+        {
+          "ru": "Час",
+          "pron": "chas",
+          "uz": "Soat"
+        },
+        {
+          "ru": "День",
+          "pron": "den'",
+          "uz": "Kun"
+        },
+        {
+          "ru": "Утро",
+          "pron": "utro",
+          "uz": "Ertalab / Tong"
+        },
+        {
+          "ru": "Вечер",
+          "pron": "vecher",
+          "uz": "Kechqurun / Oqshom"
+        },
+        {
+          "ru": "Ночь",
+          "pron": "noch'",
+          "uz": "Tun / Kecha"
+        },
+        {
+          "ru": "Полночь",
+          "pron": "polnoch'",
+          "uz": "Yarim tun"
+        },
+        {
+          "ru": "Выходные",
+          "pron": "vixadniye",
+          "uz": "Dam olish kunlari"
+        },
+        {
+          "ru": "Неделя",
+          "pron": "nedelya",
+          "uz": "Hafta"
+        },
+        {
+          "ru": "Месяц",
+          "pron": "mesyats",
+          "uz": "Oy"
+        },
+        {
+          "ru": "Год",
+          "pron": "god",
+          "uz": "Yil"
+        },
+        {
+          "ru": "Сегодня",
+          "pron": "sevodnya",
+          "uz": "Bugun"
+        },
+        {
+          "ru": "Вчера",
+          "pron": "vchera",
+          "uz": "Kecha"
+        },
+        {
+          "ru": "Завтра",
+          "pron": "zavtra",
+          "uz": "Ertaga"
+        },
+        {
+          "ru": "Сейчас",
+          "pron": "seychas",
+          "uz": "Hozir"
+        },
+        {
+          "ru": "Позже",
+          "pron": "pozje",
+          "uz": "Keyinroq"
+        },
+        {
+          "ru": "Рано",
+          "pron": "rano",
+          "uz": "Erta"
+        },
+        {
+          "ru": "Поздно",
+          "pron": "pozdno",
+          "uz": "Kech"
+        },
+        {
+          "ru": "Всегда",
+          "pron": "vsegda",
+          "uz": "Doim / Har doim"
+        },
+        {
+          "ru": "Никогда",
+          "pron": "nikagda",
+          "uz": "Hech qachon"
+        },
+        {
+          "ru": "Иногда",
+          "pron": "inagda",
+          "uz": "Ba'zan"
+        },
+        {
+          "ru": "Часто",
+          "pron": "chasto",
+          "uz": "Tez-tez"
+        },
+        {
+          "ru": "Редко",
+          "pron": "redko",
+          "uz": "Kamdan-kam"
+        },
+        {
+          "ru": "Понедельник",
+          "pron": "panedel'nik",
+          "uz": "Dushanba"
+        },
+        {
+          "ru": "Вторник",
+          "pron": "vtornik",
+          "uz": "Seshanba"
+        },
+        {
+          "ru": "Среда",
+          "pron": "sreda",
+          "uz": "Chorshanba"
+        },
+        {
+          "ru": "Четверг",
+          "pron": "chetverg",
+          "uz": "Payshanba"
+        },
+        {
+          "ru": "Пятница",
+          "pron": "pyatnitsa",
+          "uz": "Juma"
+        },
+        {
+          "ru": "Суббота",
+          "pron": "subbota",
+          "uz": "Shanba"
+        },
+        {
+          "ru": "Воскресенье",
+          "pron": "vaskresen'ye",
+          "uz": "Yakshanba"
+        },
+        {
+          "ru": "Январь",
+          "pron": "yanvar'",
+          "uz": "Yanvar"
+        },
+        {
+          "ru": "Февраль",
+          "pron": "fevral'",
+          "uz": "Fevral"
+        },
+        {
+          "ru": "Март",
+          "pron": "mart",
+          "uz": "Mart"
+        },
+        {
+          "ru": "Апрель",
+          "pron": "aprel'",
+          "uz": "Aprel"
+        },
+        {
+          "ru": "Май",
+          "pron": "may",
+          "uz": "May"
+        },
+        {
+          "ru": "Июнь",
+          "pron": "iyun'",
+          "uz": "Iyun"
+        },
+        {
+          "ru": "Июль",
+          "pron": "iyul'",
+          "uz": "Iyul"
+        },
+        {
+          "ru": "Август",
+          "pron": "avgust",
+          "uz": "Avgust"
+        },
+        {
+          "ru": "Сентябрь",
+          "pron": "sentyabr'",
+          "uz": "Sentabr"
+        },
+        {
+          "ru": "Октябрь",
+          "pron": "aktyabr'",
+          "uz": "Oktabr"
+        },
+        {
+          "ru": "Ноябрь",
+          "pron": "nayabr'",
+          "uz": "Noyabr"
+        },
+        {
+          "ru": "Декабрь",
+          "pron": "dekabr'",
+          "uz": "Dekabr"
+        },
+        {
+          "ru": "Весна",
+          "pron": "vesna",
+          "uz": "Bahor"
+        },
+        {
+          "ru": "Лето",
+          "pron": "leto",
+          "uz": "Yoz"
+        },
+        {
+          "ru": "Осень",
+          "pron": "osen'",
+          "uz": "Kuz"
+        },
+        {
+          "ru": "Зима",
+          "pron": "zima",
+          "uz": "Qish"
+        },
+        {
+          "ru": "Прошлое",
+          "pron": "proshloye",
+          "uz": "O'tmish"
+        },
+        {
+          "ru": "Будущее",
+          "pron": "budushcheye",
+          "uz": "Kelajak"
+        }
+      ]
+    },
+    {
+      "name": "4. Sonlar, miqdor va o‘lchovlar",
+      "words": [
+        {
+          "ru": "Ноль",
+          "pron": "nol'",
+          "uz": "Nol"
+        },
+        {
+          "ru": "Один",
+          "pron": "adin",
+          "uz": "Bir"
+        },
+        {
+          "ru": "Два",
+          "pron": "dva",
+          "uz": "Ikki"
+        },
+        {
+          "ru": "Три",
+          "pron": "tri",
+          "uz": "Uch"
+        },
+        {
+          "ru": "Четыре",
+          "pron": "chetire",
+          "uz": "To'rt"
+        },
+        {
+          "ru": "Пять",
+          "pron": "pyat'",
+          "uz": "Besh"
+        },
+        {
+          "ru": "Шесть",
+          "pron": "shest'",
+          "uz": "Olti"
+        },
+        {
+          "ru": "Семь",
+          "pron": "sem'",
+          "uz": "Yetti"
+        },
+        {
+          "ru": "Восемь",
+          "pron": "vosem'",
+          "uz": "Sakkiz"
+        },
+        {
+          "ru": "Девять",
+          "pron": "devyat'",
+          "uz": "To'qqiz"
+        },
+        {
+          "ru": "Десять",
+          "pron": "desyat'",
+          "uz": "O'n"
+        },
+        {
+          "ru": "Одиннадцать",
+          "pron": "adinnadtsat'",
+          "uz": "O'n bir"
+        },
+        {
+          "ru": "Двенадцать",
+          "pron": "dvenadtsat'",
+          "uz": "O'n ikki"
+        },
+        {
+          "ru": "Пятнадцать",
+          "pron": "pyatnadtsat'",
+          "uz": "O'n besh"
+        },
+        {
+          "ru": "Двадцать",
+          "pron": "dvadtsat'",
+          "uz": "Yigirma"
+        },
+        {
+          "ru": "Тридцать",
+          "pron": "tridtsat'",
+          "uz": "O'ttiz"
+        },
+        {
+          "ru": "Сорок",
+          "pron": "sorok",
+          "uz": "Qirq"
+        },
+        {
+          "ru": "Пятьдесят",
+          "pron": "pyat'desyat",
+          "uz": "Ellik"
+        },
+        {
+          "ru": "Шестьдесят",
+          "pron": "shest'desyat",
+          "uz": "Oltmish"
+        },
+        {
+          "ru": "Семьдесят",
+          "pron": "sem'desyat",
+          "uz": "Yetmish"
+        },
+        {
+          "ru": "Восемьдесят",
+          "pron": "vosem'desyat",
+          "uz": "Sakson"
+        },
+        {
+          "ru": "Девяносто",
+          "pron": "devyanosto",
+          "uz": "To'qson"
+        },
+        {
+          "ru": "Сто",
+          "pron": "sto",
+          "uz": "Yuz"
+        },
+        {
+          "ru": "Двести",
+          "pron": "dvesti",
+          "uz": "Ikki yuz"
+        },
+        {
+          "ru": "Пятьсот",
+          "pron": "pyat'sot",
+          "uz": "Besh yuz"
+        },
+        {
+          "ru": "Тысяча",
+          "pron": "tisyacha",
+          "uz": "Ming"
+        },
+        {
+          "ru": "Миллион",
+          "pron": "million",
+          "uz": "Million"
+        },
+        {
+          "ru": "Первый",
+          "pron": "perviy",
+          "uz": "Birinchi"
+        },
+        {
+          "ru": "Второй",
+          "pron": "vtaroy",
+          "uz": "Ikkinchi"
+        },
+        {
+          "ru": "Третий",
+          "pron": "tretiy",
+          "uz": "Uchinchi"
+        },
+        {
+          "ru": "Последний",
+          "pron": "pasledniy",
+          "uz": "Oxirgi"
+        },
+        {
+          "ru": "Много",
+          "pron": "mnogo",
+          "uz": "Ko'p"
+        },
+        {
+          "ru": "Мало",
+          "pron": "malo",
+          "uz": "Kam / Oz"
+        },
+        {
+          "ru": "Несколько",
+          "pron": "neskal'ko",
+          "uz": "Bir nechta"
+        },
+        {
+          "ru": "Сколько?",
+          "pron": "skol'ko?",
+          "uz": "Qancha? / Nechta?"
+        },
+        {
+          "ru": "Достаточно",
+          "pron": "dastatochno",
+          "uz": "Yetarli"
+        },
+        {
+          "ru": "Слишком",
+          "pron": "slishkom",
+          "uz": "Haddan tashqari"
+        },
+        {
+          "ru": "Половина",
+          "pron": "palavina",
+          "uz": "Yarim"
+        },
+        {
+          "ru": "Четверть",
+          "pron": "chetvert'",
+          "uz": "Chorak"
+        },
+        {
+          "ru": "Пара",
+          "pron": "para",
+          "uz": "Juft"
+        },
+        {
+          "ru": "Процент",
+          "pron": "pratsent",
+          "uz": "Foiz"
+        },
+        {
+          "ru": "Килограмм",
+          "pron": "kilagramm",
+          "uz": "Kilogramm"
+        },
+        {
+          "ru": "Грамм",
+          "pron": "gramm",
+          "uz": "Gramm"
+        },
+        {
+          "ru": "Литр",
+          "pron": "litr",
+          "uz": "Litr"
+        },
+        {
+          "ru": "Метр",
+          "pron": "metr",
+          "uz": "Metr"
+        },
+        {
+          "ru": "Километр",
+          "pron": "kilametr",
+          "uz": "Kilometr"
+        },
+        {
+          "ru": "Сантиметр",
+          "pron": "santimetr",
+          "uz": "Santimetr"
+        },
+        {
+          "ru": "Вес",
+          "pron": "ves",
+          "uz": "Og'irlik / Vazn"
+        },
+        {
+          "ru": "Размер",
+          "pron": "razmer",
+          "uz": "O'lcham"
+        },
+        {
+          "ru": "Количество",
+          "pron": "kalichestvo",
+          "uz": "Miqdor"
+        }
+      ]
+    },
+    {
+      "name": "5. Uy, xonalar va mebellar",
+      "words": [
+        {
+          "ru": "Дом",
+          "pron": "dom",
+          "uz": "Uy"
+        },
+        {
+          "ru": "Квартира",
+          "pron": "kvartira",
+          "uz": "Kvartira"
+        },
+        {
+          "ru": "Этаж",
+          "pron": "etaj",
+          "uz": "Qavat"
+        },
+        {
+          "ru": "Подъезд",
+          "pron": "pad'yezd",
+          "uz": "Yo'lak / Kirish qismi"
+        },
+        {
+          "ru": "Лифт",
+          "pron": "lift",
+          "uz": "Lift"
+        },
+        {
+          "ru": "Лестница",
+          "pron": "lestnitsa",
+          "uz": "Zina"
+        },
+        {
+          "ru": "Дверь",
+          "pron": "dver'",
+          "uz": "Eshik"
+        },
+        {
+          "ru": "Окно",
+          "pron": "akno",
+          "uz": "Deraza"
+        },
+        {
+          "ru": "Стена",
+          "pron": "stena",
+          "uz": "Devor"
+        },
+        {
+          "ru": "Пол",
+          "pron": "pol",
+          "uz": "Pol (yer)"
+        },
+        {
+          "ru": "Потолок",
+          "pron": "patalok",
+          "uz": "Shift"
+        },
+        {
+          "ru": "Крыша",
+          "pron": "krisha",
+          "uz": "Tom"
+        },
+        {
+          "ru": "Балкон",
+          "pron": "balkon",
+          "uz": "Balkon"
+        },
+        {
+          "ru": "Комната",
+          "pron": "komnata",
+          "uz": "Xona"
+        },
+        {
+          "ru": "Гостиная",
+          "pron": "gastinaya",
+          "uz": "Mehmonxona"
+        },
+        {
+          "ru": "Спальня",
+          "pron": "spal'nya",
+          "uz": "Yotoqxona"
+        },
+        {
+          "ru": "Кухня",
+          "pron": "kuxnya",
+          "uz": "Oshxona"
+        },
+        {
+          "ru": "Ванная комната",
+          "pron": "vannaya komnata",
+          "uz": "Vannaxona / Hammom"
+        },
+        {
+          "ru": "Туалет",
+          "pron": "tualet",
+          "uz": "Hojatxona"
+        },
+        {
+          "ru": "Прихожая",
+          "pron": "prixojaya",
+          "uz": "Dahliz"
+        },
+        {
+          "ru": "Двор",
+          "pron": "dvor",
+          "uz": "Hovli"
+        },
+        {
+          "ru": "Сад",
+          "pron": "sad",
+          "uz": "Bog'"
+        },
+        {
+          "ru": "Гараж",
+          "pron": "garaj",
+          "uz": "Garaj"
+        },
+        {
+          "ru": "Ключ",
+          "pron": "klyuch",
+          "uz": "Kalit"
+        },
+        {
+          "ru": "Замок",
+          "pron": "zamok",
+          "uz": "Qulf"
+        },
+        {
+          "ru": "Мебель",
+          "pron": "mebel'",
+          "uz": "Mebel"
+        },
+        {
+          "ru": "Стол",
+          "pron": "stol",
+          "uz": "Stol"
+        },
+        {
+          "ru": "Стул",
+          "pron": "stul",
+          "uz": "Stul"
+        },
+        {
+          "ru": "Кресло",
+          "pron": "kreslo",
+          "uz": "Kreslo"
+        },
+        {
+          "ru": "Диван",
+          "pron": "divan",
+          "uz": "Divan"
+        },
+        {
+          "ru": "Кровать",
+          "pron": "kravat'",
+          "uz": "Karavot"
+        },
+        {
+          "ru": "Шкаф",
+          "pron": "shkaf",
+          "uz": "Shkaf"
+        },
+        {
+          "ru": "Полка",
+          "pron": "polka",
+          "uz": "Tokcha / Javon"
+        },
+        {
+          "ru": "Зеркало",
+          "pron": "zerkalo",
+          "uz": "Ko'zgu / Oyna"
+        },
+        {
+          "ru": "Ковёр",
+          "pron": "kavyor",
+          "uz": "Gilam"
+        },
+        {
+          "ru": "Занавеска",
+          "pron": "zanaveska",
+          "uz": "Parda"
+        },
+        {
+          "ru": "Подушка",
+          "pron": "padushka",
+          "uz": "Yostiq"
+        },
+        {
+          "ru": "Одеяло",
+          "pron": "adeyalo",
+          "uz": "Ko'rpa / Adyol"
+        },
+        {
+          "ru": "Простыня",
+          "pron": "prastinya",
+          "uz": "Choyshab"
+        },
+        {
+          "ru": "Полотенце",
+          "pron": "palatentse",
+          "uz": "Sochiq"
+        },
+        {
+          "ru": "Лампа",
+          "pron": "lampa",
+          "uz": "Chiroq / Lampa"
+        },
+        {
+          "ru": "Люстра",
+          "pron": "lyustra",
+          "uz": "Qandil"
+        },
+        {
+          "ru": "Розетка",
+          "pron": "razetka",
+          "uz": "Rozetka"
+        },
+        {
+          "ru": "Холодильник",
+          "pron": "xaladil'nik",
+          "uz": "Muzlatkich"
+        },
+        {
+          "ru": "Плита",
+          "pron": "plita",
+          "uz": "Gaz plitasi"
+        },
+        {
+          "ru": "Стиральная машина",
+          "pron": "stiral'naya mashina",
+          "uz": "Kir yuvish mashinasi"
+        },
+        {
+          "ru": "Пылесос",
+          "pron": "pilesos",
+          "uz": "Changyutgich"
+        },
+        {
+          "ru": "Кондиционер",
+          "pron": "kanditsioner",
+          "uz": "Konditsioner"
+        },
+        {
+          "ru": "Обогреватель",
+          "pron": "abagrevetel'",
+          "uz": "Isitgich"
+        },
+        {
+          "ru": "Уборка",
+          "pron": "uborka",
+          "uz": "Tozalash / Yig'ishtirish"
+        }
+      ]
+    },
+    {
+      "name": "6. Oziq-ovqat va ichimliklar",
+      "words": [
+        {
+          "ru": "Еда",
+          "pron": "yeda",
+          "uz": "Ovqat / Taom"
+        },
+        {
+          "ru": "Завтрак",
+          "pron": "zavtrak",
+          "uz": "Nonushta"
+        },
+        {
+          "ru": "Обед",
+          "pron": "abed",
+          "uz": "Tushlik"
+        },
+        {
+          "ru": "Ужин",
+          "pron": "ujin",
+          "uz": "Kechki ovqat"
+        },
+        {
+          "ru": "Хлеб",
+          "pron": "xleb",
+          "uz": "Non"
+        },
+        {
+          "ru": "Лепёшка",
+          "pron": "lepyoshka",
+          "uz": "Patir / Tandir non"
+        },
+        {
+          "ru": "Масло",
+          "pron": "maslo",
+          "uz": "Sariyog' / Yog'"
+        },
+        {
+          "ru": "Сыр",
+          "pron": "sir",
+          "uz": "Pishloq"
+        },
+        {
+          "ru": "Творог",
+          "pron": "tvarog",
+          "uz": "Tvorog / Suzma"
+        },
+        {
+          "ru": "Сметана",
+          "pron": "smetana",
+          "uz": "Smetana / Qaymoq"
+        },
+        {
+          "ru": "Молоко",
+          "pron": "malako",
+          "uz": "Sut"
+        },
+        {
+          "ru": "Кефир",
+          "pron": "kefir",
+          "uz": "Kefir / Qatiq"
+        },
+        {
+          "ru": "Йогурт",
+          "pron": "yogurt",
+          "uz": "Yogurt"
+        },
+        {
+          "ru": "Яйцо",
+          "pron": "yaytso",
+          "uz": "Tuxum"
+        },
+        {
+          "ru": "Мясо",
+          "pron": "myaso",
+          "uz": "Go'sht"
+        },
+        {
+          "ru": "Говядина",
+          "pron": "gavyadina",
+          "uz": "Mol go'shti"
+        },
+        {
+          "ru": "Баранина",
+          "pron": "baranina",
+          "uz": "Qo'y go'shti"
+        },
+        {
+          "ru": "Курица",
+          "pron": "kuritsa",
+          "uz": "Tovuq go'shti"
+        },
+        {
+          "ru": "Рыба",
+          "pron": "riba",
+          "uz": "Baliq"
+        },
+        {
+          "ru": "Колбаса",
+          "pron": "kalbasa",
+          "uz": "Kolbasa"
+        },
+        {
+          "ru": "Рис",
+          "pron": "ris",
+          "uz": "Guruch"
+        },
+        {
+          "ru": "Гречка",
+          "pron": "grechka",
+          "uz": "Grechixa"
+        },
+        {
+          "ru": "Макароны",
+          "pron": "makaroni",
+          "uz": "Makaron"
+        },
+        {
+          "ru": "Лапша",
+          "pron": "lapsha",
+          "uz": "Lag'mon / Ugra"
+        },
+        {
+          "ru": "Суп",
+          "pron": "sup",
+          "uz": "Sho'rva"
+        },
+        {
+          "ru": "Каша",
+          "pron": "kasha",
+          "uz": "Bo'tqa"
+        },
+        {
+          "ru": "Салат",
+          "pron": "salat",
+          "uz": "Salat"
+        },
+        {
+          "ru": "Плов",
+          "pron": "plov",
+          "uz": "Osh / Palov"
+        },
+        {
+          "ru": "Шашлык",
+          "pron": "shashlik",
+          "uz": "Kabob / Shashlik"
+        },
+        {
+          "ru": "Пирог",
+          "pron": "pirog",
+          "uz": "Pirog"
+        },
+        {
+          "ru": "Сахар",
+          "pron": "saxar",
+          "uz": "Shakar"
+        },
+        {
+          "ru": "Соль",
+          "pron": "sol'",
+          "uz": "Tuz"
+        },
+        {
+          "ru": "Перец",
+          "pron": "perets",
+          "uz": "Murch / Qalampir"
+        },
+        {
+          "ru": "Мёд",
+          "pron": "myod",
+          "uz": "Asal"
+        },
+        {
+          "ru": "Варенье",
+          "pron": "varen'ye",
+          "uz": "Murabbo"
+        },
+        {
+          "ru": "Шоколад",
+          "pron": "shakalad",
+          "uz": "Shokolad"
+        },
+        {
+          "ru": "Мороженое",
+          "pron": "marojenoye",
+          "uz": "Muzqaymoq"
+        },
+        {
+          "ru": "Торт",
+          "pron": "tort",
+          "uz": "Tort"
+        },
+        {
+          "ru": "Печенье",
+          "pron": "pechen'ye",
+          "uz": "Pechene"
+        },
+        {
+          "ru": "Конфета",
+          "pron": "kanfeta",
+          "uz": "Konfet"
+        },
+        {
+          "ru": "Напиток",
+          "pron": "napitok",
+          "uz": "Ichimlik"
+        },
+        {
+          "ru": "Вода",
+          "pron": "vada",
+          "uz": "Suv"
+        },
+        {
+          "ru": "Чай",
+          "pron": "chay",
+          "uz": "Choy"
+        },
+        {
+          "ru": "Кофе",
+          "pron": "kofe",
+          "uz": "Qahva / Kofe"
+        },
+        {
+          "ru": "Сок",
+          "pron": "sok",
+          "uz": "Sharbat"
+        },
+        {
+          "ru": "Лимонад",
+          "pron": "limanad",
+          "uz": "Limonad"
+        },
+        {
+          "ru": "Компот",
+          "pron": "kampot",
+          "uz": "Kompot"
+        },
+        {
+          "ru": "Бутерброд",
+          "pron": "buterbrod",
+          "uz": "Buterbrod"
+        },
+        {
+          "ru": "Мука",
+          "pron": "muka",
+          "uz": "Un"
+        },
+        {
+          "ru": "Растительное масло",
+          "pron": "rastitel'noye maslo",
+          "uz": "O'simlik yog'i"
+        }
+      ]
+    },
+    {
+      "name": "7. Meva-sabzavotlar va oshxona",
+      "words": [
+        {
+          "ru": "Фрукты",
+          "pron": "frukti",
+          "uz": "Mevalar"
+        },
+        {
+          "ru": "Овощи",
+          "pron": "ovashchi",
+          "uz": "Sabzavotlar"
+        },
+        {
+          "ru": "Яблоко",
+          "pron": "yabloko",
+          "uz": "Olma"
+        },
+        {
+          "ru": "Груша",
+          "pron": "grusha",
+          "uz": "Nok"
+        },
+        {
+          "ru": "Банан",
+          "pron": "banan",
+          "uz": "Banan"
+        },
+        {
+          "ru": "Апельсин",
+          "pron": "apel'sin",
+          "uz": "Apelsin"
+        },
+        {
+          "ru": "Лимон",
+          "pron": "limon",
+          "uz": "Limon"
+        },
+        {
+          "ru": "Виноград",
+          "pron": "vinagrad",
+          "uz": "Uzum"
+        },
+        {
+          "ru": "Арбуз",
+          "pron": "arbuz",
+          "uz": "Tarvuz"
+        },
+        {
+          "ru": "Дыня",
+          "pron": "dinya",
+          "uz": "Qovun"
+        },
+        {
+          "ru": "Персик",
+          "pron": "persik",
+          "uz": "Shaftoli"
+        },
+        {
+          "ru": "Абрикос",
+          "pron": "abrikos",
+          "uz": "O'rik"
+        },
+        {
+          "ru": "Слива",
+          "pron": "sliva",
+          "uz": "Olxo'ri"
+        },
+        {
+          "ru": "Вишня",
+          "pron": "vishnya",
+          "uz": "Olcha"
+        },
+        {
+          "ru": "Клубника",
+          "pron": "klubnika",
+          "uz": "Qulupnay"
+        },
+        {
+          "ru": "Гранат",
+          "pron": "granat",
+          "uz": "Anor"
+        },
+        {
+          "ru": "Помидор",
+          "pron": "pamidar",
+          "uz": "Pomidor"
+        },
+        {
+          "ru": "Огурец",
+          "pron": "agurets",
+          "uz": "Bodring"
+        },
+        {
+          "ru": "Картофель",
+          "pron": "kartofel'",
+          "uz": "Kartoshka"
+        },
+        {
+          "ru": "Лук",
+          "pron": "luk",
+          "uz": "Piyoz"
+        },
+        {
+          "ru": "Чеснок",
+          "pron": "chesnok",
+          "uz": "Sarimsoq"
+        },
+        {
+          "ru": "Морковь",
+          "pron": "markov'",
+          "uz": "Sabzi"
+        },
+        {
+          "ru": "Капуста",
+          "pron": "kapusta",
+          "uz": "Karam"
+        },
+        {
+          "ru": "Свёкла",
+          "pron": "svyokla",
+          "uz": "Lavlagi"
+        },
+        {
+          "ru": "Болгарский перец",
+          "pron": "balgarskiy perets",
+          "uz": "Bulg'or qalampiri"
+        },
+        {
+          "ru": "Баклажан",
+          "pron": "baklajan",
+          "uz": "Baqlajon"
+        },
+        {
+          "ru": "Кабачок",
+          "pron": "kabachok",
+          "uz": "Qovoqcha"
+        },
+        {
+          "ru": "Тыква",
+          "pron": "tikva",
+          "uz": "Qovoq"
+        },
+        {
+          "ru": "Зелень",
+          "pron": "zelen'",
+          "uz": "Ko'kat"
+        },
+        {
+          "ru": "Укроп",
+          "pron": "ukrop",
+          "uz": "Ukrop / Shivit"
+        },
+        {
+          "ru": "Петрушка",
+          "pron": "petrushka",
+          "uz": "Petrushka"
+        },
+        {
+          "ru": "Грибы",
+          "pron": "gribi",
+          "uz": "Qo'ziqorin"
+        },
+        {
+          "ru": "Орехи",
+          "pron": "orexi",
+          "uz": "Yong'oqlar"
+        },
+        {
+          "ru": "Посуда",
+          "pron": "pasuda",
+          "uz": "Idish-tovoq"
+        },
+        {
+          "ru": "Тарелка",
+          "pron": "tarelka",
+          "uz": "Lagan / Tarelka"
+        },
+        {
+          "ru": "Миска",
+          "pron": "miska",
+          "uz": "Kosa / Tovoqcha"
+        },
+        {
+          "ru": "Чашка",
+          "pron": "chashka",
+          "uz": "Finjon / Piyola"
+        },
+        {
+          "ru": "Стакан",
+          "pron": "stakan",
+          "uz": "Stakan"
+        },
+        {
+          "ru": "Ложка",
+          "pron": "lojka",
+          "uz": "Qoshiq"
+        },
+        {
+          "ru": "Вилка",
+          "pron": "vilka",
+          "uz": "Sanchqi"
+        },
+        {
+          "ru": "Нож",
+          "pron": "noj",
+          "uz": "Pichoq"
+        },
+        {
+          "ru": "Салфетка",
+          "pron": "salfetka",
+          "uz": "Salfetka"
+        },
+        {
+          "ru": "Кастрюля",
+          "pron": "kastryulya",
+          "uz": "Kastryulka / Qozon"
+        },
+        {
+          "ru": "Сковорода",
+          "pron": "skavarada",
+          "uz": "Tova"
+        },
+        {
+          "ru": "Чайник",
+          "pron": "chaynik",
+          "uz": "Choynak"
+        },
+        {
+          "ru": "Разделочная доска",
+          "pron": "razdelachnaya daska",
+          "uz": "Taxtakach"
+        },
+        {
+          "ru": "Духовка",
+          "pron": "duxovka",
+          "uz": "Duxovka"
+        },
+        {
+          "ru": "Микроволновка",
+          "pron": "mikravalnovka",
+          "uz": "Mikroto'lqinli pech"
+        },
+        {
+          "ru": "Рецепт",
+          "pron": "retsept",
+          "uz": "Retsept"
+        },
+        {
+          "ru": "Вкус",
+          "pron": "vkus",
+          "uz": "Ta'm / Maza"
+        }
+      ]
+    },
+    {
+      "name": "8. Kiyim-kechak va ranglar",
+      "words": [
+        {
+          "ru": "Одежда",
+          "pron": "adejda",
+          "uz": "Kiyim-kechak"
+        },
+        {
+          "ru": "Обувь",
+          "pron": "obuv'",
+          "uz": "Poyabzal"
+        },
+        {
+          "ru": "Рубашка",
+          "pron": "rubashka",
+          "uz": "Ko'ylak (erkaklar)"
+        },
+        {
+          "ru": "Футболка",
+          "pron": "futbolka",
+          "uz": "Futbolka"
+        },
+        {
+          "ru": "Брюки",
+          "pron": "bryuki",
+          "uz": "Shim"
+        },
+        {
+          "ru": "Джинсы",
+          "pron": "djinsi",
+          "uz": "Jinsi shim"
+        },
+        {
+          "ru": "Шорты",
+          "pron": "shorti",
+          "uz": "Shorti"
+        },
+        {
+          "ru": "Юбка",
+          "pron": "yubka",
+          "uz": "Yubka"
+        },
+        {
+          "ru": "Платье",
+          "pron": "plat'ye",
+          "uz": "Ko'ylak (ayollar)"
+        },
+        {
+          "ru": "Костюм",
+          "pron": "kastyum",
+          "uz": "Kostyum"
+        },
+        {
+          "ru": "Пиджак",
+          "pron": "pidjak",
+          "uz": "Pidjak"
+        },
+        {
+          "ru": "Свитер",
+          "pron": "sviter",
+          "uz": "Sviter"
+        },
+        {
+          "ru": "Куртка",
+          "pron": "kurtka",
+          "uz": "Kurtka"
+        },
+        {
+          "ru": "Пальто",
+          "pron": "pal'to",
+          "uz": "Palto"
+        },
+        {
+          "ru": "Пуховик",
+          "pron": "puxavik",
+          "uz": "Qishki qalin kurtka"
+        },
+        {
+          "ru": "Шапка",
+          "pron": "shapka",
+          "uz": "Shapka / Bosh kiyim"
+        },
+        {
+          "ru": "Шарф",
+          "pron": "sharf",
+          "uz": "Sharf"
+        },
+        {
+          "ru": "Перчатки",
+          "pron": "perchatki",
+          "uz": "Qo'lqop"
+        },
+        {
+          "ru": "Носки",
+          "pron": "naski",
+          "uz": "Paypoq"
+        },
+        {
+          "ru": "Ремень",
+          "pron": "remen'",
+          "uz": "Kamar"
+        },
+        {
+          "ru": "Галстук",
+          "pron": "galstuk",
+          "uz": "Galstuk"
+        },
+        {
+          "ru": "Нижнее бельё",
+          "pron": "nijneye bel'yo",
+          "uz": "Ichki kiyim"
+        },
+        {
+          "ru": "Пижама",
+          "pron": "pijama",
+          "uz": "Pijama"
+        },
+        {
+          "ru": "Туфли",
+          "pron": "tufli",
+          "uz": "Tufli"
+        },
+        {
+          "ru": "Кроссовки",
+          "pron": "krassovki",
+          "uz": "Krossovka"
+        },
+        {
+          "ru": "Ботинки",
+          "pron": "batinki",
+          "uz": "Botinka"
+        },
+        {
+          "ru": "Сапоги",
+          "pron": "sapagi",
+          "uz": "Etik"
+        },
+        {
+          "ru": "Тапочки",
+          "pron": "tapachki",
+          "uz": "Shippak"
+        },
+        {
+          "ru": "Очки",
+          "pron": "achki",
+          "uz": "Ko'zoynak"
+        },
+        {
+          "ru": "Зонт",
+          "pron": "zont",
+          "uz": "Soyabon"
+        },
+        {
+          "ru": "Сумка",
+          "pron": "sumka",
+          "uz": "Sumka"
+        },
+        {
+          "ru": "Рюкзак",
+          "pron": "ryukzak",
+          "uz": "Ryukzak"
+        },
+        {
+          "ru": "Кошелёк",
+          "pron": "kashelyok",
+          "uz": "Hamyon"
+        },
+        {
+          "ru": "Кольцо",
+          "pron": "kal'tso",
+          "uz": "Uzuk"
+        },
+        {
+          "ru": "Часы",
+          "pron": "chasi",
+          "uz": "Soat (qo'l / devor)"
+        },
+        {
+          "ru": "Цвет",
+          "pron": "tsvet",
+          "uz": "Rang"
+        },
+        {
+          "ru": "Белый",
+          "pron": "beliy",
+          "uz": "Oq"
+        },
+        {
+          "ru": "Чёрный",
+          "pron": "chyorniy",
+          "uz": "Qora"
+        },
+        {
+          "ru": "Красный",
+          "pron": "krasniy",
+          "uz": "Qizil"
+        },
+        {
+          "ru": "Синий",
+          "pron": "siniy",
+          "uz": "Ko'k (to'q)"
+        },
+        {
+          "ru": "Голубой",
+          "pron": "galuboy",
+          "uz": "Havorang / Och ko'k"
+        },
+        {
+          "ru": "Зелёный",
+          "pron": "zelyoniy",
+          "uz": "Yashil"
+        },
+        {
+          "ru": "Жёлтый",
+          "pron": "jyoltiy",
+          "uz": "Sariq"
+        },
+        {
+          "ru": "Оранжевый",
+          "pron": "aranjeviy",
+          "uz": "To'q sariq / Apelsin rang"
+        },
+        {
+          "ru": "Коричневый",
+          "pron": "karichneviy",
+          "uz": "Jigarrang"
+        },
+        {
+          "ru": "Серый",
+          "pron": "seriy",
+          "uz": "Kulrang"
+        },
+        {
+          "ru": "Розовый",
+          "pron": "rozaviy",
+          "uz": "Pushti"
+        },
+        {
+          "ru": "Фиолетовый",
+          "pron": "fialetaviy",
+          "uz": "Binafsha rang"
+        },
+        {
+          "ru": "Светлый",
+          "pron": "svetliy",
+          "uz": "Och (rang) / Yorug'"
+        },
+        {
+          "ru": "Тёмный",
+          "pron": "tyomniy",
+          "uz": "To'q (rang) / Qorong'i"
+        }
+      ]
+    },
+    {
+      "name": "9. Inson tanasi va sog‘liq (shifoxona)",
+      "words": [
+        {
+          "ru": "Тело",
+          "pron": "telo",
+          "uz": "Tana"
+        },
+        {
+          "ru": "Голова",
+          "pron": "galava",
+          "uz": "Bosh"
+        },
+        {
+          "ru": "Лицо",
+          "pron": "litso",
+          "uz": "Yuz"
+        },
+        {
+          "ru": "Волосы",
+          "pron": "volasi",
+          "uz": "Soch"
+        },
+        {
+          "ru": "Глаз",
+          "pron": "glaz",
+          "uz": "Ko'z"
+        },
+        {
+          "ru": "Ухо",
+          "pron": "uxo",
+          "uz": "Quloq"
+        },
+        {
+          "ru": "Нос",
+          "pron": "nos",
+          "uz": "Burun"
+        },
+        {
+          "ru": "Рот",
+          "pron": "rot",
+          "uz": "Og'iz"
+        },
+        {
+          "ru": "Губа",
+          "pron": "guba",
+          "uz": "Lab"
+        },
+        {
+          "ru": "Зуб",
+          "pron": "zub",
+          "uz": "Tish"
+        },
+        {
+          "ru": "Язык",
+          "pron": "yazik",
+          "uz": "Til"
+        },
+        {
+          "ru": "Шея",
+          "pron": "sheya",
+          "uz": "Bo'yin"
+        },
+        {
+          "ru": "Плечо",
+          "pron": "plecho",
+          "uz": "Yelka"
+        },
+        {
+          "ru": "Рука",
+          "pron": "ruka",
+          "uz": "Qo'l"
+        },
+        {
+          "ru": "Палец",
+          "pron": "palets",
+          "uz": "Barmoq"
+        },
+        {
+          "ru": "Нога",
+          "pron": "naga",
+          "uz": "Oyoq"
+        },
+        {
+          "ru": "Колено",
+          "pron": "kaleno",
+          "uz": "Tizza"
+        },
+        {
+          "ru": "Спина",
+          "pron": "spina",
+          "uz": "Orqa / Bel"
+        },
+        {
+          "ru": "Грудь",
+          "pron": "grud'",
+          "uz": "Ko'krak"
+        },
+        {
+          "ru": "Живот",
+          "pron": "jivot",
+          "uz": "Qorin"
+        },
+        {
+          "ru": "Сердце",
+          "pron": "serdtse",
+          "uz": "Yurak"
+        },
+        {
+          "ru": "Желудок",
+          "pron": "jeludak",
+          "uz": "Oshqozon"
+        },
+        {
+          "ru": "Лёгкие",
+          "pron": "lyogkiye",
+          "uz": "O'pka"
+        },
+        {
+          "ru": "Кожа",
+          "pron": "koja",
+          "uz": "Teri"
+        },
+        {
+          "ru": "Кровь",
+          "pron": "krov'",
+          "uz": "Qon"
+        },
+        {
+          "ru": "Кость",
+          "pron": "kost'",
+          "uz": "Suyak"
+        },
+        {
+          "ru": "Здоровье",
+          "pron": "zdarov'ye",
+          "uz": "Sog'liq"
+        },
+        {
+          "ru": "Болезнь",
+          "pron": "balezn'",
+          "uz": "Kasallik"
+        },
+        {
+          "ru": "Боль",
+          "pron": "bol'",
+          "uz": "Og'riq"
+        },
+        {
+          "ru": "Температура",
+          "pron": "temperatura",
+          "uz": "Harorat / Isitma"
+        },
+        {
+          "ru": "Насморк",
+          "pron": "nasmork",
+          "uz": "Tumov"
+        },
+        {
+          "ru": "Кашель",
+          "pron": "kashel'",
+          "uz": "Yo'tal"
+        },
+        {
+          "ru": "Простуда",
+          "pron": "prastuda",
+          "uz": "Shamollash"
+        },
+        {
+          "ru": "Аллергия",
+          "pron": "allergiya",
+          "uz": "Allergiya"
+        },
+        {
+          "ru": "Давление",
+          "pron": "davleniye",
+          "uz": "Qon bosimi"
+        },
+        {
+          "ru": "Рана",
+          "pron": "rana",
+          "uz": "Yara / Jarohat"
+        },
+        {
+          "ru": "Больница",
+          "pron": "bal'nitsa",
+          "uz": "Kasalxona"
+        },
+        {
+          "ru": "Поликлиника",
+          "pron": "paliklinika",
+          "uz": "Poliklinika"
+        },
+        {
+          "ru": "Аптека",
+          "pron": "apteka",
+          "uz": "Dorixona"
+        },
+        {
+          "ru": "Скорая помощь",
+          "pron": "skoraya pomashch'",
+          "uz": "Tez yordam"
+        },
+        {
+          "ru": "Лекарство",
+          "pron": "lekarstvo",
+          "uz": "Dori"
+        },
+        {
+          "ru": "Таблетка",
+          "pron": "tabletka",
+          "uz": "Tabletka / Dori"
+        },
+        {
+          "ru": "Укол",
+          "pron": "ukol",
+          "uz": "Ukol"
+        },
+        {
+          "ru": "Рецепт врача",
+          "pron": "retsept vracha",
+          "uz": "Shifokor retsepti"
+        },
+        {
+          "ru": "Прививка",
+          "pron": "privivka",
+          "uz": "Emlash / Vaksina"
+        },
+        {
+          "ru": "Анализ",
+          "pron": "analiz",
+          "uz": "Tahlil (analiz)"
+        },
+        {
+          "ru": "Рентген",
+          "pron": "rentgen",
+          "uz": "Rentgen"
+        },
+        {
+          "ru": "Бинт",
+          "pron": "bint",
+          "uz": "Bint"
+        },
+        {
+          "ru": "Градусник",
+          "pron": "gradusnik",
+          "uz": "Termometr"
+        },
+        {
+          "ru": "Самочувствие",
+          "pron": "samachuvstviye",
+          "uz": "Ahvol / O'zini his qilish"
+        }
+      ]
+    },
+    {
+      "name": "10. Kasblar, ish va ofis",
+      "words": [
+        {
+          "ru": "Работа",
+          "pron": "rabota",
+          "uz": "Ish"
+        },
+        {
+          "ru": "Профессия",
+          "pron": "prafessiya",
+          "uz": "Kasb"
+        },
+        {
+          "ru": "Карьера",
+          "pron": "kar'yera",
+          "uz": "Karyera / Martaba"
+        },
+        {
+          "ru": "Офис",
+          "pron": "ofis",
+          "uz": "Ofis"
+        },
+        {
+          "ru": "Компания",
+          "pron": "kampaniya",
+          "uz": "Kompaniya / Shirkat"
+        },
+        {
+          "ru": "Начальник",
+          "pron": "nachal'nik",
+          "uz": "Boshliq"
+        },
+        {
+          "ru": "Коллега",
+          "pron": "kallega",
+          "uz": "Hamkasb"
+        },
+        {
+          "ru": "Сотрудник",
+          "pron": "satrudnik",
+          "uz": "Xodim"
+        },
+        {
+          "ru": "Клиент",
+          "pron": "kliyent",
+          "uz": "Mijoz"
+        },
+        {
+          "ru": "Зарплата",
+          "pron": "zarplata",
+          "uz": "Maosh / Oylik"
+        },
+        {
+          "ru": "Отпуск",
+          "pron": "otpusk",
+          "uz": "Ta'til"
+        },
+        {
+          "ru": "Собеседование",
+          "pron": "sabesedavaniye",
+          "uz": "Ish suhbati"
+        },
+        {
+          "ru": "Резюме",
+          "pron": "rezyume",
+          "uz": "Rezyume"
+        },
+        {
+          "ru": "Договор",
+          "pron": "dagavor",
+          "uz": "Shartnoma"
+        },
+        {
+          "ru": "Документ",
+          "pron": "dakument",
+          "uz": "Hujjat"
+        },
+        {
+          "ru": "Подпись",
+          "pron": "podpis'",
+          "uz": "Imzo"
+        },
+        {
+          "ru": "Печать",
+          "pron": "pechat'",
+          "uz": "Muhr"
+        },
+        {
+          "ru": "Встреча",
+          "pron": "vstrecha",
+          "uz": "Uchrashuv"
+        },
+        {
+          "ru": "Совещание",
+          "pron": "saveshchaniye",
+          "uz": "Majlis / Yig'ilish"
+        },
+        {
+          "ru": "Проект",
+          "pron": "prayekt",
+          "uz": "Loyiha"
+        },
+        {
+          "ru": "Задача",
+          "pron": "zadacha",
+          "uz": "Vazifa / Topshiriq"
+        },
+        {
+          "ru": "Отчёт",
+          "pron": "atchyot",
+          "uz": "Hisobot"
+        },
+        {
+          "ru": "Компьютер",
+          "pron": "kampyuter",
+          "uz": "Kompyuter"
+        },
+        {
+          "ru": "Ноутбук",
+          "pron": "noutbuk",
+          "uz": "Noutbuk"
+        },
+        {
+          "ru": "Принтер",
+          "pron": "printer",
+          "uz": "Printer"
+        },
+        {
+          "ru": "Врач",
+          "pron": "vrach",
+          "uz": "Shifokor"
+        },
+        {
+          "ru": "Учитель",
+          "pron": "uchitel'",
+          "uz": "O'qituvchi"
+        },
+        {
+          "ru": "Инженер",
+          "pron": "injener",
+          "uz": "Muhandis"
+        },
+        {
+          "ru": "Программист",
+          "pron": "pragrammist",
+          "uz": "Dasturchi"
+        },
+        {
+          "ru": "Бухгалтер",
+          "pron": "buxgalter",
+          "uz": "Buxgalter / Hisobchi"
+        },
+        {
+          "ru": "Юрист",
+          "pron": "yurist",
+          "uz": "Huquqshunos"
+        },
+        {
+          "ru": "Водитель",
+          "pron": "vaditel'",
+          "uz": "Haydovchi"
+        },
+        {
+          "ru": "Продавец",
+          "pron": "pradavets",
+          "uz": "Sotuvchi"
+        },
+        {
+          "ru": "Повар",
+          "pron": "povar",
+          "uz": "Oshpaz"
+        },
+        {
+          "ru": "Строитель",
+          "pron": "straitel'",
+          "uz": "Quruvchi"
+        },
+        {
+          "ru": "Полицейский",
+          "pron": "palitseyskiy",
+          "uz": "Politsiyachi"
+        },
+        {
+          "ru": "Пожарный",
+          "pron": "pajarniy",
+          "uz": "O't o'chiruvchi"
+        },
+        {
+          "ru": "Парикмахер",
+          "pron": "parikmaxer",
+          "uz": "Sartarosh"
+        },
+        {
+          "ru": "Журналист",
+          "pron": "jurnalist",
+          "uz": "Jurnalist"
+        },
+        {
+          "ru": "Переводчик",
+          "pron": "perevodchik",
+          "uz": "Tarjimon"
+        },
+        {
+          "ru": "Архитектор",
+          "pron": "arxitektor",
+          "uz": "Me'mor"
+        },
+        {
+          "ru": "Электрик",
+          "pron": "elektrik",
+          "uz": "Elektrik"
+        },
+        {
+          "ru": "Механик",
+          "pron": "mexanik",
+          "uz": "Mexanik"
+        },
+        {
+          "ru": "Фермер",
+          "pron": "fermer",
+          "uz": "Fermer"
+        },
+        {
+          "ru": "Бизнесмен",
+          "pron": "biznesmen",
+          "uz": "Tadbirkor"
+        },
+        {
+          "ru": "Менеджер",
+          "pron": "menedjer",
+          "uz": "Menejer"
+        },
+        {
+          "ru": "Директор",
+          "pron": "direktor",
+          "uz": "Direktor"
+        },
+        {
+          "ru": "Официант",
+          "pron": "afitsiant",
+          "uz": "Ofitsiant"
+        },
+        {
+          "ru": "Стоматолог",
+          "pron": "stamatolog",
+          "uz": "Tish shifokori"
+        },
+        {
+          "ru": "Плотник",
+          "pron": "plotnik",
+          "uz": "Duradgor"
+        }
+      ]
+    },
+    {
+      "name": "11. Ta’lim, maktab va universitet",
+      "words": [
+        {
+          "ru": "Школа",
+          "pron": "shkola",
+          "uz": "Maktab"
+        },
+        {
+          "ru": "Детский сад",
+          "pron": "detskiy sad",
+          "uz": "Bolalar bog'chasi"
+        },
+        {
+          "ru": "Класс",
+          "pron": "klass",
+          "uz": "Sinf / Dars xonasi"
+        },
+        {
+          "ru": "Урок",
+          "pron": "urok",
+          "uz": "Dars"
+        },
+        {
+          "ru": "Перемена",
+          "pron": "peremena",
+          "uz": "Tanaffus"
+        },
+        {
+          "ru": "Ученик",
+          "pron": "uchenik",
+          "uz": "O'quvchi"
+        },
+        {
+          "ru": "Студент",
+          "pron": "student",
+          "uz": "Talaba"
+        },
+        {
+          "ru": "Преподаватель",
+          "pron": "prepadavatel'",
+          "uz": "O'qituvchi / Domla (OTM)"
+        },
+        {
+          "ru": "Университет",
+          "pron": "universitet",
+          "uz": "Universitet"
+        },
+        {
+          "ru": "Факультет",
+          "pron": "fakul'tet",
+          "uz": "Fakultet"
+        },
+        {
+          "ru": "Лекция",
+          "pron": "lektsiya",
+          "uz": "Ma'ruza"
+        },
+        {
+          "ru": "Семинар",
+          "pron": "seminar",
+          "uz": "Seminar"
+        },
+        {
+          "ru": "Экзамен",
+          "pron": "ekzamen",
+          "uz": "Imtihon"
+        },
+        {
+          "ru": "Тест",
+          "pron": "test",
+          "uz": "Test / Sinov"
+        },
+        {
+          "ru": "Оценка",
+          "pron": "atsenka",
+          "uz": "Baho"
+        },
+        {
+          "ru": "Диплом",
+          "pron": "diplom",
+          "uz": "Diplom"
+        },
+        {
+          "ru": "Знания",
+          "pron": "znaniya",
+          "uz": "Bilimlar"
+        },
+        {
+          "ru": "Образование",
+          "pron": "abrazavaniye",
+          "uz": "Ta'lim"
+        },
+        {
+          "ru": "Книга",
+          "pron": "kniga",
+          "uz": "Kitob"
+        },
+        {
+          "ru": "Учебник",
+          "pron": "uchebnik",
+          "uz": "Darslik"
+        },
+        {
+          "ru": "Тетрадь",
+          "pron": "tetrad'",
+          "uz": "Daftar"
+        },
+        {
+          "ru": "Дневник",
+          "pron": "dnevnik",
+          "uz": "Kundalik"
+        },
+        {
+          "ru": "Словарь",
+          "pron": "slavar'",
+          "uz": "Lug'at"
+        },
+        {
+          "ru": "Библиотека",
+          "pron": "bibliateka",
+          "uz": "Kutubxona"
+        },
+        {
+          "ru": "Ручка",
+          "pron": "ruchka",
+          "uz": "Ruchka"
+        },
+        {
+          "ru": "Карандаш",
+          "pron": "karandash",
+          "uz": "Qalam"
+        },
+        {
+          "ru": "Ластик",
+          "pron": "lastik",
+          "uz": "O'chirg'ich"
+        },
+        {
+          "ru": "Линейка",
+          "pron": "lineyka",
+          "uz": "Chizg'ich"
+        },
+        {
+          "ru": "Доска",
+          "pron": "daska",
+          "uz": "Doska"
+        },
+        {
+          "ru": "Мел",
+          "pron": "mel",
+          "uz": "Bo'r"
+        },
+        {
+          "ru": "Парта",
+          "pron": "parta",
+          "uz": "Parta"
+        },
+        {
+          "ru": "Домашнее задание",
+          "pron": "damashneye zadaniye",
+          "uz": "Uy vazifasi"
+        },
+        {
+          "ru": "Сочинение",
+          "pron": "sachineniye",
+          "uz": "Insho"
+        },
+        {
+          "ru": "Вопрос",
+          "pron": "vapros",
+          "uz": "Savol"
+        },
+        {
+          "ru": "Ответ",
+          "pron": "atvet",
+          "uz": "Javob"
+        },
+        {
+          "ru": "Ошибка",
+          "pron": "ashibka",
+          "uz": "Xato"
+        },
+        {
+          "ru": "Правило",
+          "pron": "pravilo",
+          "uz": "Qoida"
+        },
+        {
+          "ru": "Пример",
+          "pron": "primer",
+          "uz": "Misol"
+        },
+        {
+          "ru": "Тема",
+          "pron": "tema",
+          "uz": "Mavzu"
+        },
+        {
+          "ru": "Страница",
+          "pron": "stranitsa",
+          "uz": "Sahifa / Bet"
+        },
+        {
+          "ru": "Глава",
+          "pron": "glava",
+          "uz": "Bob (kitob qismi)"
+        },
+        {
+          "ru": "Алфавит",
+          "pron": "alfavit",
+          "uz": "Alifbo"
+        },
+        {
+          "ru": "Буква",
+          "pron": "bukva",
+          "uz": "Harf"
+        },
+        {
+          "ru": "Слово",
+          "pron": "slovo",
+          "uz": "So'z"
+        },
+        {
+          "ru": "Предложение",
+          "pron": "predlojeniye",
+          "uz": "Gap"
+        },
+        {
+          "ru": "Математика",
+          "pron": "matematika",
+          "uz": "Matematika"
+        },
+        {
+          "ru": "История",
+          "pron": "istoriya",
+          "uz": "Tarix"
+        },
+        {
+          "ru": "Физика",
+          "pron": "fizika",
+          "uz": "Fizika"
+        },
+        {
+          "ru": "Химия",
+          "pron": "ximiya",
+          "uz": "Kimyo"
+        },
+        {
+          "ru": "Иностранный язык",
+          "pron": "inastranniy yazik",
+          "uz": "Chet tili"
+        }
+      ]
+    },
+    {
+      "name": "12. Transport, yo‘l va sayohat",
+      "words": [
+        {
+          "ru": "Транспорт",
+          "pron": "transport",
+          "uz": "Transport"
+        },
+        {
+          "ru": "Машина",
+          "pron": "mashina",
+          "uz": "Mashina / Avtomobil"
+        },
+        {
+          "ru": "Автобус",
+          "pron": "avtobus",
+          "uz": "Avtobus"
+        },
+        {
+          "ru": "Троллейбус",
+          "pron": "tralleybus",
+          "uz": "Trolleybus"
+        },
+        {
+          "ru": "Трамвай",
+          "pron": "tramvay",
+          "uz": "Tramvay"
+        },
+        {
+          "ru": "Метро",
+          "pron": "metro",
+          "uz": "Metro"
+        },
+        {
+          "ru": "Такси",
+          "pron": "taksi",
+          "uz": "Taksi"
+        },
+        {
+          "ru": "Поезд",
+          "pron": "poyezd",
+          "uz": "Poyezd"
+        },
+        {
+          "ru": "Электричка",
+          "pron": "elektrichka",
+          "uz": "Shahar atrofi poyezdi"
+        },
+        {
+          "ru": "Самолёт",
+          "pron": "samalyot",
+          "uz": "Samolyot"
+        },
+        {
+          "ru": "Вертолёт",
+          "pron": "vertalyot",
+          "uz": "Vertolyot"
+        },
+        {
+          "ru": "Корабль",
+          "pron": "karabl'",
+          "uz": "Kema"
+        },
+        {
+          "ru": "Лодка",
+          "pron": "lodka",
+          "uz": "Qayiq"
+        },
+        {
+          "ru": "Велосипед",
+          "pron": "velasiped",
+          "uz": "Velosiped"
+        },
+        {
+          "ru": "Мотоцикл",
+          "pron": "matatsikl",
+          "uz": "Mototsikl"
+        },
+        {
+          "ru": "Вокзал",
+          "pron": "vagzal",
+          "uz": "Vokzal"
+        },
+        {
+          "ru": "Аэропорт",
+          "pron": "aeraport",
+          "uz": "Aeroport"
+        },
+        {
+          "ru": "Остановка",
+          "pron": "astanovka",
+          "uz": "Bekat"
+        },
+        {
+          "ru": "Станция",
+          "pron": "stantsiya",
+          "uz": "Stansiya / Metro bekati"
+        },
+        {
+          "ru": "Дорога",
+          "pron": "daroga",
+          "uz": "Yo'l"
+        },
+        {
+          "ru": "Шоссе",
+          "pron": "shosse",
+          "uz": "Shosse / Katta yo'l"
+        },
+        {
+          "ru": "Перекрёсток",
+          "pron": "perekryostak",
+          "uz": "Chorraha"
+        },
+        {
+          "ru": "Светофор",
+          "pron": "svetafor",
+          "uz": "Svetofor"
+        },
+        {
+          "ru": "Тротуар",
+          "pron": "tratuar",
+          "uz": "Piyodalar yo'lkasi"
+        },
+        {
+          "ru": "Пешеход",
+          "pron": "peshexod",
+          "uz": "Piyoda"
+        },
+        {
+          "ru": "Мост",
+          "pron": "most",
+          "uz": "Ko'prik"
+        },
+        {
+          "ru": "Тоннель",
+          "pron": "tonnel'",
+          "uz": "Tunnel"
+        },
+        {
+          "ru": "Билет",
+          "pron": "bilet",
+          "uz": "Chipta / Bilet"
+        },
+        {
+          "ru": "Паспорт",
+          "pron": "pasport",
+          "uz": "Pasport"
+        },
+        {
+          "ru": "Виза",
+          "pron": "viza",
+          "uz": "Viza"
+        },
+        {
+          "ru": "Багаж",
+          "pron": "bagaj",
+          "uz": "Yuk / Bagaj"
+        },
+        {
+          "ru": "Чемодан",
+          "pron": "chemadan",
+          "uz": "Chamadon"
+        },
+        {
+          "ru": "Карта",
+          "pron": "karta",
+          "uz": "Xarita"
+        },
+        {
+          "ru": "Маршрут",
+          "pron": "marshrut",
+          "uz": "Yo'nalish"
+        },
+        {
+          "ru": "Путешествие",
+          "pron": "puteshestviye",
+          "uz": "Sayohat"
+        },
+        {
+          "ru": "Поездка",
+          "pron": "payezdka",
+          "uz": "Safar"
+        },
+        {
+          "ru": "Экскурсия",
+          "pron": "ekskursiya",
+          "uz": "Ekskursiya"
+        },
+        {
+          "ru": "Отель",
+          "pron": "otel'",
+          "uz": "Mehmonxona (otel)"
+        },
+        {
+          "ru": "Гостиница",
+          "pron": "gastinitsa",
+          "uz": "Mehmonxona"
+        },
+        {
+          "ru": "Бронь",
+          "pron": "bron'",
+          "uz": "Bron / Band qilish"
+        },
+        {
+          "ru": "Регистрация",
+          "pron": "registratsiya",
+          "uz": "Ro'yxatdan o'tish"
+        },
+        {
+          "ru": "Рейс",
+          "pron": "reys",
+          "uz": "Reys / Parvoz"
+        },
+        {
+          "ru": "Вылет",
+          "pron": "vilet",
+          "uz": "Uchib ketish"
+        },
+        {
+          "ru": "Посадка",
+          "pron": "pasadka",
+          "uz": "Qo'nish / Minish"
+        },
+        {
+          "ru": "Таможня",
+          "pron": "tamojnya",
+          "uz": "Bojxona"
+        },
+        {
+          "ru": "Граница",
+          "pron": "granitsa",
+          "uz": "Chegara"
+        },
+        {
+          "ru": "Пробка",
+          "pron": "probka",
+          "uz": "Tirbandlik"
+        },
+        {
+          "ru": "Бензин",
+          "pron": "benzin",
+          "uz": "Benzin"
+        },
+        {
+          "ru": "Авария",
+          "pron": "avariya",
+          "uz": "Halokat / Avariya"
+        },
+        {
+          "ru": "Парковка",
+          "pron": "parkovka",
+          "uz": "Avtoturargoh"
+        }
+      ]
+    },
+    {
+      "name": "13. Shahar, do‘kon va xaridlar",
+      "words": [
+        {
+          "ru": "Город",
+          "pron": "gorad",
+          "uz": "Shahar"
+        },
+        {
+          "ru": "Столица",
+          "pron": "stalitsa",
+          "uz": "Poytaxt"
+        },
+        {
+          "ru": "Улица",
+          "pron": "ulitsa",
+          "uz": "Ko'cha"
+        },
+        {
+          "ru": "Проспект",
+          "pron": "praspekt",
+          "uz": "Shoh ko'cha"
+        },
+        {
+          "ru": "Площадь",
+          "pron": "ploshchad'",
+          "uz": "Maydon"
+        },
+        {
+          "ru": "Парк",
+          "pron": "park",
+          "uz": "Bog' / Park"
+        },
+        {
+          "ru": "Музей",
+          "pron": "muzey",
+          "uz": "Muzey"
+        },
+        {
+          "ru": "Театр",
+          "pron": "teatr",
+          "uz": "Teatr"
+        },
+        {
+          "ru": "Кинотеатр",
+          "pron": "kinateatr",
+          "uz": "Kinoteatr"
+        },
+        {
+          "ru": "Ресторан",
+          "pron": "restaran",
+          "uz": "Restoran"
+        },
+        {
+          "ru": "Кафе",
+          "pron": "kafe",
+          "uz": "Kafe"
+        },
+        {
+          "ru": "Столовая",
+          "pron": "stalovaya",
+          "uz": "Oshxona (umumiy)"
+        },
+        {
+          "ru": "Магазин",
+          "pron": "magazin",
+          "uz": "Do'kon"
+        },
+        {
+          "ru": "Супермаркет",
+          "pron": "supermarket",
+          "uz": "Supermarket"
+        },
+        {
+          "ru": "Рынок",
+          "pron": "rinok",
+          "uz": "Bozor"
+        },
+        {
+          "ru": "Торговый центр",
+          "pron": "targoviy tsentr",
+          "uz": "Savdo markazi"
+        },
+        {
+          "ru": "Банк",
+          "pron": "bank",
+          "uz": "Bank"
+        },
+        {
+          "ru": "Почта",
+          "pron": "pochta",
+          "uz": "Pochta"
+        },
+        {
+          "ru": "Банкомат",
+          "pron": "bankamat",
+          "uz": "Bankomat"
+        },
+        {
+          "ru": "Полиция",
+          "pron": "palitsiya",
+          "uz": "Politsiya"
+        },
+        {
+          "ru": "Церковь",
+          "pron": "tserkav'",
+          "uz": "Cherkov"
+        },
+        {
+          "ru": "Мечеть",
+          "pron": "mechet'",
+          "uz": "Masjid"
+        },
+        {
+          "ru": "Покупка",
+          "pron": "pakupka",
+          "uz": "Xarid"
+        },
+        {
+          "ru": "Товар",
+          "pron": "tavar",
+          "uz": "Tovar / Mahsulot"
+        },
+        {
+          "ru": "Цена",
+          "pron": "tsena",
+          "uz": "Narx"
+        },
+        {
+          "ru": "Стоимость",
+          "pron": "stoimast'",
+          "uz": "Qiymat / Baho"
+        },
+        {
+          "ru": "Скидка",
+          "pron": "skidka",
+          "uz": "Chegirma"
+        },
+        {
+          "ru": "Распродажа",
+          "pron": "raspradaja",
+          "uz": "Arzonlashtirilgan savdo"
+        },
+        {
+          "ru": "Касса",
+          "pron": "kassa",
+          "uz": "Kassa"
+        },
+        {
+          "ru": "Чек",
+          "pron": "chek",
+          "uz": "Chek"
+        },
+        {
+          "ru": "Сдача",
+          "pron": "sdacha",
+          "uz": "Qaytim"
+        },
+        {
+          "ru": "Деньги",
+          "pron": "den'gi",
+          "uz": "Pul"
+        },
+        {
+          "ru": "Наличные",
+          "pron": "nalichniye",
+          "uz": "Naqd pul"
+        },
+        {
+          "ru": "Банковская карта",
+          "pron": "bankovskaya karta",
+          "uz": "Bank kartasi"
+        },
+        {
+          "ru": "Валюта",
+          "pron": "valyuta",
+          "uz": "Valyuta"
+        },
+        {
+          "ru": "Доллар",
+          "pron": "dollar",
+          "uz": "Dollar"
+        },
+        {
+          "ru": "Рубль",
+          "pron": "rubl'",
+          "uz": "Rubl"
+        },
+        {
+          "ru": "Пакет",
+          "pron": "paket",
+          "uz": "Paket / Xalta"
+        },
+        {
+          "ru": "Корзина",
+          "pron": "karzina",
+          "uz": "Savat"
+        },
+        {
+          "ru": "Примерочная",
+          "pron": "primerachnaya",
+          "uz": "Kiyib ko'rish xonasi"
+        },
+        {
+          "ru": "Очередь",
+          "pron": "ochered'",
+          "uz": "Navbat"
+        },
+        {
+          "ru": "Витрина",
+          "pron": "vitrina",
+          "uz": "Vitrina / Peshoyna"
+        },
+        {
+          "ru": "Подарок",
+          "pron": "padarok",
+          "uz": "Sovg'a"
+        },
+        {
+          "ru": "Заказ",
+          "pron": "zakaz",
+          "uz": "Buyurtma"
+        },
+        {
+          "ru": "Доставка",
+          "pron": "dastavka",
+          "uz": "Yetkazib berish"
+        },
+        {
+          "ru": "Гарантия",
+          "pron": "garantiya",
+          "uz": "Kafolat"
+        },
+        {
+          "ru": "Возврат",
+          "pron": "vazvrat",
+          "uz": "Qaytarish"
+        },
+        {
+          "ru": "Расход",
+          "pron": "rasxod",
+          "uz": "Xarajat"
+        },
+        {
+          "ru": "Доход",
+          "pron": "daxod",
+          "uz": "Daromad"
+        },
+        {
+          "ru": "Качество",
+          "pron": "kachestvo",
+          "uz": "Sifat"
+        }
+      ]
+    },
+    {
+      "name": "14. Tabiat, ob-havo va hayvonlar",
+      "words": [
+        {
+          "ru": "Природа",
+          "pron": "priroda",
+          "uz": "Tabiat"
+        },
+        {
+          "ru": "Погода",
+          "pron": "pagoda",
+          "uz": "Ob-havo"
+        },
+        {
+          "ru": "Климат",
+          "pron": "klimat",
+          "uz": "Iqlim"
+        },
+        {
+          "ru": "Солнце",
+          "pron": "sontse",
+          "uz": "Quyosh"
+        },
+        {
+          "ru": "Луна",
+          "pron": "luna",
+          "uz": "Oy (osmon jismi)"
+        },
+        {
+          "ru": "Звезда",
+          "pron": "zvezda",
+          "uz": "Yulduz"
+        },
+        {
+          "ru": "Небо",
+          "pron": "nebo",
+          "uz": "Osmon"
+        },
+        {
+          "ru": "Облако",
+          "pron": "oblako",
+          "uz": "Bulut (oq)"
+        },
+        {
+          "ru": "Туча",
+          "pron": "tucha",
+          "uz": "Qora bulut"
+        },
+        {
+          "ru": "Дождь",
+          "pron": "dojd'",
+          "uz": "Yomg'ir"
+        },
+        {
+          "ru": "Ливень",
+          "pron": "liven'",
+          "uz": "Jala"
+        },
+        {
+          "ru": "Снег",
+          "pron": "sneg",
+          "uz": "Qor"
+        },
+        {
+          "ru": "Град",
+          "pron": "grad",
+          "uz": "Do'l"
+        },
+        {
+          "ru": "Ветер",
+          "pron": "veter",
+          "uz": "Shamol"
+        },
+        {
+          "ru": "Ураган",
+          "pron": "uragan",
+          "uz": "Bo'ron"
+        },
+        {
+          "ru": "Гроза",
+          "pron": "graza",
+          "uz": "Momaqaldiroqli yomg'ir"
+        },
+        {
+          "ru": "Молния",
+          "pron": "molniya",
+          "uz": "Chaqmoq"
+        },
+        {
+          "ru": "Гром",
+          "pron": "grom",
+          "uz": "Momaqaldiroq"
+        },
+        {
+          "ru": "Туман",
+          "pron": "tuman",
+          "uz": "Tuman"
+        },
+        {
+          "ru": "Радуга",
+          "pron": "raduga",
+          "uz": "Kamalak"
+        },
+        {
+          "ru": "Жара",
+          "pron": "jara",
+          "uz": "Issiq / Jazirama"
+        },
+        {
+          "ru": "Холод",
+          "pron": "xolod",
+          "uz": "Sovuq"
+        },
+        {
+          "ru": "Мороз",
+          "pron": "maroz",
+          "uz": "Ayoz / Qattiq sovuq"
+        },
+        {
+          "ru": "Лёд",
+          "pron": "lyod",
+          "uz": "Muz"
+        },
+        {
+          "ru": "Земля",
+          "pron": "zemlya",
+          "uz": "Yer"
+        },
+        {
+          "ru": "Гора",
+          "pron": "gara",
+          "uz": "Tog'"
+        },
+        {
+          "ru": "Холм",
+          "pron": "xolm",
+          "uz": "Tepalik"
+        },
+        {
+          "ru": "Долина",
+          "pron": "dalina",
+          "uz": "Vodiy"
+        },
+        {
+          "ru": "Лес",
+          "pron": "les",
+          "uz": "O'rmon"
+        },
+        {
+          "ru": "Поле",
+          "pron": "pole",
+          "uz": "Dala"
+        },
+        {
+          "ru": "Пустыня",
+          "pron": "pustinya",
+          "uz": "Cho'l / Sahro"
+        },
+        {
+          "ru": "Море",
+          "pron": "more",
+          "uz": "Dengiz"
+        },
+        {
+          "ru": "Океан",
+          "pron": "akean",
+          "uz": "Okean"
+        },
+        {
+          "ru": "Озеро",
+          "pron": "ozero",
+          "uz": "Ko'l"
+        },
+        {
+          "ru": "Река",
+          "pron": "reka",
+          "uz": "Daryo"
+        },
+        {
+          "ru": "Водопад",
+          "pron": "vadapad",
+          "uz": "Sharshara"
+        },
+        {
+          "ru": "Остров",
+          "pron": "ostrov",
+          "uz": "Orol"
+        },
+        {
+          "ru": "Берег",
+          "pron": "bereg",
+          "uz": "Qirg'oq"
+        },
+        {
+          "ru": "Пляж",
+          "pron": "plyaj",
+          "uz": "Plyaj / Sohil"
+        },
+        {
+          "ru": "Дерево",
+          "pron": "derevo",
+          "uz": "Daraxt"
+        },
+        {
+          "ru": "Цветок",
+          "pron": "tsvetok",
+          "uz": "Gul"
+        },
+        {
+          "ru": "Трава",
+          "pron": "trava",
+          "uz": "O't / Maysa"
+        },
+        {
+          "ru": "Лист",
+          "pron": "list",
+          "uz": "Barg / Varaq"
+        },
+        {
+          "ru": "Животное",
+          "pron": "jivotnoye",
+          "uz": "Hayvon"
+        },
+        {
+          "ru": "Собака",
+          "pron": "sabaka",
+          "uz": "It"
+        },
+        {
+          "ru": "Кошка",
+          "pron": "koshka",
+          "uz": "Mushuk"
+        },
+        {
+          "ru": "Лошадь",
+          "pron": "loshad'",
+          "uz": "Ot"
+        },
+        {
+          "ru": "Корова",
+          "pron": "karova",
+          "uz": "Sigir"
+        },
+        {
+          "ru": "Птица",
+          "pron": "ptitsa",
+          "uz": "Qush"
+        },
+        {
+          "ru": "Медведь",
+          "pron": "medved'",
+          "uz": "Ayiq"
+        }
+      ]
+    },
+    {
+      "name": "15. His-tuyg‘ular va xarakter sifatlari",
+      "words": [
+        {
+          "ru": "Чувство",
+          "pron": "chuvstvo",
+          "uz": "His-tuyg'u"
+        },
+        {
+          "ru": "Настроение",
+          "pron": "nastrayeniye",
+          "uz": "Kayfiyat"
+        },
+        {
+          "ru": "Эмоция",
+          "pron": "emotsiya",
+          "uz": "Hissiyot"
+        },
+        {
+          "ru": "Радость",
+          "pron": "radost'",
+          "uz": "Quvonch / Xursandchilik"
+        },
+        {
+          "ru": "Счастье",
+          "pron": "schast'ye",
+          "uz": "Baxt"
+        },
+        {
+          "ru": "Любовь",
+          "pron": "lyubov'",
+          "uz": "Sevgi / Muhabbat"
+        },
+        {
+          "ru": "Надежда",
+          "pron": "nadejda",
+          "uz": "Umid"
+        },
+        {
+          "ru": "Мечта",
+          "pron": "mechta",
+          "uz": "Orzu"
+        },
+        {
+          "ru": "Успех",
+          "pron": "uspex",
+          "uz": "Muvaffaqiyat"
+        },
+        {
+          "ru": "Улыбка",
+          "pron": "ulibka",
+          "uz": "Tabassum"
+        },
+        {
+          "ru": "Смех",
+          "pron": "smex",
+          "uz": "Kulgi"
+        },
+        {
+          "ru": "Слёзы",
+          "pron": "slyozi",
+          "uz": "Ko'z yoshlar"
+        },
+        {
+          "ru": "Печаль",
+          "pron": "pechal'",
+          "uz": "Qayg'u / G'am"
+        },
+        {
+          "ru": "Злость",
+          "pron": "zlost'",
+          "uz": "G'azab / Jahl"
+        },
+        {
+          "ru": "Страх",
+          "pron": "strax",
+          "uz": "Qo'rquv"
+        },
+        {
+          "ru": "Тревога",
+          "pron": "trevoga",
+          "uz": "Xavotir / Bezovtalik"
+        },
+        {
+          "ru": "Стыд",
+          "pron": "stid",
+          "uz": "Uyat"
+        },
+        {
+          "ru": "Удивление",
+          "pron": "udivleniye",
+          "uz": "Hayrat"
+        },
+        {
+          "ru": "Интерес",
+          "pron": "interes",
+          "uz": "Qiziqish"
+        },
+        {
+          "ru": "Скука",
+          "pron": "skuka",
+          "uz": "Zerikish"
+        },
+        {
+          "ru": "Усталость",
+          "pron": "ustalast'",
+          "uz": "Charchoq"
+        },
+        {
+          "ru": "Характер",
+          "pron": "xarakter",
+          "uz": "Xarakter / Fe'l-atvor"
+        },
+        {
+          "ru": "Доброта",
+          "pron": "dabrata",
+          "uz": "Mehribonlik / Yaxshilik"
+        },
+        {
+          "ru": "Честность",
+          "pron": "chestnast'",
+          "uz": "Halollik / Rostgo'ylik"
+        },
+        {
+          "ru": "Смелость",
+          "pron": "smelast'",
+          "uz": "Jasorat"
+        },
+        {
+          "ru": "Терпение",
+          "pron": "terpeniye",
+          "uz": "Sabr-toqat"
+        },
+        {
+          "ru": "Уважение",
+          "pron": "uvajeniye",
+          "uz": "Hurmat"
+        },
+        {
+          "ru": "Доверие",
+          "pron": "daveriye",
+          "uz": "Ishonch"
+        },
+        {
+          "ru": "Забота",
+          "pron": "zabota",
+          "uz": "G'amxo'rlik"
+        },
+        {
+          "ru": "Дружба",
+          "pron": "drujba",
+          "uz": "Do'stlik"
+        },
+        {
+          "ru": "Умный",
+          "pron": "umniy",
+          "uz": "Aqlli"
+        },
+        {
+          "ru": "Глупый",
+          "pron": "glupiy",
+          "uz": "Ahmoq / Nodan"
+        },
+        {
+          "ru": "Добрый",
+          "pron": "dobriy",
+          "uz": "Mehribon / Yaxshi"
+        },
+        {
+          "ru": "Злой",
+          "pron": "zloy",
+          "uz": "Jahldor / Yomon"
+        },
+        {
+          "ru": "Честный",
+          "pron": "chestniy",
+          "uz": "Halol / Rostgo'y"
+        },
+        {
+          "ru": "Лживый",
+          "pron": "ljiviy",
+          "uz": "Yolg'onchi"
+        },
+        {
+          "ru": "Смелый",
+          "pron": "smeliy",
+          "uz": "Jasur / Qo'rqmas"
+        },
+        {
+          "ru": "Трусливый",
+          "pron": "trusliviy",
+          "uz": "Qo'rqoq"
+        },
+        {
+          "ru": "Вежливый",
+          "pron": "vejliviy",
+          "uz": "Xushmuomala / Odobli"
+        },
+        {
+          "ru": "Грубый",
+          "pron": "grubiy",
+          "uz": "Qo'pol"
+        },
+        {
+          "ru": "Щедрый",
+          "pron": "shchedriy",
+          "uz": "Saxiy"
+        },
+        {
+          "ru": "Жадный",
+          "pron": "jadniy",
+          "uz": "Ochko'z / Xasis"
+        },
+        {
+          "ru": "Ленивый",
+          "pron": "leniviy",
+          "uz": "Dangasa"
+        },
+        {
+          "ru": "Трудолюбивый",
+          "pron": "trudalyubiviy",
+          "uz": "Mehnatsevar"
+        },
+        {
+          "ru": "Скромный",
+          "pron": "skromniy",
+          "uz": "Kamtar"
+        },
+        {
+          "ru": "Гордый",
+          "pron": "gordiy",
+          "uz": "Mag'rur"
+        },
+        {
+          "ru": "Весёлый",
+          "pron": "vesyoliy",
+          "uz": "Quvnoq"
+        },
+        {
+          "ru": "Грустный",
+          "pron": "grustniy",
+          "uz": "G'amgin / Xafa"
+        },
+        {
+          "ru": "Спокойный",
+          "pron": "spakoyniy",
+          "uz": "Tinch / Vazmin"
+        },
+        {
+          "ru": "Нервный",
+          "pron": "nervniy",
+          "uz": "Asabiy"
+        }
+      ]
+    },
+    {
+      "name": "16. Eng muhim fe’llar (1-qism: kundalik harakatlar)",
+      "words": [
+        {
+          "ru": "Быть",
+          "pron": "bit'",
+          "uz": "Bo'lmoq"
+        },
+        {
+          "ru": "Делать",
+          "pron": "delat'",
+          "uz": "Qilmoq / Bajarmoq"
+        },
+        {
+          "ru": "Идти",
+          "pron": "idti",
+          "uz": "Bormoq / Yurmoq (piyoda, bir yo'nalishda)"
+        },
+        {
+          "ru": "Ходить",
+          "pron": "xadit'",
+          "uz": "Bormoq / Yurib turmoq"
+        },
+        {
+          "ru": "Ехать",
+          "pron": "yexat'",
+          "uz": "Bormoq (transportda)"
+        },
+        {
+          "ru": "Бежать",
+          "pron": "bejat'",
+          "uz": "Yugurmoq"
+        },
+        {
+          "ru": "Приходить",
+          "pron": "prixadit'",
+          "uz": "Kelmoq"
+        },
+        {
+          "ru": "Уходить",
+          "pron": "uxadit'",
+          "uz": "Ketmoq"
+        },
+        {
+          "ru": "Входить",
+          "pron": "vxadit'",
+          "uz": "Kirmoq"
+        },
+        {
+          "ru": "Выходить",
+          "pron": "vixadit'",
+          "uz": "Chiqmoq"
+        },
+        {
+          "ru": "Вставать",
+          "pron": "vstavat'",
+          "uz": "Turmoq (o'rindan)"
+        },
+        {
+          "ru": "Ложиться",
+          "pron": "lajitsya",
+          "uz": "Yotmoq"
+        },
+        {
+          "ru": "Спать",
+          "pron": "spat'",
+          "uz": "Uxlamoq"
+        },
+        {
+          "ru": "Просыпаться",
+          "pron": "prasipatsya",
+          "uz": "Uyg'onmoq"
+        },
+        {
+          "ru": "Есть",
+          "pron": "yest'",
+          "uz": "Yemoq"
+        },
+        {
+          "ru": "Пить",
+          "pron": "pit'",
+          "uz": "Ichmoq"
+        },
+        {
+          "ru": "Готовить",
+          "pron": "gatovit'",
+          "uz": "Tayyorlamoq / Pishirmoq"
+        },
+        {
+          "ru": "Мыть",
+          "pron": "mit'",
+          "uz": "Yuvmoq"
+        },
+        {
+          "ru": "Чистить",
+          "pron": "chistit'",
+          "uz": "Tozalamoq"
+        },
+        {
+          "ru": "Убирать",
+          "pron": "ubirat'",
+          "uz": "Yig'ishtirmoq"
+        },
+        {
+          "ru": "Одеваться",
+          "pron": "adevatsya",
+          "uz": "Kiyinmoq"
+        },
+        {
+          "ru": "Надевать",
+          "pron": "nadevat'",
+          "uz": "Kiymoq (nimanidir)"
+        },
+        {
+          "ru": "Снимать",
+          "pron": "snimat'",
+          "uz": "Yechmoq / Suratga olmoq"
+        },
+        {
+          "ru": "Работать",
+          "pron": "rabotat'",
+          "uz": "Ishlamoq"
+        },
+        {
+          "ru": "Отдыхать",
+          "pron": "atdixat'",
+          "uz": "Dam olmoq"
+        },
+        {
+          "ru": "Гулять",
+          "pron": "gulyat'",
+          "uz": "Sayr qilmoq"
+        },
+        {
+          "ru": "Играть",
+          "pron": "igrat'",
+          "uz": "O'ynamoq"
+        },
+        {
+          "ru": "Заниматься",
+          "pron": "zanimatsya",
+          "uz": "Shug'ullanmoq"
+        },
+        {
+          "ru": "Покупать",
+          "pron": "pakupat'",
+          "uz": "Sotib olmoq"
+        },
+        {
+          "ru": "Платить",
+          "pron": "platit'",
+          "uz": "To'lamoq"
+        },
+        {
+          "ru": "Открывать",
+          "pron": "atkrivat'",
+          "uz": "Ochmoq"
+        },
+        {
+          "ru": "Закрывать",
+          "pron": "zakrivat'",
+          "uz": "Yopmoq"
+        },
+        {
+          "ru": "Включать",
+          "pron": "vklyuchat'",
+          "uz": "Yoqmoq (elektr jihozni)"
+        },
+        {
+          "ru": "Выключать",
+          "pron": "viklyuchat'",
+          "uz": "O'chirmoq"
+        },
+        {
+          "ru": "Брать",
+          "pron": "brat'",
+          "uz": "Olmoq"
+        },
+        {
+          "ru": "Давать",
+          "pron": "davat'",
+          "uz": "Bermoq"
+        },
+        {
+          "ru": "Класть",
+          "pron": "klast'",
+          "uz": "Qo'ymoq (yotqizib)"
+        },
+        {
+          "ru": "Ставить",
+          "pron": "stavit'",
+          "uz": "Qo'ymoq (tikka)"
+        },
+        {
+          "ru": "Нести",
+          "pron": "nesti",
+          "uz": "Ko'tarib bormoq"
+        },
+        {
+          "ru": "Везти",
+          "pron": "vezti",
+          "uz": "Olib bormoq (transportda)"
+        },
+        {
+          "ru": "Искать",
+          "pron": "iskat'",
+          "uz": "Qidirmoq"
+        },
+        {
+          "ru": "Находить",
+          "pron": "naxadit'",
+          "uz": "Topmoq"
+        },
+        {
+          "ru": "Терять",
+          "pron": "teryat'",
+          "uz": "Yo'qotmoq"
+        },
+        {
+          "ru": "Ждать",
+          "pron": "jdat'",
+          "uz": "Kutmoq"
+        },
+        {
+          "ru": "Встречать",
+          "pron": "vstrechat'",
+          "uz": "Kutib olmoq / Uchratmoq"
+        },
+        {
+          "ru": "Начинать",
+          "pron": "nachinat'",
+          "uz": "Boshlamoq"
+        },
+        {
+          "ru": "Заканчивать",
+          "pron": "zakanchivat'",
+          "uz": "Tugatmoq"
+        },
+        {
+          "ru": "Продолжать",
+          "pron": "pradaljat'",
+          "uz": "Davom ettirmoq"
+        },
+        {
+          "ru": "Помогать",
+          "pron": "pamagat'",
+          "uz": "Yordam bermoq"
+        },
+        {
+          "ru": "Спешить",
+          "pron": "speshit'",
+          "uz": "Shoshilmoq"
+        }
+      ]
+    },
+    {
+      "name": "17. Eng muhim fe’llar (2-qism: muloqot va fikrlash)",
+      "words": [
+        {
+          "ru": "Говорить",
+          "pron": "gavarit'",
+          "uz": "Gapirmoq"
+        },
+        {
+          "ru": "Сказать",
+          "pron": "skazat'",
+          "uz": "Aytmoq"
+        },
+        {
+          "ru": "Рассказывать",
+          "pron": "rasskazivat'",
+          "uz": "Hikoya qilmoq / Aytib bermoq"
+        },
+        {
+          "ru": "Спрашивать",
+          "pron": "sprashivat'",
+          "uz": "So'ramoq"
+        },
+        {
+          "ru": "Отвечать",
+          "pron": "atvechat'",
+          "uz": "Javob bermoq"
+        },
+        {
+          "ru": "Слушать",
+          "pron": "slushat'",
+          "uz": "Tinglamoq"
+        },
+        {
+          "ru": "Слышать",
+          "pron": "slishat'",
+          "uz": "Eshitmoq"
+        },
+        {
+          "ru": "Смотреть",
+          "pron": "smatret'",
+          "uz": "Qaramoq / Tomosha qilmoq"
+        },
+        {
+          "ru": "Видеть",
+          "pron": "videt'",
+          "uz": "Ko'rmoq"
+        },
+        {
+          "ru": "Читать",
+          "pron": "chitat'",
+          "uz": "O'qimoq"
+        },
+        {
+          "ru": "Писать",
+          "pron": "pisat'",
+          "uz": "Yozmoq"
+        },
+        {
+          "ru": "Думать",
+          "pron": "dumat'",
+          "uz": "O'ylamoq"
+        },
+        {
+          "ru": "Знать",
+          "pron": "znat'",
+          "uz": "Bilmoq"
+        },
+        {
+          "ru": "Понимать",
+          "pron": "panimat'",
+          "uz": "Tushunmoq"
+        },
+        {
+          "ru": "Помнить",
+          "pron": "pomnit'",
+          "uz": "Eslamoq / Yodda tutmoq"
+        },
+        {
+          "ru": "Забывать",
+          "pron": "zabivat'",
+          "uz": "Unutmoq"
+        },
+        {
+          "ru": "Учить",
+          "pron": "uchit'",
+          "uz": "O'rganmoq / O'qitmoq"
+        },
+        {
+          "ru": "Учиться",
+          "pron": "uchitsya",
+          "uz": "O'qimoq / Ta'lim olmoq"
+        },
+        {
+          "ru": "Объяснять",
+          "pron": "ab'yasnyat'",
+          "uz": "Tushuntirmoq"
+        },
+        {
+          "ru": "Повторять",
+          "pron": "pavtaryat'",
+          "uz": "Takrorlamoq"
+        },
+        {
+          "ru": "Переводить",
+          "pron": "perevadit'",
+          "uz": "Tarjima qilmoq"
+        },
+        {
+          "ru": "Звонить",
+          "pron": "zvanit'",
+          "uz": "Qo'ng'iroq qilmoq"
+        },
+        {
+          "ru": "Отправлять",
+          "pron": "atpravlyat'",
+          "uz": "Jo'natmoq / Yubormoq"
+        },
+        {
+          "ru": "Получать",
+          "pron": "paluchat'",
+          "uz": "Olmoq (qabul qilmoq)"
+        },
+        {
+          "ru": "Сообщать",
+          "pron": "saabshchat'",
+          "uz": "Xabar bermoq"
+        },
+        {
+          "ru": "Обещать",
+          "pron": "abeshchat'",
+          "uz": "Va'da bermoq"
+        },
+        {
+          "ru": "Просить",
+          "pron": "prasit'",
+          "uz": "So'ramoq / Iltimos qilmoq"
+        },
+        {
+          "ru": "Советовать",
+          "pron": "savetavat'",
+          "uz": "Maslahat bermoq"
+        },
+        {
+          "ru": "Предлагать",
+          "pron": "predlagat'",
+          "uz": "Taklif qilmoq"
+        },
+        {
+          "ru": "Соглашаться",
+          "pron": "saglashatsya",
+          "uz": "Rozi bo'lmoq"
+        },
+        {
+          "ru": "Отказываться",
+          "pron": "atkazivatsya",
+          "uz": "Rad etmoq"
+        },
+        {
+          "ru": "Спорить",
+          "pron": "sporit'",
+          "uz": "Bahslashmoq"
+        },
+        {
+          "ru": "Извиняться",
+          "pron": "izvinyatsya",
+          "uz": "Uzr so'ramoq"
+        },
+        {
+          "ru": "Благодарить",
+          "pron": "blagadarit'",
+          "uz": "Minnatdorchilik bildirmoq"
+        },
+        {
+          "ru": "Поздравлять",
+          "pron": "pazdravlyat'",
+          "uz": "Tabriklamoq"
+        },
+        {
+          "ru": "Любить",
+          "pron": "lyubit'",
+          "uz": "Sevmoq / Yaxshi ko'rmoq"
+        },
+        {
+          "ru": "Нравиться",
+          "pron": "nravitsya",
+          "uz": "Yoqmoq"
+        },
+        {
+          "ru": "Хотеть",
+          "pron": "xatet'",
+          "uz": "Xohlamoq"
+        },
+        {
+          "ru": "Мочь",
+          "pron": "moch'",
+          "uz": "Qila olmoq"
+        },
+        {
+          "ru": "Уметь",
+          "pron": "umet'",
+          "uz": "Bilmoq / Eplay olmoq"
+        },
+        {
+          "ru": "Верить",
+          "pron": "verit'",
+          "uz": "Ishonmoq"
+        },
+        {
+          "ru": "Надеяться",
+          "pron": "nadeyatsya",
+          "uz": "Umid qilmoq"
+        },
+        {
+          "ru": "Бояться",
+          "pron": "bayatsya",
+          "uz": "Qo'rqmoq"
+        },
+        {
+          "ru": "Мечтать",
+          "pron": "mechtat'",
+          "uz": "Orzu qilmoq"
+        },
+        {
+          "ru": "Решать",
+          "pron": "reshat'",
+          "uz": "Hal qilmoq / Qaror qilmoq"
+        },
+        {
+          "ru": "Выбирать",
+          "pron": "vibirat'",
+          "uz": "Tanlamoq"
+        },
+        {
+          "ru": "Сравнивать",
+          "pron": "sravnivat'",
+          "uz": "Taqqoslamoq"
+        },
+        {
+          "ru": "Проверять",
+          "pron": "praveryat'",
+          "uz": "Tekshirmoq"
+        },
+        {
+          "ru": "Ошибаться",
+          "pron": "ashibatsya",
+          "uz": "Xato qilmoq"
+        },
+        {
+          "ru": "Чувствовать",
+          "pron": "chuvstvavat'",
+          "uz": "His qilmoq"
+        }
+      ]
+    },
+    {
+      "name": "18. Eng muhim sifatlar (antonim juftliklar bilan)",
+      "words": [
+        {
+          "ru": "Большой",
+          "pron": "bal'shoy",
+          "uz": "Katta"
+        },
+        {
+          "ru": "Маленький",
+          "pron": "malen'kiy",
+          "uz": "Kichkina"
+        },
+        {
+          "ru": "Высокий",
+          "pron": "visokiy",
+          "uz": "Baland"
+        },
+        {
+          "ru": "Низкий",
+          "pron": "nizkiy",
+          "uz": "Past"
+        },
+        {
+          "ru": "Длинный",
+          "pron": "dlinniy",
+          "uz": "Uzun"
+        },
+        {
+          "ru": "Короткий",
+          "pron": "karotkiy",
+          "uz": "Qisqa"
+        },
+        {
+          "ru": "Широкий",
+          "pron": "shirokiy",
+          "uz": "Keng"
+        },
+        {
+          "ru": "Узкий",
+          "pron": "uzkiy",
+          "uz": "Tor"
+        },
+        {
+          "ru": "Толстый",
+          "pron": "tolstiy",
+          "uz": "Semiz / Qalin"
+        },
+        {
+          "ru": "Тонкий",
+          "pron": "tonkiy",
+          "uz": "Oriq / Yupqa"
+        },
+        {
+          "ru": "Тяжёлый",
+          "pron": "tyajyoliy",
+          "uz": "Og'ir"
+        },
+        {
+          "ru": "Лёгкий",
+          "pron": "lyogkiy",
+          "uz": "Yengil / Oson"
+        },
+        {
+          "ru": "Быстрый",
+          "pron": "bistriy",
+          "uz": "Tez"
+        },
+        {
+          "ru": "Медленный",
+          "pron": "medlenniy",
+          "uz": "Sekin"
+        },
+        {
+          "ru": "Новый",
+          "pron": "noviy",
+          "uz": "Yangi"
+        },
+        {
+          "ru": "Старый",
+          "pron": "stariy",
+          "uz": "Eski / Qari"
+        },
+        {
+          "ru": "Молодой",
+          "pron": "maladoy",
+          "uz": "Yosh"
+        },
+        {
+          "ru": "Пожилой",
+          "pron": "pajiloy",
+          "uz": "Keksa"
+        },
+        {
+          "ru": "Горячий",
+          "pron": "garyachiy",
+          "uz": "Issiq / Qaynoq"
+        },
+        {
+          "ru": "Холодный",
+          "pron": "xalodniy",
+          "uz": "Sovuq"
+        },
+        {
+          "ru": "Тёплый",
+          "pron": "tyopliy",
+          "uz": "Iliq"
+        },
+        {
+          "ru": "Прохладный",
+          "pron": "praxladniy",
+          "uz": "Salqin"
+        },
+        {
+          "ru": "Сухой",
+          "pron": "suxoy",
+          "uz": "Quruq"
+        },
+        {
+          "ru": "Мокрый",
+          "pron": "mokriy",
+          "uz": "Ho'l / Nam"
+        },
+        {
+          "ru": "Чистый",
+          "pron": "chistiy",
+          "uz": "Toza"
+        },
+        {
+          "ru": "Грязный",
+          "pron": "gryazniy",
+          "uz": "Kir / Iflos"
+        },
+        {
+          "ru": "Дорогой",
+          "pron": "daragoy",
+          "uz": "Qimmat / Aziz"
+        },
+        {
+          "ru": "Дешёвый",
+          "pron": "deshyoviy",
+          "uz": "Arzon"
+        },
+        {
+          "ru": "Богатый",
+          "pron": "bagatiy",
+          "uz": "Boy"
+        },
+        {
+          "ru": "Бедный",
+          "pron": "bedniy",
+          "uz": "Kambag'al"
+        },
+        {
+          "ru": "Сильный",
+          "pron": "sil'niy",
+          "uz": "Kuchli"
+        },
+        {
+          "ru": "Слабый",
+          "pron": "slabiy",
+          "uz": "Kuchsiz / Zaif"
+        },
+        {
+          "ru": "Красивый",
+          "pron": "krasiviy",
+          "uz": "Chiroyli"
+        },
+        {
+          "ru": "Некрасивый",
+          "pron": "nekrasiviy",
+          "uz": "Xunuk"
+        },
+        {
+          "ru": "Хороший",
+          "pron": "xaroshiy",
+          "uz": "Yaxshi"
+        },
+        {
+          "ru": "Плохой",
+          "pron": "plaxoy",
+          "uz": "Yomon"
+        },
+        {
+          "ru": "Простой",
+          "pron": "prastoy",
+          "uz": "Oddiy"
+        },
+        {
+          "ru": "Сложный",
+          "pron": "slojniy",
+          "uz": "Murakkab / Qiyin"
+        },
+        {
+          "ru": "Открытый",
+          "pron": "atkritiy",
+          "uz": "Ochiq"
+        },
+        {
+          "ru": "Закрытый",
+          "pron": "zakritiy",
+          "uz": "Yopiq"
+        },
+        {
+          "ru": "Полный",
+          "pron": "polniy",
+          "uz": "To'la"
+        },
+        {
+          "ru": "Пустой",
+          "pron": "pustoy",
+          "uz": "Bo'sh"
+        },
+        {
+          "ru": "Громкий",
+          "pron": "gromkiy",
+          "uz": "Baland (ovoz)"
+        },
+        {
+          "ru": "Тихий",
+          "pron": "tixiy",
+          "uz": "Past / Tinch"
+        },
+        {
+          "ru": "Мягкий",
+          "pron": "myagkiy",
+          "uz": "Yumshoq"
+        },
+        {
+          "ru": "Твёрдый",
+          "pron": "tvyordiy",
+          "uz": "Qattiq"
+        },
+        {
+          "ru": "Сладкий",
+          "pron": "sladkiy",
+          "uz": "Shirin"
+        },
+        {
+          "ru": "Горький",
+          "pron": "gor'kiy",
+          "uz": "Achchiq"
+        },
+        {
+          "ru": "Близкий",
+          "pron": "blizkiy",
+          "uz": "Yaqin"
+        },
+        {
+          "ru": "Далёкий",
+          "pron": "dalyokiy",
+          "uz": "Uzoq"
+        }
+      ]
+    },
+    {
+      "name": "19. Olmoshlar, ko‘makchilar va bog‘lovchilar",
+      "words": [
+        {
+          "ru": "Я",
+          "pron": "ya",
+          "uz": "Men"
+        },
+        {
+          "ru": "Ты",
+          "pron": "ti",
+          "uz": "Sen"
+        },
+        {
+          "ru": "Он",
+          "pron": "on",
+          "uz": "U (erkak / muzh. rod)"
+        },
+        {
+          "ru": "Она",
+          "pron": "ana",
+          "uz": "U (ayol / jen. rod)"
+        },
+        {
+          "ru": "Оно",
+          "pron": "ano",
+          "uz": "U (o'rta jins / sred. rod)"
+        },
+        {
+          "ru": "Мы",
+          "pron": "mi",
+          "uz": "Biz"
+        },
+        {
+          "ru": "Вы",
+          "pron": "vi",
+          "uz": "Siz / Sizlar"
+        },
+        {
+          "ru": "Они",
+          "pron": "ani",
+          "uz": "Ular"
+        },
+        {
+          "ru": "Мой",
+          "pron": "moy",
+          "uz": "Mening"
+        },
+        {
+          "ru": "Твой",
+          "pron": "tvoy",
+          "uz": "Sening"
+        },
+        {
+          "ru": "Его",
+          "pron": "yevo",
+          "uz": "Uning (erkak)"
+        },
+        {
+          "ru": "Её",
+          "pron": "yeyo",
+          "uz": "Uning (ayol)"
+        },
+        {
+          "ru": "Наш",
+          "pron": "nash",
+          "uz": "Bizning"
+        },
+        {
+          "ru": "Ваш",
+          "pron": "vash",
+          "uz": "Sizning"
+        },
+        {
+          "ru": "Их",
+          "pron": "ix",
+          "uz": "Ularning"
+        },
+        {
+          "ru": "Этот",
+          "pron": "etot",
+          "uz": "Bu / Ushbu"
+        },
+        {
+          "ru": "Тот",
+          "pron": "tot",
+          "uz": "O'sha / Ana u"
+        },
+        {
+          "ru": "Каждый",
+          "pron": "kajdiy",
+          "uz": "Har bir"
+        },
+        {
+          "ru": "Весь",
+          "pron": "ves'",
+          "uz": "Barcha / Butun"
+        },
+        {
+          "ru": "Другой",
+          "pron": "drugoy",
+          "uz": "Boshqa"
+        },
+        {
+          "ru": "Никто",
+          "pron": "nikto",
+          "uz": "Hech kim"
+        },
+        {
+          "ru": "Ничто",
+          "pron": "nichto",
+          "uz": "Hech narsa"
+        },
+        {
+          "ru": "Кто?",
+          "pron": "kto?",
+          "uz": "Kim?"
+        },
+        {
+          "ru": "Что?",
+          "pron": "shto?",
+          "uz": "Nima?"
+        },
+        {
+          "ru": "Какой?",
+          "pron": "kakoy?",
+          "uz": "Qanday?"
+        },
+        {
+          "ru": "Где?",
+          "pron": "gde?",
+          "uz": "Qayerda?"
+        },
+        {
+          "ru": "Куда?",
+          "pron": "kuda?",
+          "uz": "Qayerga?"
+        },
+        {
+          "ru": "Откуда?",
+          "pron": "atkuda?",
+          "uz": "Qayerdan?"
+        },
+        {
+          "ru": "Когда?",
+          "pron": "kagda?",
+          "uz": "Qachon?"
+        },
+        {
+          "ru": "Почему?",
+          "pron": "pachemu?",
+          "uz": "Nima uchun? / Nega?"
+        },
+        {
+          "ru": "Зачем?",
+          "pron": "zachem?",
+          "uz": "Nima maqsadda?"
+        },
+        {
+          "ru": "Как?",
+          "pron": "kak?",
+          "uz": "Qanday qilib?"
+        },
+        {
+          "ru": "В",
+          "pron": "v",
+          "uz": "Ichida / -da / -ga"
+        },
+        {
+          "ru": "На",
+          "pron": "na",
+          "uz": "Ustida / -da / -ga"
+        },
+        {
+          "ru": "Под",
+          "pron": "pod",
+          "uz": "Tagida / Ostida"
+        },
+        {
+          "ru": "Над",
+          "pron": "nad",
+          "uz": "Ustida (tepasida)"
+        },
+        {
+          "ru": "За",
+          "pron": "za",
+          "uz": "Orqasida / Uchun"
+        },
+        {
+          "ru": "Около",
+          "pron": "okolo",
+          "uz": "Yonida / Atrofida"
+        },
+        {
+          "ru": "Через",
+          "pron": "cherez",
+          "uz": "Orqali / Keyin (vaqt)"
+        },
+        {
+          "ru": "До",
+          "pron": "do",
+          "uz": "...gacha / Oldin"
+        },
+        {
+          "ru": "После",
+          "pron": "posle",
+          "uz": "...dan keyin"
+        },
+        {
+          "ru": "Без",
+          "pron": "bez",
+          "uz": "...siz"
+        },
+        {
+          "ru": "Для",
+          "pron": "dlya",
+          "uz": "...uchun"
+        },
+        {
+          "ru": "И",
+          "pron": "i",
+          "uz": "Va"
+        },
+        {
+          "ru": "А",
+          "pron": "a",
+          "uz": "Esa / Ammo"
+        },
+        {
+          "ru": "Но",
+          "pron": "no",
+          "uz": "Lekin / Biroq"
+        },
+        {
+          "ru": "Или",
+          "pron": "ili",
+          "uz": "Yoki"
+        },
+        {
+          "ru": "Потому что",
+          "pron": "patamu shto",
+          "uz": "Chunki"
+        },
+        {
+          "ru": "Если",
+          "pron": "yesli",
+          "uz": "Agar"
+        },
+        {
+          "ru": "Чтобы",
+          "pron": "shtobi",
+          "uz": "...uchun / -ish uchun"
+        }
+      ]
+    },
+    {
+      "name": "20. Kundalik eng kerakli 50 ta tayyor gaplar",
+      "words": [
+        {
+          "ru": "Я не понимаю.",
+          "pron": "ya ne panimayu.",
+          "uz": "Men tushunmayapman."
+        },
+        {
+          "ru": "Повторите, пожалуйста.",
+          "pron": "pavtarite, pajalusta.",
+          "uz": "Iltimos, takrorlang."
+        },
+        {
+          "ru": "Говорите медленнее, пожалуйста.",
+          "pron": "gavarite medlenneye, pajalusta.",
+          "uz": "Iltimos, sekinroq gapiring."
+        },
+        {
+          "ru": "Как это сказать по-русски?",
+          "pron": "kak eto skazat' pa-russki?",
+          "uz": "Bu rus tilida qanday aytiladi?"
+        },
+        {
+          "ru": "Что это значит?",
+          "pron": "shto eto znachit?",
+          "uz": "Bu nima degani?"
+        },
+        {
+          "ru": "Я немного говорю по-русски.",
+          "pron": "ya nemnogo gavaryu pa-russki.",
+          "uz": "Men rus tilida biroz gapiraman."
+        },
+        {
+          "ru": "Вы говорите по-узбекски?",
+          "pron": "vi gavarite pa-uzbekski?",
+          "uz": "Siz o'zbek tilida gapirasizmi?"
+        },
+        {
+          "ru": "Сколько это стоит?",
+          "pron": "skol'ko eto stoit?",
+          "uz": "Bu qancha turadi?"
+        },
+        {
+          "ru": "Это слишком дорого.",
+          "pron": "eto slishkom dorogo.",
+          "uz": "Bu juda qimmat."
+        },
+        {
+          "ru": "Можно подешевле?",
+          "pron": "mojno padeshevle?",
+          "uz": "Arzonroq qilib bo'ladimi?"
+        },
+        {
+          "ru": "Я хочу это купить.",
+          "pron": "ya xachu eto kupit'.",
+          "uz": "Men buni sotib olmoqchiman."
+        },
+        {
+          "ru": "Можно оплатить картой?",
+          "pron": "mojno aplatit' kartay?",
+          "uz": "Karta orqali to'lash mumkinmi?"
+        },
+        {
+          "ru": "Дайте мне чек, пожалуйста.",
+          "pron": "dayte mne chek, pajalusta.",
+          "uz": "Iltimos, menga chek bering."
+        },
+        {
+          "ru": "Где находится метро?",
+          "pron": "gde naxoditsya metro?",
+          "uz": "Metro qayerda joylashgan?"
+        },
+        {
+          "ru": "Как пройти к вокзалу?",
+          "pron": "kak prayti k vagzalu?",
+          "uz": "Vokzalga qanday borsa bo'ladi?"
+        },
+        {
+          "ru": "Я заблудился.",
+          "pron": "ya zabludilsya.",
+          "uz": "Men adashib qoldim."
+        },
+        {
+          "ru": "Покажите на карте, пожалуйста.",
+          "pron": "pakajite na karte, pajalusta.",
+          "uz": "Iltimos, xaritada ko'rsating."
+        },
+        {
+          "ru": "Который сейчас час?",
+          "pron": "katoriy seychas chas?",
+          "uz": "Hozir soat necha bo'ldi?"
+        },
+        {
+          "ru": "Во сколько начинается встреча?",
+          "pron": "va skol'ko nachinayetsya vstrecha?",
+          "uz": "Uchrashuv soat nechada boshlanadi?"
+        },
+        {
+          "ru": "Я опаздываю.",
+          "pron": "ya apazdivayu.",
+          "uz": "Men kechikyapman."
+        },
+        {
+          "ru": "Подождите меня, пожалуйста.",
+          "pron": "padajdite menya, pajalusta.",
+          "uz": "Iltimos, meni kutib turing."
+        },
+        {
+          "ru": "Мне нужна помощь.",
+          "pron": "mne nujna pomashch'.",
+          "uz": "Menga yordam kerak."
+        },
+        {
+          "ru": "Помогите мне, пожалуйста.",
+          "pron": "pamagite mne, pajalusta.",
+          "uz": "Iltimos, menga yordam bering."
+        },
+        {
+          "ru": "Вы не могли бы мне помочь?",
+          "pron": "vi ne magli bi mne pamoch'?",
+          "uz": "Menga yordam bera olmaysizmi?"
+        },
+        {
+          "ru": "Где здесь туалет?",
+          "pron": "gde zdes' tualet?",
+          "uz": "Bu yerda hojatxona qayerda?"
+        },
+        {
+          "ru": "Где ближайшая аптека?",
+          "pron": "gde blijayshaya apteka?",
+          "uz": "Eng yaqin dorixona qayerda?"
+        },
+        {
+          "ru": "У меня болит голова.",
+          "pron": "u menya balit galava.",
+          "uz": "Mening boshim og'riyapti."
+        },
+        {
+          "ru": "Вызовите скорую помощь!",
+          "pron": "vizavite skoruyu pomashch'!",
+          "uz": "Tez yordam chaqiring!"
+        },
+        {
+          "ru": "Мне нужен врач.",
+          "pron": "mne nujen vrach.",
+          "uz": "Menga shifokor kerak."
+        },
+        {
+          "ru": "Я себя плохо чувствую.",
+          "pron": "ya sebya ploxo chuvstvuyu.",
+          "uz": "O'zimni yomon his qilyapman."
+        },
+        {
+          "ru": "Принесите меню, пожалуйста.",
+          "pron": "prinesite menyu, pajalusta.",
+          "uz": "Iltimos, menyuni olib keling."
+        },
+        {
+          "ru": "Счёт, пожалуйста.",
+          "pron": "schyot, pajalusta.",
+          "uz": "Hisobni bering, iltimos."
+        },
+        {
+          "ru": "Всё было очень вкусно.",
+          "pron": "vsyo bilo ochen' vkusno.",
+          "uz": "Hammasi juda mazali edi."
+        },
+        {
+          "ru": "Стакан воды, пожалуйста.",
+          "pron": "stakan vadi, pajalusta.",
+          "uz": "Bir stakan suv bering, iltimos."
+        },
+        {
+          "ru": "Я это не ем.",
+          "pron": "ya eto ne yem.",
+          "uz": "Men buni yemayman."
+        },
+        {
+          "ru": "Есть ли свободный столик?",
+          "pron": "yest' li svabodniy stolik?",
+          "uz": "Bo'sh stol bormi?"
+        },
+        {
+          "ru": "Какой пароль от Wi-Fi?",
+          "pron": "kakoy parol' at vay-fay?",
+          "uz": "Wi-Fi paroli nima?"
+        },
+        {
+          "ru": "У меня разрядился телефон.",
+          "pron": "u menya razryadilsya telefon.",
+          "uz": "Telefonimning quvvati tugadi."
+        },
+        {
+          "ru": "Запишите мой номер телефона.",
+          "pron": "zapishite moy nomer telefona.",
+          "uz": "Telefon raqamimni yozib oling."
+        },
+        {
+          "ru": "Я вам перезвоню.",
+          "pron": "ya vam perezvanyu.",
+          "uz": "Sizga qayta qo'ng'iroq qilaman."
+        },
+        {
+          "ru": "Отправьте мне сообщение.",
+          "pron": "atprav'te mne saabshcheniye.",
+          "uz": "Menga xabar yuboring."
+        },
+        {
+          "ru": "Давайте встретимся завтра.",
+          "pron": "davayte vstretimsya zavtra.",
+          "uz": "Keling, ertaga uchrashamiz."
+        },
+        {
+          "ru": "Где мы встретимся?",
+          "pron": "gde mi vstretimsya?",
+          "uz": "Qayerda uchrashamiz?"
+        },
+        {
+          "ru": "Я согласен с вами.",
+          "pron": "ya saglasen s vami.",
+          "uz": "Men siz bilan roziman."
+        },
+        {
+          "ru": "Я так не думаю.",
+          "pron": "ya tak ne dumayu.",
+          "uz": "Men bunday deb o'ylamayman."
+        },
+        {
+          "ru": "У меня нет времени.",
+          "pron": "u menya net vremeni.",
+          "uz": "Mening vaqtim yo'q."
+        },
+        {
+          "ru": "Я очень занят.",
+          "pron": "ya ochen' zanyat.",
+          "uz": "Men juda bandman."
+        },
+        {
+          "ru": "Какая сегодня погода?",
+          "pron": "kakaya sevodnya pagoda?",
+          "uz": "Bugun ob-havo qanday?"
+        },
+        {
+          "ru": "Не волнуйтесь, всё будет хорошо.",
+          "pron": "ne valnuytes', vsyo budet xarasho.",
+          "uz": "Xavotir olmang, hammasi yaxshi bo'ladi."
+        },
+        {
+          "ru": "Большое спасибо за помощь!",
+          "pron": "bal'shoye spasibo za pomashch'!",
+          "uz": "Yordamingiz uchun katta rahmat!"
+        }
+      ]
+    }
+  ]
+}

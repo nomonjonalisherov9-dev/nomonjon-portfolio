@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UstozHub — O‘qituvchilar uchun o‘quv-uslubiy materiallar | No'monjon Alisherov</title>
+  <meta name="description" content="Maktab o‘qituvchilari uchun barcha fanlardan katta hajmli dars ishlanmalari, test bazalari va taqdimot to‘plamlari." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Background Ambient Glows -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="UstozHub Home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>UstozHub</strong>
+          <small data-i18n="brand.tagline">Metodik Materiallar</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#catalog" class="nav-link" data-i18n="nav.catalog">Katalog</a>
+        <a href="#advantages" class="nav-link" data-i18n="nav.advantages">Afzalliklar</a>
+        <a href="#author" class="nav-link" data-i18n="nav.author">Muallif</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Language Switcher -->
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="uz">UZ</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button type="button" class="icon-btn glass-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="icon-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Cart Trigger -->
+        <button type="button" class="btn btn-primary btn-sm cart-trigger" id="openCartBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-label" data-i18n="nav.cart">Savat</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill stagger-item" style="--stagger: 0;">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero.badge">Maktab o‘qituvchilari uchun #1 metodik platforma</span>
+          </div>
+
+          <h1 class="hero-title stagger-item" style="--stagger: 1;">
+            <span data-i18n="hero.titleStart">Barcha fanlardan</span>
+            <span class="gradient-text" data-i18n="hero.titleHighlight">tayyor dars ishlanmalari</span>
+            <span data-i18n="hero.titleEnd">va katta test bazalari</span>
+          </h1>
+
+          <p class="hero-subtitle stagger-item" style="--stagger: 2;" data-i18n="hero.subtitle">
+            O‘qituvchilarning vaqtini tejash va dars sifatini yangi bosqichga olib chiqish uchun tuzilgan yirik o‘quv-uslubiy to‘plamlar: konspektlar, interaktiv taqdimotlar, choraklik nazorat ishlari va attestatsiya testlari.
+          </p>
+
+          <div class="hero-actions stagger-item" style="--stagger: 3;">
+            <a href="#catalog" class="btn btn-primary btn-lg">
+              <span data-i18n="hero.ctaPrimary">To‘plamlarni ko‘rish</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary btn-lg" id="heroCartBtn">
+              <span data-i18n="hero.ctaSecondary">Savatni ochish</span>
+            </button>
+          </div>
+
+          <div class="hero-author-chip stagger-item" style="--stagger: 4;">
+            <div class="author-avatar" aria-hidden="true">NA</div>
+            <div>
+              <span class="author-chip-label" data-i18n="author.roleShort">Loyiha muallifi</span>
+              <strong class="author-chip-name">No'monjon Alisherov</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual stagger-item" style="--stagger: 2;">
+          <div class="hero-showcase-card">
+            <div class="showcase-top">
+              <span class="showcase-chip" data-i18n="hero.cardTag">Yangi 2026 Bazasi</span>
+              <span class="showcase-format">PPTX · PDF · DOCX</span>
+            </div>
+            <div class="showcase-stats-grid">
+              <div class="stat-box">
+                <span class="stat-number">1 400+</span>
+                <span class="stat-label" data-i18n="hero.statLessons">Dars ishlanmalari</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">8 500+</span>
+                <span class="stat-label" data-i18n="hero.statTests">Test va nazoratlar</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">620+</span>
+                <span class="stat-label" data-i18n="hero.statSlides">Tayyor slaydlar</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">100%</span>
+                <span class="stat-label" data-i18n="hero.statDts">DTS ga mos</span>
+              </div>
+            </div>
+            <div class="showcase-footer-note">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              <span data-i18n="hero.cardNote">Xarid qilingach barcha fayllar tahrirlanadigan formatda darhol taqdim etiladi.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advantages Strip -->
+    <section class="advantages-section" id="advantages">
+      <div class="container">
+        <div class="advantages-grid">
+          <article class="adv-card reveal">
+            <div class="adv-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </div>
+            <h3 data-i18n="adv.oneTitle">To‘liq tahrirlanadigan fayllar</h3>
+            <p data-i18n="adv.oneDesc">DOCX, PPTX va PDF formatlar — o‘z sinfingizga moslab bemalol o‘zgartirishingiz va chop etishingiz mumkin.</p>
+          </article>
+
+          <article class="adv-card reveal">
+            <div class="adv-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3 data-i18n="adv.twoTitle">Haftasiga 10+ soat tejang</h3>
+            <p data-i18n="adv.twoDesc">Har bir mavzu uchun tayyor konspekt, slayd, tarqatma materiallar va javob kalitli testlar bir joyda jamlangan.</p>
+          </article>
+
+          <article class="adv-card reveal">
+            <div class="adv-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="adv.threeTitle">Metodistlar tomonidan tekshirilgan</h3>
+            <p data-i18n="adv.threeDesc">Barcha materiallar amaldagi maktab dasturi, choraklik rejalar hamda attestatsiya talablariga to‘liq mos keladi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow" data-i18n="catalog.eyebrow">O‘quv-uslubiy to‘plamlar</span>
+            <h2 class="section-title" data-i18n="catalog.title">Fanlar bo‘yicha katta paketlar katalogi</h2>
+          </div>
+          <p class="section-desc" data-i18n="catalog.subtitle">
+            O‘zingizga kerakli fanni tanlang, tarkibi bilan batafsil tanishing va bir necha soniyada savatga qo‘shing.
+          </p>
+        </div>
+
+        <!-- Search & Filter Toolbar -->
+        <div class="catalog-toolbar reveal">
+          <div class="search-box">
+            <svg class="search-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="Fan, sinf yoki material turini qidiring..."
+              data-i18n-placeholder="catalog.searchPlaceholder"
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="catalog-meta">
+            <div class="price-filter-group" id="priceFilterGroup" role="group" aria-label="Price filter">
+              <button type="button" class="price-tab active" data-price-filter="all" data-i18n="catalog.filterAll">Barchasi</button>
+              <button type="button" class="price-tab" data-price-filter="free" data-i18n="catalog.filterFree">Bepul</button>
+              <button type="button" class="price-tab" data-price-filter="paid" data-i18n="catalog.filterPaid">Pullik</button>
+            </div>
+            <span id="resultsCount" class="results-badge"></span>
+          </div>
+        </div>
+
+        <!-- Subject Filter Pills -->
+        <div class="filter-pills reveal" id="subjectFilters" role="tablist" aria-label="Subject filters">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Products Grid -->
+        <div class="catalog-grid" id="catalogGrid">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="emptyState">
+          <div class="empty-icon" aria-hidden="true">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </div>
+          <h3 data-i18n="catalog.emptyTitle">Hech qanday to‘plam topilmadi</h3>
+          <p data-i18n="catalog.emptyDesc">Qidiruv so‘zini o‘zgartiring yoki barcha fanlar filtrini tanlang.</p>
+          <button type="button" class="btn btn-secondary" id="resetFiltersBtn" data-i18n="catalog.resetFilters">Filtrlarni tozalash</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Author Spotlight Section -->
+    <section class="author-section" id="author">
+      <div class="container">
+        <div class="author-banner reveal">
+          <div class="author-banner-content">
+            <span class="section-eyebrow" data-i18n="author.eyebrow">Loyiha va metodik standart</span>
+            <h2 class="author-banner-title">No'monjon Alisherov</h2>
+            <p class="author-banner-desc" data-i18n="author.bio">
+              Ushbu raqamli ta’lim platformasi maktab o‘qituvchilarining kundalik metodik yuklamasini yengillashtirish, sifatli va zamonaviy dars materiallarini qulay ko‘rinishda taqdim etish maqsadida No'monjon Alisherov tomonidan ishlab chiqilgan.
+            </p>
+            <div class="author-highlights">
+              <span class="highlight-pill" data-i18n="author.tag1">Zamonaviy ta’lim texnologiyalari</span>
+              <span class="highlight-pill" data-i18n="author.tag2">3 tilda to‘liq interfeys</span>
+              <span class="highlight-pill" data-i18n="author.tag3">Tezkor buyurtma va boshqaruv</span>
+            </div>
+          </div>
+          <div class="author-banner-badge">
+            <div class="monogram-circle">NA</div>
+            <span data-i18n="author.verified">Rasmiy loyiha muallifi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-logo" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>UstozHub</strong>
+            <small data-i18n="footer.desc">Maktab o‘qituvchilari uchun zamonaviy metodik do‘kon</small>
+          </span>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <p class="footer-author">
+          <span data-i18n="footer.authorLabel">Loyiha muallifi:</span>
+          <strong>No'monjon Alisherov</strong>
+        </p>
+        <p class="footer-copy">© 2026 UstozHub. <span data-i18n="footer.rights">Barcha huquqlar himoyalangan.</span></p>
+        <div class="footer-admin-row">
+          <button type="button" class="btn btn-secondary btn-sm" id="openAdminBtn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span data-i18n="nav.adminPanel">Admin panel</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bundle Details Modal -->
+  <div class="modal-overlay" id="detailsModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close" data-close-modal="detailsModal" aria-label="Close">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div id="detailsModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer Modal -->
+  <div class="modal-overlay drawer-overlay" id="cartModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h2 data-i18n="cart.title">Tanlangan to‘plamlar</h2>
+        <button type="button" class="modal-close static-close" data-close-modal="cartModal" aria-label="Close">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body" id="cartItemsList"></div>
+
+      <div class="drawer-footer" id="cartFooter">
+        <div class="cart-total-row">
+          <span data-i18n="cart.total">Umumiy summa:</span>
+          <strong id="cartTotalPrice">0 so‘m</strong>
+        </div>
+        <div class="drawer-actions">
+          <button type="button" class="btn btn-secondary" id="clearCartBtn" data-i18n="cart.clear">Tozalash</button>
+          <button type="button" class="btn btn-primary" id="proceedCheckoutBtn" data-i18n="cart.checkout">Buyurtma berish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-overlay" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-md">
+      <button type="button" class="modal-close" data-close-modal="checkoutModal" aria-label="Close">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div id="checkoutFormWrapper">
+        <div class="modal-head">
+          <span class="section-eyebrow" data-i18n="checkout.eyebrow">Tezkor rasmiylashtirish</span>
+          <h2 data-i18n="checkout.title">Buyurtma yuborish</h2>
+          <p data-i18n="checkout.subtitle">Ma’lumotlaringizni qoldiring — materiallar yuklab olish havolasi Telegram yoki telefoningizga yuboriladi.</p>
+        </div>
+
+        <div class="checkout-summary" id="checkoutSummary"></div>
+
+        <form id="checkoutForm" class="styled-form">
+          <div class="form-group">
+            <label for="orderName" data-i18n="checkout.nameLabel">Ism va familiyangiz</label>
+            <input type="text" id="orderName" required data-i18n-placeholder="checkout.namePlaceholder" placeholder="Masalan: Dilnoza Karimova" />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="orderPhone" data-i18n="checkout.phoneLabel">Telefon raqamingiz</label>
+              <input type="tel" id="orderPhone" required placeholder="+998 90 123 45 67" />
+            </div>
+            <div class="form-group">
+              <label for="orderTelegram" data-i18n="checkout.telegramLabel">Telegram username (ixtiyoriy)</label>
+              <input type="text" id="orderTelegram" placeholder="@username" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="orderSchool" data-i18n="checkout.schoolLabel">Maktab / Hudud (ixtiyoriy)</label>
+            <input type="text" id="orderSchool" data-i18n-placeholder="checkout.schoolPlaceholder" placeholder="Toshkent shahri, 110-maktab" />
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="checkout.submit">Buyurtmani tasdiqlash</button>
+        </form>
+      </div>
+
+      <div id="checkoutSuccess" class="checkout-success hidden">
+        <div class="success-icon">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+        </div>
+        <h3 data-i18n="checkout.successTitle">Buyurtmangiz qabul qilindi!</h3>
+        <p id="checkoutSuccessText"></p>
+        <div id="checkoutDownloads" class="checkout-downloads hidden"></div>
+        <button type="button" class="btn btn-primary" data-close-modal="checkoutModal" data-i18n="checkout.doneBtn">Yopish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Panel Modal -->
+  <div class="modal-overlay" id="adminModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-admin-full">
+      <button type="button" class="modal-close" data-close-modal="adminModal" aria-label="Close">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Admin Login Gate -->
+      <div id="adminLoginView" class="admin-login-box">
+        <div class="admin-lock-badge">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+        </div>
+        <h2 data-i18n="admin.loginTitle">Admin panelga kirish</h2>
+        <p data-i18n="admin.loginDesc">Katalogdagi fan to‘plamlarini boshqarish uchun maxfiy parolni kiriting.</p>
+
+        <form id="adminLoginForm" class="styled-form admin-login-form">
+          <div class="form-group">
+            <label for="adminPassword" data-i18n="admin.passwordLabel">Parol</label>
+            <input type="password" id="adminPassword" required autocomplete="current-password" placeholder="••••••••••••••" />
+            <span class="form-error hidden" id="adminLoginError" data-i18n="admin.wrongPassword">Noto‘g‘ri parol! Qaytadan urinib ko‘ring.</span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="admin.loginBtn">Kirish</button>
+        </form>
+      </div>
+
+      <!-- Admin Dashboard View -->
+      <div id="adminDashboardView" class="admin-dashboard hidden">
+        <div class="admin-topbar">
+          <div>
+            <span class="section-eyebrow" data-i18n="admin.badge">Boshqaruv markazi</span>
+            <h2 data-i18n="admin.dashboardTitle">Fan to‘plamlarini boshqarish</h2>
+          </div>
+          <div class="admin-topbar-actions">
+            <button type="button" class="btn btn-secondary btn-sm" id="adminResetDefaultsBtn" data-i18n="admin.resetDefaults">Boshlang‘ich bazani tiklash</button>
+            <button type="button" class="btn btn-danger-outline btn-sm" id="adminLogoutBtn" data-i18n="admin.logout">Chiqish</button>
+          </div>
+        </div>
+
+        <div class="admin-stats-bar" id="adminStatsBar">
+          <div class="admin-stat-card">
+            <span data-i18n="admin.statTotal">Jami to‘plamlar</span>
+            <strong id="adminStatTotal">0</strong>
+          </div>
+          <div class="admin-stat-card">
+            <span data-i18n="admin.statFree">Bepul to‘plamlar</span>
+            <strong id="adminStatFree">0</strong>
+          </div>
+          <div class="admin-stat-card">
+            <span data-i18n="admin.statPaid">Pullik to‘plamlar</span>
+            <strong id="adminStatPaid">0</strong>
+          </div>
+        </div>
+
+        <div class="admin-layout">
+          <!-- Add / Edit Form -->
+          <div class="admin-form-panel">
+            <div class="admin-panel-header">
+              <h3 id="adminFormTitle" data-i18n="admin.addTitle">Yangi to‘plam qo‘shish</h3>
+              <button type="button" class="btn-link hidden" id="adminCancelEditBtn" data-i18n="admin.cancelEdit">Bekor qilish</button>
+            </div>
+
+            <form id="adminProductForm" class="styled-form">
+              <input type="hidden" id="editProductId" />
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="prodCategory" data-i18n="admin.fieldCategory">Fan toifasi</label>
+                  <select id="prodCategory" required>
+                    <option value="math">Matematika / Math</option>
+                    <option value="literature">Ona tili va adabiyot</option>
+                    <option value="english">Ingliz tili / English</option>
+                    <option value="history">Tarix / History</option>
+                    <option value="it">Informatika / IT</option>
+                    <option value="physics">Fizika / Physics</option>
+                    <option value="chemistry">Kimyo / Chemistry</option>
+                    <option value="biology">Biologiya / Biology</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="prodPrice" data-i18n="admin.fieldPrice">Narxi (so‘mda, 0 = Bepul)</label>
+                  <input type="number" id="prodPrice" min="0" step="1000" required placeholder="0 yoki 149000" />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="prodFormats" data-i18n="admin.fieldFormats">Fayl formatlari</label>
+                  <input type="text" id="prodFormats" required placeholder="PPTX + PDF + DOCX" />
+                </div>
+                <div class="form-group">
+                  <label for="prodGradeUz" data-i18n="admin.fieldGrade">Sinf / Daraja</label>
+                  <input type="text" id="prodGradeUz" required placeholder="5–11-sinflar" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="prodTitleUz" data-i18n="admin.fieldTitleUz">To‘plam nomi (UZ) *</label>
+                <input type="text" id="prodTitleUz" required placeholder="Matematika — Katta metodik paket" />
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="prodTitleEn" data-i18n="admin.fieldTitleEn">Title (EN)</label>
+                  <input type="text" id="prodTitleEn" placeholder="Mathematics — Complete Bundle" />
+                </div>
+                <div class="form-group">
+                  <label for="prodTitleRu" data-i18n="admin.fieldTitleRu">Название (RU)</label>
+                  <input type="text" id="prodTitleRu" placeholder="Математика — Полный пакет" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="prodVolumeUz" data-i18n="admin.fieldVolume">To‘plam hajmi (masalan: 180+ dars, 700+ test)</label>
+                <input type="text" id="prodVolumeUz" required placeholder="180+ dars ishlanmasi · 750+ test" />
+              </div>
+
+              <div class="form-group">
+                <label for="prodNoteUz" data-i18n="admin.fieldNote">Metodist / muallif izohi (UZ) *</label>
+                <textarea id="prodNoteUz" rows="3" required placeholder="Choraklik nazorat ishlari, murakkab masalalar yechimi va slaydlar jamlangan."></textarea>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="prodNoteEn" data-i18n="admin.fieldNoteEn">Note (EN)</label>
+                  <textarea id="prodNoteEn" rows="2" placeholder="Optional English description..."></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="prodNoteRu" data-i18n="admin.fieldNoteRu">Описание (RU)</label>
+                  <textarea id="prodNoteRu" rows="2" placeholder="Описание на русском..."></textarea>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="prodIncludesUz" data-i18n="admin.fieldIncludes">Tarkibiy bo‘limlar (har birini yangi qatordan yozing)</label>
+                <textarea id="prodIncludesUz" rows="3" placeholder="180+ tayyor dars ishlanmasi (DOCX)&#10;750+ mavzulashtirilgan testlar&#10;90+ interaktiv taqdimot (PPTX)"></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="prodDownloadUrl" data-i18n="admin.fieldDownloadUrl">Yuklab olish fayli / havolasi (bepul to‘plamlar uchun, ixtiyoriy)</label>
+                <input type="text" id="prodDownloadUrl" placeholder="downloads/fayl_nomi.pdf" />
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block" id="adminSubmitBtn" data-i18n="admin.saveBtn">Saqlash</button>
+            </form>
+          </div>
+
+          <!-- Existing Products List -->
+          <div class="admin-list-panel">
+            <div class="admin-panel-header">
+              <h3 data-i18n="admin.listTitle">Mavjud to‘plamlar</h3>
+              <span class="results-badge" id="adminItemsCount">0</span>
+            </div>
+            <div class="admin-items-list" id="adminItemsList">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Scripts (works seamlessly via file:// and HTTP) -->
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

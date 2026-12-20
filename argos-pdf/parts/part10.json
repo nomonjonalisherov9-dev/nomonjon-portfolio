@@ -1,0 +1,750 @@
+{
+  "moduleTitle": "10-bo‘lim. Mantiqiy fikrlash, sonli tahlil, boshqaruv qarorlari va umumiy dunyoqarash",
+  "questions": [
+    {
+      "q": "2, 6, 12, 20, 30, ? sonli ketma-ketlikda so‘roq o‘rniga qaysi son qo‘yilishi kerak?",
+      "options": ["38", "40", "42", "44"],
+      "answer": "C"
+    },
+    {
+      "q": "3, 7, 15, 31, 63, ? sonli qatorning navbatdagi hadini toping.",
+      "options": ["127", "125", "95", "131"],
+      "answer": "A"
+    },
+    {
+      "q": "1, 1, 2, 3, 5, 8, 13, ? ketma-ketligini davom ettiring.",
+      "options": ["18", "19", "20", "21"],
+      "answer": "D"
+    },
+    {
+      "q": "100, 96, 88, 76, 60, ? sonli qatorida navbatdagi son qaysi?",
+      "options": ["44", "40", "42", "48"],
+      "answer": "B"
+    },
+    {
+      "q": "4, 9, 16, 25, 36, ? ketma-ketligida so‘roq o‘rniga mos sonni aniqlang.",
+      "options": ["45", "47", "49", "52"],
+      "answer": "C"
+    },
+    {
+      "q": "2, 5, 10, 17, 26, ? sonlar qatorining keyingi hadini toping.",
+      "options": ["37", "35", "39", "41"],
+      "answer": "A"
+    },
+    {
+      "q": "81, 27, 9, 3, 1, ? ketma-ketligida keyingi had qaysi?",
+      "options": ["0", "3", "1/9", "1/3"],
+      "answer": "D"
+    },
+    {
+      "q": "5, 11, 23, 47, 95, ? ketma-ketligini davom ettiring.",
+      "options": ["189", "191", "190", "193"],
+      "answer": "B"
+    },
+    {
+      "q": "1, 8, 27, 64, 125, ? sonli qatorida so‘roq o‘rnidagi sonni toping.",
+      "options": ["196", "225", "216", "256"],
+      "answer": "C"
+    },
+    {
+      "q": "12, 14, 18, 26, 42, ? ketma-ketligida navbatdagi son qaysi?",
+      "options": ["74", "66", "70", "78"],
+      "answer": "A"
+    },
+    {
+      "q": "10, 20, 18, 36, 34, 68, ? sonlar qatorining keyingi hadini toping.",
+      "options": ["64", "70", "136", "66"],
+      "answer": "D"
+    },
+    {
+      "q": "1, 4, 3, 6, 5, 8, 7, ? ketma-ketligida keyingi son qaysi?",
+      "options": ["9", "10", "11", "12"],
+      "answer": "B"
+    },
+    {
+      "q": "A, D, G, J, M, ? lotin alifbosi harflari ketma-ketligini davom ettiring.",
+      "options": ["N", "O", "P", "Q"],
+      "answer": "C"
+    },
+    {
+      "q": "Z, X, V, T, R, ? harflar qatorida so‘roq o‘rniga qaysi harf mos keladi?",
+      "options": ["P", "O", "Q", "S"],
+      "answer": "A"
+    },
+    {
+      "q": "AB, DE, GH, JK, ? harflar juftligi ketma-ketligining keyingi hadini toping.",
+      "options": ["LM", "NO", "OP", "MN"],
+      "answer": "D"
+    },
+    {
+      "q": "«Termometr : Harorat :: Barometr : ?» mantiqiy nisbatida so‘roq o‘rniga qaysi tushuncha mos keladi?",
+      "options": ["Namlik", "Atmosfera bosimi", "Shamol tezligi", "Yorug‘lik"],
+      "answer": "B"
+    },
+    {
+      "q": "«Daraxt : O‘rmon :: Yulduz : ?» mantiqiy juftligini to‘g‘ri davom ettiring.",
+      "options": ["Sayyora", "Quyosh", "Galaktika", "Teleskop"],
+      "answer": "C"
+    },
+    {
+      "q": "«Halollik, Mas’uliyat, Shaffoflik, Beparvolik» so‘zlari orasidan mantiqiy qatorga kirmaydigan ortiqcha so‘zni toping.",
+      "options": ["Halollik", "Mas’uliyat", "Shaffoflik", "Beparvolik"],
+      "answer": "D"
+    },
+    {
+      "q": "«Dushanba, Chorshanba, Juma, ?» hafta kunlari ketma-ketligini mantiqan davom ettiring.",
+      "options": ["Yakshanba", "Shanba", "Seshanba", "Payshanba"],
+      "answer": "A"
+    },
+    {
+      "q": "3, 6, 11, 18, 27, 38, ? sonli ketma-ketlikda navbatdagi sonni aniqlang.",
+      "options": ["49", "51", "50", "53"],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat tashkilotida 250 nafar xodim ishlaydi. Ularning 28 foizi yosh mutaxassislardir. Tashkilotda nechta yosh mutaxassis ishlaydi?",
+      "options": ["60 ta", "65 ta", "75 ta", "70 ta"],
+      "answer": "D"
+    },
+    {
+      "q": "Mahsulot narxi dastlab 20 foizga oshirildi, keyin esa yangi narx 20 foizga pasaytirildi. Dastlabki narxga nisbatan yakuniy narx qanday o‘zgardi?",
+      "options": ["O‘zgarmadi", "4 foizga kamaydi", "4 foizga oshdi", "2 foizga kamaydi"],
+      "answer": "B"
+    },
+    {
+      "q": "Byudjet tashkilotining yillik xarajatlari 400 million so‘mdan 460 million so‘mga oshdi. Xarajatlar necha foizga ko‘paygan?",
+      "options": ["15%", "12%", "18%", "20%"],
+      "answer": "A"
+    },
+    {
+      "q": "Ikki bo‘limda jami 105 nafar xodim ishlaydi. Birinchi va ikkinchi bo‘limdagi xodimlar sonining nisbati 3:4 ga teng. Birinchi bo‘limda nechta xodim bor?",
+      "options": ["35 ta", "40 ta", "45 ta", "60 ta"],
+      "answer": "C"
+    },
+    {
+      "q": "Jadvalga ko‘ra, bo‘limga 1-chorakda 120 ta, 2-chorakda 150 ta, 3-chorakda 130 ta va 4-chorakda 200 ta murojaat kelib tushdi. Bir chorakdagi o‘rtacha murojaatlar soni nechta?",
+      "options": ["140 ta", "145 ta", "160 ta", "150 ta"],
+      "answer": "D"
+    },
+    {
+      "q": "Xizmat avtomobili 240 km masofani 3 soatda bosib o‘tdi. Xuddi shu tezlik bilan u 5 soatda necha kilometr masofa bosadi?",
+      "options": ["400 km", "360 km", "380 km", "420 km"],
+      "answer": "A"
+    },
+    {
+      "q": "Bir mutaxassis 12 ta hujjatni 3 soatda ko‘rib chiqadi, ikkinchisi esa 15 ta hujjatni 5 soatda ko‘rib chiqadi. Ular birgalikda ishlasa, 56 ta hujjatni necha soatda ko‘rib chiqadi?",
+      "options": ["6 soatda", "7 soatda", "8 soatda", "9 soatda"],
+      "answer": "C"
+    },
+    {
+      "q": "Kelib tushgan murojaatlarning 80 foizi ijobiy hal etildi, qolgan 36 ta murojaat bo‘yicha esa tushuntirish berildi. Jami nechta murojaat kelib tushgan?",
+      "options": ["160 ta", "180 ta", "144 ta", "200 ta"],
+      "answer": "B"
+    },
+    {
+      "q": "Loyihaga ajratilgan 600 million so‘m mablag‘ning 35 foizi jihozlashga, 45 foizi qurilishga sarflandi. Qolgan mablag‘ necha million so‘mni tashkil etadi?",
+      "options": ["90 million", "100 million", "150 million", "120 million"],
+      "answer": "D"
+    },
+    {
+      "q": "Kabisa bo‘lmagan yilda 1-yanvardan 1-maygacha bo‘lgan davrda (1-yanvar kiritilgan, 1-may kiritilmagan holda) jami necha kun bor?",
+      "options": ["120 kun", "119 kun", "121 kun", "122 kun"],
+      "answer": "A"
+    },
+    {
+      "q": "Korxona mahsulot ishlab chiqarish hajmini 2022-yilda 1000 tonna, 2023-yilda 1250 tonna va 2024-yilda 1500 tonnaga yetkazdi. 2022-yilga nisbatan 2024-yilda o‘sish necha foizni tashkil etdi?",
+      "options": ["25%", "40%", "50%", "60%"],
+      "answer": "C"
+    },
+    {
+      "q": "Ish haqi 20 foizga oshirilgandan so‘ng xodim 6 million so‘m maosh ola boshladi. Oshirilishdan oldingi ish haqi qancha bo‘lgan?",
+      "options": ["4,8 million so‘m", "5 million so‘m", "5,2 million so‘m", "5,4 million so‘m"],
+      "answer": "B"
+    },
+    {
+      "q": "Agar 6 ta printer 600 betlik hisobotni 10 daqiqada chop etsa, xuddi shunday 10 ta printer 1500 betlik hisobotni necha daqiqada chop etadi?",
+      "options": ["12 daqiqada", "18 daqiqada", "20 daqiqada", "15 daqiqada"],
+      "answer": "D"
+    },
+    {
+      "q": "Viloyatda yil davomida 4800 ta yangi ish o‘rni yaratildi, shundan 3/8 qismi sanoat sohasiga to‘g‘ri keladi. Sanoatda nechta ish o‘rni yaratilgan?",
+      "options": ["1800 ta", "1200 ta", "1600 ta", "2400 ta"],
+      "answer": "A"
+    },
+    {
+      "q": "Tashkilotda 4 ta bo‘lim bo‘lib, ularda mos ravishda 12, 18, 24 va 26 nafar xodim ishlaydi. Eng katta bo‘limdagi xodimlar jami xodimlarning necha foizini tashkil etadi?",
+      "options": ["26%", "30%", "32,5%", "35%"],
+      "answer": "C"
+    },
+    {
+      "q": "Arxivda saqlanayotgan jildlarning 40 foizi raqamlashtirildi. Qolgan 540 ta jildni raqamlashtirish rejalashtirilgan. Arxivda jami nechta jild bor?",
+      "options": ["810 ta", "900 ta", "860 ta", "960 ta"],
+      "answer": "B"
+    },
+    {
+      "q": "A shahardan B shahargacha masofa 300 km. Haydovchi masofaning dastlabki yarmini 75 km/soat tezlikda, ikkinchi yarmini esa 50 km/soat tezlikda bosib o‘tdi. U butun yo‘lga jami necha soat sarfladi?",
+      "options": ["4 soat", "4,5 soat", "5,5 soat", "5 soat"],
+      "answer": "D"
+    },
+    {
+      "q": "Jadvalga ko‘ra, 1-tumanda 80 gektardan 320 tonna, 2-tumanda esa 120 gektardan 420 tonna hosil olindi. 1-tumandagi hosildorlik 2-tumandagidan gektariga necha tonnaga yuqori?",
+      "options": ["0,5 tonnaga", "0,4 tonnaga", "0,6 tonnaga", "1 tonnaga"],
+      "answer": "A"
+    },
+    {
+      "q": "Soliq tushumlari yanvarda 200 mln so‘m, fevralda yanvarga nisbatan 10 foiz ko‘p, martda esa fevralga nisbatan 10 foiz ko‘p bo‘ldi. Mart oyidagi tushum qanchani tashkil etdi?",
+      "options": ["240 mln so‘m", "244 mln so‘m", "242 mln so‘m", "250 mln so‘m"],
+      "answer": "C"
+    },
+    {
+      "q": "30 kishilik bo‘limda 18 kishi ingliz tilini, 15 kishi rus tilini biladi. Har bir xodim kamida bitta chet tilini bilsa, necha kishi har ikkala tilni biladi?",
+      "options": ["2 kishi", "3 kishi", "5 kishi", "6 kishi"],
+      "answer": "B"
+    },
+    {
+      "q": "«Barcha davlat xizmatchilari qonunga bo‘ysunishi shart. Aziz — davlat xizmatchisi.» Ushbu ikki fikrdan qaysi xulosa mantiqan kelib chiqadi?",
+      "options": [
+        "Aziz qonunga bo‘ysunishi shart",
+        "Faqat Aziz qonunga bo‘ysunadi",
+        "Qonunga bo‘ysunadiganlarning barchasi davlat xizmatchisi",
+        "Aziz rahbar lavozimida ishlaydi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Agar hujjat to‘liq rasmiylashtirilmagan bo‘lsa, u ro‘yxatga olinmaydi. Mazkur ariza ro‘yxatga olindi.» Quyidagi xulosalardan qaysi biri to‘g‘ri?",
+      "options": [
+        "Ariza rad etildi",
+        "Ariza muddati o‘tib ketgan",
+        "Ariza qayta topshirilishi kerak",
+        "Ariza to‘liq rasmiylashtirilgan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Ba’zi menejerlar chet tilini biladi. Chet tilini biladigan barcha xodimlar xizmat safariga yuboriladi.» Ushbu shartlardan qaysi xulosa aniq kelib chiqadi?",
+      "options": [
+        "Barcha menejerlar xizmat safariga yuboriladi",
+        "Ba’zi menejerlar xizmat safariga yuboriladi",
+        "Xizmat safariga borganlarning hammasi menejer",
+        "Hech bir menejer chet tilini bilmaydi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Hech bir noqonuniy buyruq bajarilishi mumkin emas. Bu ko‘rsatma — noqonuniy buyruqdir.» Mantiqiy xulosani toping.",
+      "options": [
+        "Bu ko‘rsatma bajarilishi shart",
+        "Ba’zi noqonuniy buyruqlar bajariladi",
+        "Bu ko‘rsatma bajarilishi mumkin emas",
+        "Bu ko‘rsatma qonuniy kuchga ega"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Besh nafar mutaxassis — Anvar, Bekzod, Dilshod, Elyor va Farrux navbatda turibdi. Anvar Bekzoddan oldinda, lekin Dilshoddan keyinda. Elyor eng oxirida emas, Farrux esa eng birinchi turibdi. Kim eng oxirida turibdi?",
+      "options": ["Bekzod", "Anvar", "Dilshod", "Elyor"],
+      "answer": "A"
+    },
+    {
+      "q": "«Agar majlis soat 10:00 da boshlansa, hisobot undan oldin topshirilishi kerak. Majlis soat 10:00 da boshlandi.» Qaysi xulosa to‘g‘ri?",
+      "options": [
+        "Hisobot majlisdan keyin topshiriladi",
+        "Majlis qoldirildi",
+        "Hisobot talab qilinmaydi",
+        "Hisobot soat 10:00 dan oldin topshirilishi kerak edi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Nodira Malika bilan bir bo‘limda ishlaydi. Malika Zarifa bilan bir binoda ishlaydi, biroq ular bir bo‘limda emas.» Quyidagilardan qaysi biri albatta to‘g‘ri?",
+      "options": [
+        "Nodira va Zarifa bir bo‘limda ishlaydi",
+        "Nodira va Zarifa bir bo‘limda ishlamaydi",
+        "Zarifa boshqa shaharda ishlaydi",
+        "Malika Nodiraning rahbari"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Barcha rasmiy hisobotlar tasdiqlanishi shart. Ba’zi tahliliy jadvallar rasmiy hisobotdir.» Ushbu fikrlardan qaysi xulosa kelib chiqadi?",
+      "options": [
+        "Barcha tahliliy jadvallar tasdiqlanishi shart",
+        "Tasdiqlangan barcha hujjatlar tahliliy jadvaldir",
+        "Ba’zi tahliliy jadvallar tasdiqlanishi shart",
+        "Hech bir tahliliy jadval tasdiqlanmaydi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "To‘rtta papka (Qizil, Ko‘k, Yashil, Sariq) javonga chapdan o‘ngga joylashtirilgan. Yashil papka Qizildan chapda, lekin Ko‘kdan o‘ngda turibdi. Sariq papka eng chekka o‘ngda joylashgan. Chapdan hisoblaganda ikkinchi o‘rinda qaysi papka turibdi?",
+      "options": ["Yashil", "Qizil", "Ko‘k", "Sariq"],
+      "answer": "A"
+    },
+    {
+      "q": "«Xodim malaka oshirish kursini tugatsa yoki 5 yillik stajga ega bo‘lsa, u attestatsiyaga kiritiladi. Sardor kursni tugatmagan, ammo 6 yillik stajga ega.» Qaysi xulosa to‘g‘ri?",
+      "options": [
+        "Sardor attestatsiyaga kiritilmaydi",
+        "Sardor avval kursni tugatishi shart",
+        "Ma’lumotlar xulosa chiqarish uchun yetarli emas",
+        "Sardor attestatsiyaga kiritiladi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Uchta idora (A, B, C) faoliyati solishtirildi. A idoraning reytingi B idoraning reytingidan yuqori, C idoraning reytingi esa A idoraning reytingidan past, ammo B idoranikidan yuqori. Reyting bo‘yicha o‘rta o‘rinda qaysi idora turadi?",
+      "options": ["A idora", "B idora", "C idora", "A va C idoralar teng"],
+      "answer": "C"
+    },
+    {
+      "q": "«Faqat litsenziyaga ega korxonalar tenderda qatnasha oladi. «Nur» MChJ tenderda qatnashdi.» Bundan qaysi xulosa mantiqan kelib chiqadi?",
+      "options": [
+        "«Nur» MChJ tenderda g‘olib bo‘ldi",
+        "«Nur» MChJ litsenziyaga ega",
+        "Litsenziyasi bor barcha korxonalar tenderda qatnashdi",
+        "Tender bekor qilindi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Yomg‘ir yog‘sa, ochiq osmon ostidagi tadbir zal ichkarisiga ko‘chiriladi. Tadbir zal ichkarisiga ko‘chirilmadi.» Quyidagilardan qaysi biri albatta to‘g‘ri?",
+      "options": [
+        "Yomg‘ir yog‘madi",
+        "Yomg‘ir yog‘di",
+        "Tadbir bekor qilindi",
+        "Zalda joy yetmadi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Dushanba, Seshanba va Chorshanba kunlari uchta bo‘lim (Moliya, Kadrlar, Huquq) hisobot topshiradi. Moliya bo‘limi Dushanba kuni topshirmaydi. Huquq bo‘limi Kadrlar bo‘limidan bir kun keyin topshiradi. Agar Kadrlar bo‘limi Dushanba kuni topshirsa, Moliya bo‘limi qaysi kuni hisobot topshiradi?",
+      "options": ["Dushanba", "Seshanba", "Payshanba", "Chorshanba"],
+      "answer": "D"
+    },
+    {
+      "q": "«Barcha loyihalar tekshirildi» degan tasdiq yolg‘on ekani ma’lum bo‘ldi. Quyidagilardan qaysi biri albatta haqiqat?",
+      "options": [
+        "Hech bir loyiha tekshirilmagan",
+        "Kamida bitta loyiha tekshirilmagan",
+        "Barcha loyihalar bekor qilingan",
+        "Faqat bitta loyiha tekshirilgan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Olim, Rustam va Karim uch xil lavozimda (boshliq, o‘rinbosar, mutaxassis) ishlaydi. Olim boshliq emas, Rustam ham boshliq emas va mutaxassis ham emas. Karim qaysi lavozimda ishlaydi?",
+      "options": ["O‘rinbosar", "Mutaxassis", "Boshliq", "Aniqlab bo‘lmaydi"],
+      "answer": "C"
+    },
+    {
+      "q": "«Ko‘pchilik xodimlar yangi dasturni o‘zlashtirdi. Yangi dasturni o‘zlashtirgan xodimlar elektron imzodan foydalanadi.» Ushbu jumlalardan qaysi xulosa aniq chiqadi?",
+      "options": [
+        "Elektron imzodan foydalanadigan xodimlar bor",
+        "Barcha xodimlar elektron imzodan foydalanadi",
+        "Hech kim elektron imzodan foydalanmaydi",
+        "Dasturni o‘zlashtirmaganlar ishdan bo‘shatiladi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Agar byudjet tasdiqlansa, qurilish boshlanadi. Agar qurilish boshlansa, yangi maktab kuzgacha bitadi.» Agar byudjet tasdiqlangan bo‘lsa, quyidagilardan qaysi biri to‘g‘ri?",
+      "options": [
+        "Qurilish boshlanmaydi",
+        "Byudjet qayta ko‘riladi",
+        "Maktab kelasi yili quriladi",
+        "Yangi maktab kuzgacha bitadi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "To‘rt kishi — A, B, C, D dumaloq stol atrofida o‘tiribdi. A ning ro‘parasida C o‘tiribdi. B esa A ning o‘ng tomonida o‘tiribdi. D ning ro‘parasida kim o‘tiribdi?",
+      "options": ["A", "B", "C", "Aniqlab bo‘lmaydi"],
+      "answer": "B"
+    },
+    {
+      "q": "«Xizmat mashinasidan faqat xizmat maqsadlarida foydalanish mumkin.» Quyidagi vaziyatlardan qaysi biri ushbu qoidani buzadi?",
+      "options": [
+        "Xodim xizmat mashinasida hududiy boshqarmaga majlisga bordi",
+        "Haydovchi xizmat mashinasida rahbarni xizmat safariga olib bordi",
+        "Xodim dam olish kuni xizmat mashinasida oilasi bilan shaxsiy sayohatga chiqdi",
+        "Xizmat mashinasi rasmiy pochta jo‘natmalarini yetkazib berdi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Siz bo‘lim boshlig‘isiz. Bir vaqtning o‘zida 3 ta vazifa kelib tushdi: 1) Rahbariyatning bugun kechgacha bajarilishi shart bo‘lgan strategik topshirig‘i; 2) Muddati 10 kundan keyin tugaydigan rejaviy hisobot; 3) O‘zaro muvofiqlashtirishni talab etuvchi oddiy ma’lumotnoma. Qanday qaror qabul qilasiz?",
+      "options": [
+        "Avval bugun kechgacha bajarilishi shart bo‘lgan strategik topshiriqni bajarishga kirishaman, qolganlarini muddatiga qarab rejalashtiraman",
+        "Barcha vazifalarni teng taqsimlab, kechikkanlarini keyinga qoldiraman",
+        "Dastlab osonroq bo‘lgan oddiy ma’lumotnomani tugataman",
+        "Muddati 10 kunlik rejaviy hisobotni birinchi o‘ringa qo‘yaman"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Fuqaro qabulga kelib, sizning vakolatingizga kirmaydigan masala bo‘yicha shikoyat qildi va keskin norozilik bildirdi. Davlat xizmatchisi sifatida qanday yo‘l tutasiz?",
+      "options": [
+        "Fuqaroga keskin tarzda bu mening ishim emasligini aytaman",
+        "Murojaatni qabul qilib, javob bermasdan arxivga topshiraman",
+        "Fuqaroni xotirjam tinglab, masala qaysi vakolatli organga tegishli ekanini tushuntiraman va murojaat yo‘llash tartibini ko‘rsataman",
+        "Fuqaroni xavfsizlik xizmati orqali chiqarib yuboraman"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat xaridlari bo‘yicha komissiya a’zosi sifatida tenderda yaqin qarindoshingizga tegishli kompaniya qatnashayotganini bildingiz. Qonunchilik va xizmat etikasiga ko‘ra qanday harakat qilishingiz shart?",
+      "options": [
+        "Qarindoshim ekanini sir saqlab, ovoz berishda qatnashaveraman",
+        "Boshqa komissiya a’zolaridan qarindoshim kompaniyasini qo‘llashni so‘rayman",
+        "Tender hujjatlarini bekor qilib, tanlovni keyinga suraman",
+        "Manfaatlar to‘qnashuvi mavjudligini darhol rahbariyatga yozma ravishda ma’lum qilib, ushbu qaror qabul qilish jarayonidan chetlashaman"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Jamoada ikki nafar tajribali mutaxassis o‘rtasida ish uslubi yuzasidan kelishmovchilik kelib chiqdi va bu umumiy loyiha muddatiga salbiy ta’sir qila boshladi. Rahbar sifatida birinchi qadamingiz qanday bo‘ladi?",
+      "options": [
+        "Ikkala xodimga ham darhol hayfsan e’lon qilaman",
+        "Har ikki tomonni alohida va birgalikda tinglab, muammoning asl sababini aniqlayman va umumiy maqsad asosida vazifalarni aniq taqsimlayman",
+        "Vaziyatga aralashmay, muammo o‘z-o‘zidan hal bo‘lishini kutaman",
+        "Ulardan birini boshqa bo‘limga o‘tkazib yuboraman"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Sizga yuqori turuvchi rahbar qonunchilik talablariga zid keladigan og‘zaki topshiriq berdi. Davlat fuqarolik xizmatchisi sifatida qanday yo‘l tutishingiz kerak?",
+      "options": [
+        "Topshiriq qonunga zid ekanini asosli tushuntirib, uning ijrosini rad etaman va zarur bo‘lsa bu haqda yuqori organga xabar beraman",
+        "Rahbarning topshirig‘i muhokama qilinmaydi deb darhol bajaraman",
+        "Hech kimga aytmay topshiriqni bajarishni boshqa xodimga yuklayman",
+        "Vaziyatdan qochish uchun ta’tilga chiqib ketaman"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Rahbar xodimlarga yangi topshiriq bermoqda, biroq topshiriq shartlari noaniq va kutilayotgan natija ko‘rsatilmagan. Xodim sifatida eng to‘g‘ri xatti-harakat qaysi?",
+      "options": [
+        "O‘z bilganimcha bajarib, natijasini keyin ko‘rsataman",
+        "Topshiriqni bajarishdan bosh tortaman",
+        "Muddat tugaguncha hech narsa qilmay kutaman",
+        "Topshiriqning aniq maqsadi, kutilayotgan natijasi, muddati va mezonlarini odob bilan aniqlashtirib olaman"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Xizmat vazifangizni bajarish jarayonida siz xizmat ko‘rsatgan fuqaro minnatdorchilik sifatida qimmatbaho sovg‘a taklif qildi. Qanday yo‘l tutasiz?",
+      "options": [
+        "Ish bitganidan keyin berilgani uchun sovg‘ani qabul qilaman",
+        "Sovg‘ani olib, hamkasblarim bilan bo‘lishaman",
+        "Sovg‘ani rad etaman va davlat xizmatchisiga xizmat faoliyati bilan bog‘liq sovg‘a olish taqiqlanganini muloyimlik bilan tushuntiraman",
+        "Pul ko‘rinishida bo‘lmasa qabul qilish mumkin deb hisoblayman"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Bo‘limda yangi elektron hujjat aylanishi tizimi joriy etilmoqda, biroq ayrim xodimlar eski qog‘oz usulida ishlashni afzal ko‘rib qarshilik qilmoqda. O‘zgarishlarni boshqarishda qaysi yondashuv eng samarali?",
+      "options": [
+        "Qarshilik qilgan barcha xodimlarni ishdan bo‘shatish",
+        "Tizimning afzalliklarini tushuntirish, xodimlar uchun amaliy o‘quv mashg‘ulotlari tashkil etish va bosqichma-bosqich qo‘llab-quvvatlash",
+        "Yangi tizimdan voz kechib, eski usulga qaytish",
+        "Faqat yosh xodimlarni ishlatib, qolganlarni chetlatish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Tashkilotning ichki xizmat yozishmalari va fuqarolarning shaxsiy ma’lumotlari saqlanadigan hujjatga begona shaxs qiziqib so‘rov yubordi. Qanday qaror qabul qilasiz?",
+      "options": [
+        "Qonunchilikka muvofiq shaxsiy va xizmatga oid yopiq ma’lumotlarni ruxsatsiz uchinchi shaxslarga oshkor etmaslik chorasini ko‘raman",
+        "Ochiqlik tamoyili asosida barcha shaxsiy ma’lumotlarni berib yuboraman",
+        "Og‘zaki ravishda umumiy ma’lumotlarni telefon orqali aytib beraman",
+        "So‘rovni e’tiborsiz qoldirib, hujjatni ochiq stol ustida qoldiraman"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Loyihani amalga oshirishda kutilmagan texnik muammo yuzaga keldi va muddatga ulgurmaslik xavfi paydo bo‘ldi. Mas’ul ijrochi sifatida nima qilasiz?",
+      "options": [
+        "Muammoni rahbardan oxirgi kungacha yashiraman",
+        "Aybdor xodimni izlashga barcha vaqtimni sarflayman",
+        "Loyihani sifatsiz holatda topshirib yuboraman",
+        "Vaziyatni darhol baholab, rahbariyatga xabar beraman va muqobil yechimlar hamda resurslarni qayta taqsimlash rejasini taklif qilaman"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Delegatsiya qilish (vazifalarni bo‘ysunuvchilarga topshirish) boshqaruvda nima uchun qo‘llaniladi?",
+      "options": [
+        "Rahbarning barcha mas’uliyatdan qochishi uchun",
+        "Xodimlarni ortiqcha ish bilan jazolash uchun",
+        "Resurslardan oqilona foydalanish, xodimlar salohiyatini rivojlantirish va rahbarning strategik masalalarga e’tibor qaratishi uchun",
+        "Hisobotlarni ko‘paytirish uchun"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "SMART tamoyili bo‘yicha boshqaruv maqsadini belgilashda «M» (Measurable) harfi nimani anglatadi?",
+      "options": [
+        "Maqsadning murakkab bo‘lishini",
+        "Maqsadning o‘lchanadigan, aniq ko‘rsatkichlar bilan baholanadigan bo‘lishini",
+        "Maqsadning faqat moliyaviy bo‘lishini",
+        "Maqsadning muddatsiz bo‘lishini"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Fuqarolarning murojaatlari bilan ishlashda qonunda belgilangan ko‘rib chiqish muddati yakunlanishiga 2 kun qoldi, ammo qo‘shimcha o‘rganish talab etilmoqda. Qanday yo‘l tutish to‘g‘ri?",
+      "options": [
+        "Tekshirmasdan rad javobi yuborish",
+        "Muddat o‘tib ketishini kutib turish",
+        "Murojaatni boshqa bo‘limga sababsiz o‘tkazib yuborish",
+        "Qonunchilikda belgilangan tartibda asoslantirilgan holda ko‘rib chiqish muddatini uzaytirish va bu haqda murojaatchini xabardor qilish"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Xodim o‘z vazifasini yaxshi bajarib, bo‘lim samaradorligini sezilarli oshirdi. Jamoada sog‘lom muhitni mustahkamlash uchun rahbar qanday yo‘l tutishi maqsadga muvofiq?",
+      "options": [
+        "Xodimning mehnatini munosib e’tirof etish, rag‘batlantirish va tajribasini jamoa bilan bo‘lishishni yo‘lga qo‘yish",
+        "Xodimning yutug‘ini e’tiborsiz qoldirib, faqat kamchiliklarni qidirish",
+        "Boshqa xodimlarni u bilan taqqoslab kamsitish",
+        "Xodimga qo‘shimcha hisobotsiz ish yuklash"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Sizga boshqa tashkilotdan hamkorlik bo‘yicha shoshilinch so‘rov keldi, ammo undagi ma’lumotlar bir-biriga zid ko‘rinmoqda. Birinchi navbatda nima qilasiz?",
+      "options": [
+        "Ziddiyatli ma’lumotlarga e’tibor bermay, hujjatni imzolab yuboraman",
+        "So‘rovni javobsiz qoldirib, arxivga jo‘nataman",
+        "Ma’lumotlarni rasmiy manbalar orqali tekshirib, jo‘natuvchi tashkilot bilan aniqlik kiritaman",
+        "O‘z taxminimga tayanib qaror chiqaraman"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Strategik rejalashtirishda SWOT-tahlil usuli nimalarni baholashga qaratilgan?",
+      "options": [
+        "Faqat xodimlarning ish haqi va ta’tillarini",
+        "Tashkilotning kuchli va zaif tomonlari hamda tashqi imkoniyatlar va tahdidlarni",
+        "Faqat binolarning texnik holatini",
+        "Davlat byudjetining soliq tushumlarini"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat xizmatchisi ijtimoiy tarmoqlarda o‘z faoliyatiga oid shaxsiy fikr bildirayotganda nimaga alohida e’tibor berishi lozim?",
+      "options": [
+        "Davlat organining obro‘siga putur yetkazadigan, tasdiqlanmagan yoki xizmat siriga oid ma’lumotlarni tarqatmaslikka",
+        "Faqat xorijiy tillarda post yozishga",
+        "Har qanday tanqidga keskin va haqoratli javob qaytarishga",
+        "Xizmat hujjatlarining suratlarini erkin joylashtirishga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Yangi qabul qilingan yosh mutaxassis dastlabki haftada bir nechta texnik xatolarga yo‘l qo‘ydi. Murabbiy (ustoz) sifatida qanday munosabat bildirasiz?",
+      "options": [
+        "Xatolarni jamoa oldida keskin tanqid qilib uyaltiraman",
+        "Darhol ishdan bo‘shatish haqida bildirgi kiritaman",
+        "Unga boshqa hech qanday vazifa bermayman",
+        "Xatolar sababini xotirjam tahlil qilib, to‘g‘ri ishlash tartibini amaliy ko‘rsataman va qo‘llab-quvvatlayman"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Samarali qaror qabul qilish jarayonining to‘g‘ri mantiqiy ketma-ketligini ko‘rsating.",
+      "options": [
+        "Qaror qabul qilish — muammoni aniqlash — natijani baholash",
+        "Ijroni nazorat qilish — variantlarni tanlash — muammoni aniqlash",
+        "Muammoni aniqlash — ma’lumot yig‘ish va muqobil variantlarni baholash — qaror qabul qilish — ijroni nazorat qilish",
+        "Taxmin qilish — darhol buyruq chiqarish — ma’lumot izlash"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Favqulodda vaziyatda axborot yetishmovchiligi sharoitida tezkor boshqaruv qarori qabul qilishga to‘g‘ri keldi. Eng maqbul yondashuv qaysi?",
+      "options": [
+        "Hech qanday qaror qabul qilmay, vaziyat yanada og‘irlashishini kutish",
+        "Mavjud ishonchli ma’lumotlar asosida xavfni minimallashtiruvchi tezkor qaror qabul qilish va yangi axborot kelishi bilan uni muvofiqlashtirib borish",
+        "Mas’uliyatni boshqa bo‘limga ag‘darib, jarayondan chetlashish",
+        "Faqat norasmiy mish-mishlarga tayanib qaror chiqarish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Birlashgan Millatlar Tashkilotiga (BMT) qachon teng huquqli a’zo bo‘lgan?",
+      "options": [
+        "1991-yil 1-sentabrda",
+        "1993-yil 29-dekabrda",
+        "1992-yil 2-martda",
+        "1995-yil 15-mayda"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "BMTning asosiy qarorgohi qaysi shaharda joylashgan?",
+      "options": ["Nyu-York", "Jeneva", "Vena", "Parij"],
+      "answer": "A"
+    },
+    {
+      "q": "BMTning Barqaror rivojlanish maqsadlari (BRM) nechtadan iborat va qaysi yilgacha mo‘ljallangan?",
+      "options": [
+        "12 ta maqsad, 2025-yilgacha",
+        "15 ta maqsad, 2035-yilgacha",
+        "20 ta maqsad, 2040-yilgacha",
+        "17 ta maqsad, 2030-yilgacha"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Shanxay hamkorlik tashkiloti (SHHT) qachon va qayerda tashkil etilgan?",
+      "options": [
+        "1996-yil 26-aprel, Pekin",
+        "2001-yil 15-iyun, Shanxay",
+        "2002-yil 7-iyun, Sankt-Peterburg",
+        "2004-yil 17-iyun, Toshkent"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "SHHTning Toshkent shahrida joylashgan doimiy faoliyat yurituvchi organi qaysi?",
+      "options": [
+        "SHHT Kotibiyati",
+        "SHHT Taraqqiyot banki",
+        "Mintaqaviy aksilterror tuzilmasi (MATT)",
+        "Xalqaro arbitraj sudi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Turkiy davlatlar tashkilotiga (TDT, ilgari Turkiy kengash) qachon to‘laqonli a’zo sifatida qo‘shildi?",
+      "options": ["2009-yilda", "2016-yilda", "2022-yilda", "2019-yilda"],
+      "answer": "D"
+    },
+    {
+      "q": "YUNESKO (BMTning Ta’lim, fan va madaniyat masalalari bo‘yicha tashkiloti) shtab-kvartirasi qaysi shaharda joylashgan?",
+      "options": ["Parij", "Rim", "Bryussel", "Jeneva"],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekistondagi qaysi ob’ekt YUNESKOning Jahon madaniy merosi ro‘yxatiga birinchi bo‘lib kiritilgan (1990-yilda)?",
+      "options": [
+        "Samarqand shahri",
+        "Xivadagi Ichan-Qal’a majmuasi",
+        "Buxoro tarixiy markazi",
+        "Shahrisabz tarixiy markazi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Jahon savdo tashkiloti (JST) qachon tashkil topgan va uning qarorgohi qayerda joylashgan?",
+      "options": [
+        "1945-yilda, Nyu-York",
+        "1991-yilda, Vashington",
+        "2001-yilda, Bryussel",
+        "1995-yilda, Jeneva"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Jahon savdo tashkilotining (JST) asosiy vazifasi nimadan iborat?",
+      "options": [
+        "Xalqaro harbiy xavfsizlikni ta’minlash",
+        "Faqat qishloq xo‘jaligi mahsulotlari narxini belgilash",
+        "Xalqaro savdo qoidalarini tartibga solish va savdo to‘siqlarini kamaytirish",
+        "Davlatlarning ichki soliq stavkalarini tasdiqlash"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Makroiqtisodiyotda yalpi ichki mahsulot (YaIM) nimani anglatadi?",
+      "options": [
+        "Mamlakat hududida ma’lum davrda ishlab chiqarilgan barcha pirovard tovar va xizmatlarning bozor qiymatini",
+        "Faqat davlat byudjetiga tushgan soliqlar summasini",
+        "Xorijdan keltirilgan import tovarlarining umumiy hajmini",
+        "Aholining banklardagi jamg‘armalari yig‘indisini"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Inflyatsiya tushunchasi iqtisodiyotda nimani ifodalaydi?",
+      "options": [
+        "Narxlarning umumiy darajasi pasayib, pulning xarid qobiliyati oshishini",
+        "Mamlakat eksportining importdan oshib ketishini",
+        "Ishsizlik darajasining nolga tenglashishini",
+        "Tovar va xizmatlar narxlarining umumiy darajasi barqaror oshib, pulning xarid qobiliyati pasayishini"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat byudjeti defitsiti (taqchilligi) qachon yuzaga keladi?",
+      "options": [
+        "Byudjet daromadlari xarajatlaridan ko‘p bo‘lganda",
+        "Byudjet xarajatlari daromadlaridan oshib ketganda",
+        "Eksport hajmi import hajmiga teng bo‘lganda",
+        "Markaziy bank asosiy stavkani pasaytirganda"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Markaziy bankning monetar (pul-kredit) siyosatidagi asosiy vositalaridan biri qaysi?",
+      "options": [
+        "Bojxona bojlarini belgilash",
+        "Soliq imtiyozlarini tasdiqlash",
+        "Asosiy stavka va majburiy zaxira me’yorlari",
+        "Davlat xaridlari tenderlarini o‘tkazish"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Yashil iqtisodiyot» konsepsiyasining bosh maqsadi nima?",
+      "options": [
+        "Ekologik xatarlarni kamaytirish, resurslardan tejamkor foydalanish va barqaror iqtisodiy o‘sishni ta’minlash",
+        "Faqat qishloq xo‘jaligi ekinlarini ko‘paytirish",
+        "Sanoat korxonalarini butunlay yopish",
+        "Barcha tovarlarni faqat naqd pulsiz sotish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Xalqaro valyuta jamg‘armasi (XVJ) va Jahon banki qarorgohlari qaysi shaharda joylashgan?",
+      "options": ["London", "Vashington", "Frankfurt", "Tokio"],
+      "answer": "B"
+    },
+    {
+      "q": "Turkiy davlatlar tashkilotining (TDT) bosh kotibiyati qaysi shaharda joylashgan?",
+      "options": ["Anqara", "Boku", "Istanbul", "Ostona"],
+      "answer": "C"
+    },
+    {
+      "q": "Mamlakatning eksport salohiyatini oshirishda davlat tomonidan ko‘riladigan bozor mexanizmlariga mos chora qaysi?",
+      "options": [
+        "Raqobatbardosh mahsulot ishlab chiqarishni qo‘llab-quvvatlash, logistika va standartlashtirishni rivojlantirish",
+        "Xususiy tadbirkorlikka to‘liq taqiq qo‘yish",
+        "Xorijiy investorlarni mamlakatdan chiqarib yuborish",
+        "Barcha narxlarni ma’muriy yo‘l bilan muzlatish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "BMTning qaysi organi xalqaro tinchlik va xavfsizlikni saqlash uchun asosiy mas’ul organ hisoblanadi?",
+      "options": [
+        "Xalqaro Sud",
+        "Iqtisodiy va Ijtimoiy Kengash",
+        "Kotibiyat",
+        "Xavfsizlik Kengashi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Raqamli iqtisodiyotni rivojlantirishning eng muhim iqtisodiy samarasi nimada namoyon bo‘ladi?",
+      "options": [
+        "Qog‘oz hujjat aylanishi hajmini keskin ko‘paytirishda",
+        "Shaffoflikni oshirish, tranzaksiya xarajatlarini kamaytirish va davlat hamda biznes xizmatlari samaradorligini kuchaytirishda",
+        "Xorijiy valyuta ayirboshlash shoxobchalarini yopishda",
+        "Ishlab chiqarishda inson mehnatini butunlay bekor qilishda"
+      ],
+      "answer": "B"
+    }
+  ]
+}

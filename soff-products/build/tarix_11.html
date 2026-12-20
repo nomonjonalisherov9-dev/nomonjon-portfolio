@@ -1,0 +1,550 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="UTF-8"><style>
+    @page { size: A4; margin: 15mm 14mm; }
+    @page :first { margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.8pt; line-height: 1.45; color: #111827; background: #fff; }
+    .cover {
+      width: 210mm; height: 297mm; padding: 26mm 20mm;
+      background: linear-gradient(150deg,#052e22,#065f46); color: #fff;
+      display: flex; flex-direction: column; justify-content: space-between;
+      page-break-after: always; position: relative; overflow: hidden;
+    }
+    .cover-ring { position: absolute; width: 135mm; height: 135mm; border-radius: 50%; border: 20mm solid rgba(255,255,255,0.06); top: -35mm; right: -45mm; }
+    .cover-badge {
+      display: inline-block; padding: 7px 18px; border-radius: 999px;
+      background: rgba(255,255,255,0.14); border: 1.5px solid #34d399;
+      color: #fff; font-size: 10pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 16mm;
+    }
+    .cover h1 { font-size: 28pt; font-weight: 800; line-height: 1.18; margin-bottom: 8mm; }
+    .cover p { font-size: 13pt; line-height: 1.55; color: rgba(255,255,255,0.88); max-width: 155mm; margin-bottom: 14mm; }
+    .cover-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6mm; }
+    .cover-stat { padding: 6mm; border-radius: 12px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); }
+    .cover-stat strong { display: block; font-size: 20pt; color: #34d399; margin-bottom: 2mm; }
+    .cover-stat span { font-size: 9.2pt; color: rgba(255,255,255,0.9); }
+    .cover-foot { border-top: 1px solid rgba(255,255,255,0.25); padding-top: 7mm; display: flex; justify-content: space-between; font-size: 10pt; color: rgba(255,255,255,0.85); }
+    .page-title { font-size: 16pt; font-weight: 800; color: #065f46; border-bottom: 2.5px solid #065f46; padding-bottom: 6px; margin-bottom: 14px; }
+    .sec-banner { background: #f3f7f5; border-left: 4.5px solid #065f46; border-radius: 6px; padding: 9px 14px; margin: 14px 0 10px; break-after: avoid; }
+    .sec-banner h2 { font-size: 12pt; font-weight: 800; color: #065f46; }
+    .q-card { padding: 7px 0 8px; border-bottom: 1px solid #e5e7eb; break-inside: avoid; }
+    .q-text { font-weight: 700; margin-bottom: 4px; }
+    .q-num { color: #065f46; margin-right: 3px; }
+    .q-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 14px; padding-left: 14px; font-size: 9.3pt; color: #1f2937; }
+    .opt-k { font-weight: 700; color: #065f46; margin-right: 2px; }
+    .ans-page { page-break-before: always; }
+    .ans-grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; margin-top: 8px; margin-bottom: 14px; }
+    .ans-cell { border: 1px solid #d1d5db; border-radius: 4px; padding: 4px 3px; text-align: center; font-size: 8.6pt; }
+    .ans-cell b { color: #065f46; margin-left: 2px; }
+    .ticket-card { border: 1px solid #d1d5db; border-radius: 8px; padding: 11px 14px; margin-bottom: 12px; break-inside: avoid; }
+    .ticket-head { font-size: 11.5pt; font-weight: 800; color: #065f46; border-bottom: 1px solid #e5e7eb; padding-bottom: 5px; margin-bottom: 7px; }
+    .t-item { margin-bottom: 7px; }
+    .t-q { font-weight: 700; color: #111827; margin-bottom: 2px; }
+    .t-a { color: #374151; font-size: 9.4pt; padding-left: 10px; border-left: 2.5px solid #34d399; }
+    table.data-tbl { width: 100%; border-collapse: collapse; margin-bottom: 14px; font-size: 9pt; }
+    table.data-tbl th, table.data-tbl td { padding: 5px 8px; border: 1px solid #d1d5db; text-align: left; }
+    table.data-tbl th { background: #f3f7f5; color: #065f46; font-weight: 800; }
+    table.data-tbl tr { break-inside: avoid; }
+  </style></head><body>
+    <div class="cover">
+      <div class="cover-ring"></div>
+      <div>
+        <div class="cover-badge">11-SINF YAKUNIY ATTESTATSIYA · 2026</div>
+        <h1>11-sinf Tarix fanidan yakuniy attestatsiya imtihon biletlari va to'liq javoblari — 2026</h1>
+        <p>Umumta'lim maktablari 11-sinf bitiruvchilari uchun 30 ta to'liq imtihon bileti (90 ta savol-javob) va muhim tarixiy sanalar jadvali</p>
+        <div class="cover-stats">
+          <div class="cover-stat"><strong>30 ta</strong><span>To‘liq imtihon bileti</span></div>
+          <div class="cover-stat"><strong>90 ta</strong><span>Batafsil savol-javob</span></div>
+          <div class="cover-stat"><strong>2026</strong><span>Yangi o‘quv yili dasturi</span></div>
+        </div>
+      </div>
+      <div class="cover-foot"><span>O‘zbekiston va Jahon tarixi</span><strong>To‘liq Javoblar To‘plami</strong></div>
+    </div>
+    <h1 class="page-title">Imtihon biletlari va to‘liq javoblar (1–30)</h1>
+    
+      <div class="ticket-card">
+        <div class="ticket-head">1-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Turkiston muxtoriyatining tashkil topishi, faoliyati va tugatilishining tarixiy ahamiyati haqida gapirib bering.</div>
+            <div class="t-a">1917-yil 26–28-noyabr kunlari Qo‘qon shahrida bo‘lib o‘tgan Butunturkiston musulmonlarining IV Favqulodda qurultoyida Turkiston muxtoriyati tashkil etilgani e’lon qilindi (27-noyabr). Muxtoriyat hukumatiga dastlab Muhammadjon Tinishboyev, so‘ngra Mustafo Cho‘qay rahbarlik qilgan bo‘lib, u o‘lkada demokratik va milliy davlatchilik tamoyillarini tiklashni maqsad qilgan edi. Biroq 1918-yil fevral oyida bolsheviklar va Toshkent Soveti qurolli kuchlari Qo‘qonni qamal qilib, muxtoriyat hukumatini kuch bilan ag‘dardi va shaharda minglab tinch aholi halok bo‘ldi. Qisqa muddat (72 kun) faoliyat yuritganiga qaramay, Turkiston muxtoriyati XX asrda o‘lkada zamonaviy demokratik davlatchilik qurish yo‘lidagi ilk tajriba sifatida tarixda muhim o‘rin tutadi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Birinchi jahon urushining yakunlari va Parij tinchlik konferensiyasi (1919–1920) qarorlarini yoritib bering.</div>
+            <div class="t-a">Birinchi jahon urushi (1914–1918) 1918-yil 11-noyabrda Kompyen sulhi bilan yakunlanib, to‘rtta imperiya — Rossiya, Germaniya, Avstriya-Vengriya va Usmoniylar imperiyalarining qulashiga olib keldi. 1919-yil yanvarda boshlangan Parij tinchlik konferensiyasida g‘olib davlatlar (Buyuk Britaniya, Fransiya, AQSh, Italiya va Yaponiya) urushdan keyingi dunyo tartibini belgiladi. 1919-yil 28-iyunda imzolangan Versal shartnomasiga ko‘ra, Germaniya urush aybdori deb topildi, uning hududlari va mustamlakalari qisqartirildi, qurolli kuchlari cheklandi hamda katta miqdorda tovon (reparatsiya) to‘lash majburiyati yuklandi. Shuningdek, konferensiya qarori bilan xalqaro tinchlikni saqlashga qaratilgan ilk umumjahon tashkilot — Millatlar Ligasi tuzildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: «Jadidchilik» atamasini izohlang va bu harakatning Turkiston ijtimoiy-siyosiy hayotidagi o‘rnini tushuntiring.</div>
+            <div class="t-a">«Jadid» arabcha so‘z bo‘lib, «yangi» degan ma’noni anglatadi; jadidchilik XIX asr oxiri – XX asr boshlarida Turkiston va boshqa turkiy xalqlar orasida vujudga kelgan ma’rifatparvarlik hamda ijtimoiy-siyosiy islohotlar harakatidir. Mahmudxo‘ja Behbudiy, Munavvarqori Abdurashidxonov, Abdulla Avloniy, Abdurauf Fitrat kabi jadidlar yangi usul (usuli savtiya) maktablari ochib, milliy matbuot, teatr va nashriyotlarga asos soldilar. Ular ma’rifat orqali xalq ongini uyg‘otish, zamonaviy fan-texnikani egallash va pirovardida Turkistonning siyosiy mustaqilligi hamda taraqqiyotiga erishishni ko‘zlagan edilar.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">2-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Turkistonda sovet hokimiyatiga qarshi milliy-ozodlik (istiqlolchilik) harakati (1918–1935) qanday kechgan?</div>
+            <div class="t-a">1918-yil fevralda Turkiston muxtoriyatining bolsheviklar tomonidan qonga botirilishi o‘lkada keng ko‘lamli qurolli milliy-ozodlik harakatining boshlanishiga turtki berdi. Harakat dastlab Farg‘ona vodiysida Kichik Ergash, Madaminbek va Shermuhammadbek boshchiligida avj olib, keyinchalik Xorazmda Junaidxon, Buxoroda esa Ibrohimbek va Anvar Posho rahbarligida davom etdi. Sovet matbuotida «bosmachilik» deb atalgan bu kurash aslida o‘lka mustaqilligi, diniy-milliy qadriyatlar va mulk daxlsizligini himoya qilishga qaratilgan edi. Kuchlar tengsizligi, ichki tarqoqlik hamda sovet hokimiyatining harbiy va siyosiy tadbirlari (jumladan, NEPga o‘tish) natijasida harakat 1930-yillarning o‘rtalariga kelib bostirildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Vashington konferensiyasi (1921–1922) va Versal-Vashington tizimining shakllanishi haqida ma’lumot bering.</div>
+            <div class="t-a">1921-yil noyabr – 1922-yil fevral oylarida AQSh tashabbusi bilan o‘tkazilgan Vashington konferensiyasi Tinch okeani va Uzoq Sharq mintaqasidagi kuchlar muvozanatini tartibga soldi. Konferensiyada «To‘rt davlat», «Besh davlat» va «To‘qqiz davlat» shartnomalari imzolanib, yirik dengiz davlatlarining harbiy-dengiz floti hajmiga cheklovlar qo‘yildi hamda Xitoyga nisbatan «ochiq eshiklar» tamoyili e’lon qilindi. Shu tariqa Parij va Vashington konferensiyalari qarorlari asosida Birinchi jahon urushidan keyingi xalqaro munosabatlarning Versal-Vashington tizimi shakllandi. Biroq bu tizim mag‘lub davlatlar va mustamlaka xalqlar manfaatini hisobga olmagani sababli mustahkam bo‘lmadi va 1930-yillarda inqirozga uchradi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: «Harbiy kommunizm» va «Yangi iqtisodiy siyosat» (NEP) tushunchalarini solishtirib, asosiy farqlarini ko‘rsating.</div>
+            <div class="t-a">«Harbiy kommunizm» (1918–1921) sovet hokimiyatining fuqarolar urushi davrida olib borgan favqulodda siyosati bo‘lib, u xususiy savdoni taqiqlash, sanoatni to‘liq milliylashtirish va dehqonlardan ortiqcha g‘allani majburiy tortib olish (prodrazvyorstka)ga asoslangan edi. «Yangi iqtisodiy siyosat» (NEP, 1921-yil martdan) esa chuqur iqtisodiy inqiroz va dehqonlar noroziligi sababli joriy etilib, majburiy tortib olishni qat’iy belgilangan oziq-ovqat solig‘i (prodnalog) bilan almashtirdi. NEP davrida erkin savdo, mayda xususiy tadbirkorlik va hunarmandchilikka ruxsat berilishi natijasida qisqa vaqt ichida xo‘jalik hayoti jonlandi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">3-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Xorazm va Buxoro Xalq Sovet Respublikalarining tashkil topishi (1920) va ularning taqdirini tahlil qiling.</div>
+            <div class="t-a">1920-yil boshida Qizil Armiya yordami va mahalliy inqilobiy kuchlar ishtirokida avval Xiva xonligi (2-fevral), so‘ngra 1920-yil 2-sentabrda Buxoro amirligi ag‘darildi. Natijada 1920-yil 26–30-aprelda Xorazm Xalq Sovet Respublikasi (XXSR, rahbari Polvonniyoz hoji Yusupov) va 1920-yil 8-oktabrda Buxoro Xalq Sovet Respublikasi (BXSR, hukumati rahbari Fayzulla Xo‘jayev) tashkil topgani e’lon qilindi. Dastlab bu respublikalar demokratik islohotlar, xususiy mulkni saqlab qolish va milliy kadrlar tayyorlashga intildi. Biroq Moskvaning bosimi kuchayib borishi natijasida 1923–1924-yillarda ular sovet sotsialistik respublikalariga aylantirildi va milliy-hududiy chegaralanish jarayonida tugatildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: 1929–1933-yillardagi Jahon iqtisodiy inqirozi («Buyuk depressiya»)ning kelib chiqish sabablari va oqibatlari nimalardan iborat?</div>
+            <div class="t-a">«Buyuk depressiya» 1929-yil 24-oktabrda AQShning Nyu-York fond birjasi qulashi («Qora payshanba») bilan boshlanib, tez orada butun kapitalistik dunyoni qamrab oldi. Inqirozning asosiy sabablari ishlab chiqarish hajmining aholi xarid qobiliyatidan oshib ketishi, kredit-moliya tizimidagi tartibsizliklar va birja chayqovchiligi edi. Oqibatda sanoat ishlab chiqarishi keskin pasaydi, minglab bank va korxonalar bankrot bo‘ldi, ishsizlar soni dunyo bo‘ylab o‘nlab million kishiga yetdi. Inqiroz ko‘plab mamlakatlarda siyosiy beqarorlikni kuchaytirib, Germaniya kabi davlatlarda o‘ta o‘ng totalitar kuchlarning hokimiyatga kelishiga zamin yaratdi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: F. Ruzveltning «Yangi kurs» (New Deal) siyosati AQSh iqtisodiyotini inqirozdan qanday olib chiqqanini tushuntiring.</div>
+            <div class="t-a">1933-yilda AQSh prezidenti Franklin Ruzvelt iqtisodiy inqirozni yengish uchun davlatning iqtisodiyotga faol aralashuviga asoslangan «Yangi kurs» dasturini boshladi. Dastur doirasida bank tizimi sog‘lomlashtirildi, ishsizlar uchun yirik jamoat ishlari (yo‘llar, to‘g‘onlar qurilishi) tashkil etildi, qishloq xo‘jaligi va sanoatni tartibga soluvchi qonunlar (AAA, NIRA) hamda ijtimoiy sug‘urta tizimi joriy qilindi. Natijada AQShda ijtimoiy keskinlik yumshadi, iqtisodiyot bosqichma-bosqich tiklandi va demokratik institutlar saqlab qolindi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">4-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: 1924–1925-yillarda O‘rta Osiyoda milliy-hududiy chegaralanish o‘tkazilishi va O‘zbekiston SSRning tashkil topishini yoritib bering.</div>
+            <div class="t-a">1924-yilda SSSR rahbariyati Turkiston ASSR, BXSR va XXSR hududlarini milliy-etnik tamoyil asosida qayta bo‘lishga kirishdi. 1924-yil 27-oktabrda SSSR Markaziy Ijroiya Qo‘mitasi O‘zbekiston SSR va Turkmaniston SSRni tuzish haqidagi qarorni tasdiqladi (27-oktabr O‘zSSR tashkil topgan kun sifatida qabul qilingan). 1925-yil fevralda Buxoro shahrida bo‘lib o‘tgan O‘zbekiston Sovetlarining I Ta’sis qurultoyida O‘zbekiston SSR tashkil topishi rasman rasmiylashtirilib, Fayzulla Xo‘jayev hukumat raisi, Yo‘ldosh Oxunboboyev esa O‘zSSR MIK raisi etib saylandi. Milliy-hududiy chegaralanish o‘zbek xalqining yagona respublika hududida birlashuviga xizmat qilgan bo‘lsa-da, tarixiy-iqtisodiy va madaniy yaxlitlikni buzib, markazdan boshqarishni osonlashtirdi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Yevropada fashizm va totalitar tuzumlarning vujudga kelishi (Italiya va Germaniya misolida) haqida so‘zlab bering.</div>
+            <div class="t-a">Birinchi jahon urushidan keyingi iqtisodiy tanglik, ishsizlik va milliy kamsitilish tuyg‘usi Yevropaning ayrim davlatlarida totalitar harakatlarning kuchayishiga olib keldi. Italiyada 1922-yilda Benito Mussolini boshchiligidagi fashistik partiya «Rimga yurish» orqali hokimiyatni egallab, bir partiyali diktatura o‘rnatdi. Germaniyada esa «Buyuk depressiya» oqibatida yuzaga kelgan chuqur inqiroz sharoitida 1933-yil 30-yanvarda Adolf Gitler boshchiligidagi natsistlar partiyasi (NSDAP) hokimiyatga keldi. Har ikki tuzum parlamentarizmni tugatib, muxolifatni yo‘q qildi, jamiyatni harbiylashtirdi va tajovuzkor tashqi siyosat yuritishga o‘tdi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: «Totalitarizm» atamasining mazmuni va asosiy belgilarini sanab bering.</div>
+            <div class="t-a">Totalitarizm (lotincha «totalis» — butun, to‘liq) — davlat jamiyat va shaxs hayotining barcha jabhalari ustidan mutlaq nazorat o‘rnatadigan siyosiy rejim turidir. Uning asosiy belgilari yagona rasmiy mafkura va yakka hukmron partiya tizimi, dohiy shaxsiga sig‘inish, qattiq senzura, ommaviy qatag‘onlar hamda fuqarolarning siyosiy va shaxsiy erkinliklarining cheklanishidir. XX asrda fashistik Italiya, natsistik Germaniya va stalincha SSSR totalitar davlatlarning yaqqol namunalari bo‘lgan.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">5-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: O‘zbekistonda yer-suv islohoti (1925–1929) va qishloq xo‘jaligini jamoalashtirish (kollektivlashtirish) siyosati qanday oqibatlarga olib keldi?</div>
+            <div class="t-a">1925–1929-yillarda O‘zbekistonda o‘tkazilgan yer-suv islohoti natijasida yirik yer egalarining yerlari musodara qilinib, yersiz va kam yerli dehqonlarga bo‘lib berildi. Biroq 1929-yil oxiridan boshlab sovet davlati dehqon xo‘jaliklarini majburiy ravishda kolxoz va sovxozlarga birlashtirish — yalpi jamoalashtirish siyosatiga o‘tdi. Bu jarayon bilan birga o‘tkazilgan «quloqlashtirish» kampaniyasi davomida o‘ziga to‘q dehqonlarning mol-mulki tortib olinib, o‘n minglab oilalar Ukraina, Shimoliy Kavkaz, Sibir va boshqa hududlarga surgun qilindi. Natijada qishloq xo‘jaligida moddiy manfaatdorlik susaydi, chorva soni keskin kamaydi va paxta yakkahokimligi mustahkamlandi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Turkiya Respublikasining tashkil topishi (1923) va Mustafo Kamol Otaturk islohotlarining mazmunini ochib bering.</div>
+            <div class="t-a">Birinchi jahon urushida mag‘lubiyatga uchragan Usmoniylar imperiyasining hududlari bo‘lib olinishiga qarshi Mustafo Kamol (Otaturk) boshchiligida milliy-ozodlik urushi olib borildi. G‘alabadan so‘ng sultonlik tugatildi va 1923-yil 29-oktabrda Turkiya Respublikasi e’lon qilinib, Mustafo Kamol uning birinchi prezidenti etib saylandi. Otaturk rahbarligida mamlakatni zamonaviylashtirishga qaratilgan keng ko‘lamli islohotlar amalga oshirildi: xalifalik bekor qilindi, dunyoviy davlat va huquq tizimi joriy etildi, ayollarga saylov huquqi berildi va 1928-yilda lotin alifbosiga o‘tildi. Bu islohotlar Turkiyaning mustaqil, zamonaviy va dunyoviy davlat sifatida shakllanishini ta’minladi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: «Quloqlashtirish» siyosati o‘zbek dehqonchiligi va ijtimoiy tuzilishiga qanday ta’sir ko‘rsatganini tahlil qiling.</div>
+            <div class="t-a">«Quloqlashtirish» siyosati qishloqdagi eng tajribali, mehnatkash va xo‘jalik yuritishni biladigan o‘rta hamda badavlat dehqonlar qatlamini sinf sifatida tugatishga qaratilgan edi. O‘zbekistondan o‘n minglab dehqon oilalari «quloq» tamg‘asi bilan oilaviy surgun qilindi yoki qamoqqa tashlandi, natijada qishloq aholisi orasida qo‘rquv va ishonchsizlik muhiti shakllandi. Dehqonning yerga bo‘lgan mulkdorlik hissi yo‘qolib, ular davlat buyurtmasini bajaruvchi oddiy yollanma ishchi holatiga tushib qoldi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">6-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: 1920–1930-yillarda O‘zbekistonda industrlashtirish siyosatining asosiy yo‘nalishlari va natijalarini bayon eting.</div>
+            <div class="t-a">Sovet davlatining besh yillik rejalari doirasida O‘zbekistonda sanoat korxonalari, energetika obyektlari va sug‘orish inshootlari qurilishi boshlandi. Jumladan, Toshkent to‘qimachilik kombinati, Chirchiq elektrokimyo kombinati, Qishloq xo‘jalik mashinasozligi («Tashselmash») zavodi, Bozsuv va Farhod GESlari qurilishi hamda 1939-yilda Katta Farg‘ona kanalining qazilishi muhim voqealar bo‘ldi. Biroq industrlashtirish biryoqlama xarakterga ega bo‘lib, asosan xomashyo (paxta, mineral resurslar) qazib olish va birlamchi qayta ishlashga xizmat qildi. Tayyor mahsulot ishlab chiqaruvchi yirik sanoat tarmoqlari hamda milliy muhandis-texnik kadrlar ulushi esa pastligicha qoldi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: 1920–1930-yillarda Xitoydagi siyosiy kurashlar (Gomindan, XKP va Yaponiya tajovuziga qarshi kurash) haqida so‘zlab bering.</div>
+            <div class="t-a">1920-yillarda Xitoyda mamlakatni birlashtirish va chet el ta’siridan ozod qilish uchun Sun Yatsen asos solgan Gomindan partiyasi hamda Xitoy Kommunistik partiyasi (XKP) faoliyat yuritdi. 1924–1927-yillardagi milliy inqilob davrida ular hamkorlik qilgan bo‘lsa-da, keyinchalik Chan Kayshi boshchiligidagi Gomindan va Mao Szedun yetakchiligidagi kommunistlar o‘rtasida uzoq davom etgan fuqarolar urushi boshlandi. 1931-yilda Yaponiyaning Manjuriyani, 1937-yilda esa Xitoyning asosiy hududlarini bosib olishi ichki qarama-qarshilikni vaqtincha orqaga surdi. Natijada Gomindan va XKP Yaponiya bosqiniga qarshi kurashish uchun yagona milliy front tuzishga majbur bo‘ldi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: 1937–1938-yillardagi «Katta qatag‘on» davri va uning o‘zbek xalqi taqdiridagi fojiali oqibatlarini izohlang.</div>
+            <div class="t-a">1937–1938-yillarda Stalin boshchiligidagi sovet tuzumi «xalq dushmanlari» va «millatchilar»ga qarshi kurash niqobi ostida ommaviy siyosiy qatag‘onlarni avj oldirdi. O‘zbekistonda respublika rahbarlari Fayzulla Xo‘jayev, Akmal Ikromov bilan birga millatning eng ilg‘or ziyolilari — Abdulla Qodiriy, Abdulhamid Cho‘lpon, Abdurauf Fitrat, Usmon Nosir va minglab olimlar, adiblar hamda din arboblari nohaq ayblanib otib tashlandi yoki surgun qilindi. Bu qatag‘onlar xalqning ma’naviy-intellektual salohiyatiga ulkan zarba berib, jamiyatda erkin fikrlashni uzoq yillarga bo‘g‘ib qo‘ydi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">7-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: 1920–1930-yillarda O‘zbekistonda madaniy siyosat, savodsizlikni tugatish va alifbo islohotlari qanday amalga oshirilgan?</div>
+            <div class="t-a">Sovet davrida O‘zbekistonda «madaniy inqilob» shiori ostida keng qamrovli maktablar tarmog‘i yaratilib, «Savodsizlikni tugatish» kurslari tashkil etildi va oliy o‘quv yurtlari (jumladan, 1920-yilda Turkiston davlat universiteti) ochildi. Shu bilan birga, madaniy siyosat qattiq mafkuraviy nazorat ostida olib borilib, xalqni o‘z tarixiy merosidan uzoqlashtirish maqsadida yozuv ikki marta o‘zgartirildi: 1929-yilda arab yozuvidan lotin alifbosiga, 1940-yilda esa kirill yozuviga o‘tildi. Natijada aholi o‘rtasida savodxonlik darajasi oshgan bo‘lsa-da, eski qo‘lyozma va ilmiy merosdan foydalanish imkoniyati keskin cheklandi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Ikkinchi jahon urushining boshlanish sabablari va dastlabki bosqichi (1939–1941) voqealarini tahlil qiling.</div>
+            <div class="t-a">Ikkinchi jahon urushi Versal tizimidagi adolatsizliklar, Germaniya, Italiya va Yaponiya («O‘q davlatlari»)ning dunyoni qayta bo‘lishga intilishi hamda G‘arb demokratik davlatlarining tajovuzkorlarni «tinchlantirish» siyosati oqibatida kelib chiqdi. 1939-yil 1-sentabrda Germaniya Polshaga hujum qilishi bilan urush boshlandi va Buyuk Britaniya hamda Fransiya Germaniyaga urush e’lon qildi. 1940-yil bahor-yoz oylarida Gitler qo‘shinlari Daniya, Norvegiya, Belgiya, Niderlandiya va Fransiyani egallab, Buyuk Britaniyani havodan bombardimon qilishga kirishdi. 1941-yil 22-iyunda esa Germaniya SSSRga hujum qilib, urushning ko‘lamini yanada kengaytirdi; o‘sha yil dekabrda Yaponiyaning Pyorl-Harborga hujumi bilan AQSh ham urushga kirdi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: «Myunxen kelishuvi» (1938) va «Molotov–Ribbentrop pakti» (1939)ning xalqaro vaziyatga ta’sirini tushuntiring.</div>
+            <div class="t-a">1938-yil 29–30-sentabrdagi Myunxen kelishuvi bilan Buyuk Britaniya va Fransiya Chexoslovakiyaning Sudet viloyatini Germaniyaga berishga rozilik bildirib, tajovuzkorni to‘xtatish o‘rniga uning ishtahasini yanada kuchaytirdi. 1939-yil 23-avgustda imzolangan SSSR va Germaniya o‘rtasidagi hujum qilmaslik shartnomasi («Molotov–Ribbentrop pakti») hamda uning maxfiy bayonnomasi Sharqiy Yevropani ta’sir doiralariga bo‘lib berib, Germaniyaning Polshaga hujum qilishiga yo‘l ochdi. Har ikki bitim xalqaro xavfsizlik tizimini barbod qilib, Ikkinchi jahon urushining boshlanishini tezlashtirdi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">8-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Ikkinchi jahon urushi yillarida O‘zbekistonning front orti tayanch bazasiga aylanishi haqida gapirib bering.</div>
+            <div class="t-a">Urush yillarida O‘zbekiston frontni qurol-yarog‘, oziq-ovqat, kiyim-kechak va strategik xomashyo bilan ta’minlovchi muhim markazga aylandi. Urushning dastlabki yillaridayoq respublikaga g‘arbiy hududlardan 100 dan ortiq yirik sanoat korxonalari (jumladan, Chkalov nomidagi aviatsiya zavodi va boshqalar) ko‘chirib keltirilib, qisqa muddatda ishga tushirildi. Shuningdek, O‘zbekiston 1 milliondan ortiq evakuatsiya qilingan aholini, jumladan 200 mingdan ziyod yetim va qarovsiz qolgan bolalarni bag‘riga oldi. Toshkentlik temirchi Shoahmad Shomahmudov va uning rafiqasi Bahri Akramova turli millatga mansub 14 nafar yetim bolani asrab olib, xalqimizning yuksak bag‘rikengligi ramziga aylandi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Ikkinchi jahon urushida tub burilish yasagan janglar va Antigitler koalitsiyasining shakllanishini yoritib bering.</div>
+            <div class="t-a">1941–1942-yillarda Germaniya va uning ittifoqchilariga qarshi SSSR, Buyuk Britaniya va AQSh boshchiligidagi Antigitler koalitsiyasi shakllandi. Urushning borishida tub burilish 1942-yil noyabr – 1943-yil fevraldagi Stalingrad jangi bilan boshlanib, unda nemis qo‘shinlari yirik mag‘lubiyatga uchradi. 1943-yil yozida bo‘lib o‘tgan Kursk jangi strategik tashabbusni to‘liq ittifoqchilar qo‘liga o‘tkazdi, Shimoliy Afrikada esa El-Alameyn jangi (1942) hamda Tinch okeanidagi Miduey jangi (1942) fashistlar bloki mag‘lubiyatini muqarrar qildi. 1944-yil 6-iyunda Normandiyada Ikkinchi frontning ochilishi Germaniyaning halokatini tezlashtirdi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: O‘zbekistonlik jangchilarning Ikkinchi jahon urushi frontlarida ko‘rsatgan qahramonliklari haqida ma’lumot bering.</div>
+            <div class="t-a">Urush yillarida O‘zbekistonning 6,5 millionga yaqin aholisidan qariyb 1 million 950 ming nafari frontga safarbar etildi, ulardan 538 mingdan ortig‘i halok bo‘ldi va 158 mingdan ziyodi bedarak yo‘qoldi. O‘zbekistonlik jangchilar Moskva, Stalingrad, Kursk, Kiyev, Belorus va Berlinni ozod qilish janglarida, shuningdek Yevropa qarshilik harakatida mardona kurashdilar. Qahramonliklari uchun 301 nafar o‘zbekistonlik Sovet Ittifoqi Qahramoni unvoniga sazovor bo‘ldi; general Sobir Rahimov, To‘ychi Eryigitov, Mamadali Topivoldiyev, Qo‘chqor Turdiyev kabi jasur farzandlarimiz nomi tarixga muhrlandi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">9-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Ikkinchi jahon urushi yillarida O‘zbekistonda fan, madaniyat va ta’lim sohalarining rivojini bayon qiling.</div>
+            <div class="t-a">Urush davrida O‘zbekistonga ko‘plab yirik ilmiy muassasalar, oliy o‘quv yurtlari va ijodiy jamoalar evakuatsiya qilinib, mahalliy olim va san’atkorlar bilan hamkorlikda faoliyat yuritdi. 1943-yil 4-noyabrda O‘zbekiston SSR Fanlar akademiyasi tashkil etildi va uning birinchi prezidenti etib matematik olim Toshmuhammad Qori Niyoziy saylandi. Adabiyot va san’at ahli xalq ruhini ko‘tarishga xizmat qiluvchi asarlar yaratdi: G‘afur G‘ulomning «Sen yetim emassan», Hamid Olimjon, Oybek, Maqsud Shayxzoda asarlari hamda Tamaraxonim va Halima Nosirovalarning konsert dasturlari front va front ortida katta ruhiy madad berdi. Bundan tashqari, urushning og‘ir sharoitlariga qaramay, 1943–1944-yillarda Farhod GESi va boshqa strategik obyektlar qurilishi davom ettirildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Ikkinchi jahon urushining yakunlanishi hamda Tehron, Yalta va Potsdam konferensiyalarining qarorlarini tushuntiring.</div>
+            <div class="t-a">Urushning yakuniy bosqichida Antigitler koalitsiyasi rahbarlari — I. Stalin, F. Ruzvelt (Potsdamda G. Trumen) va U. Cherchill (Potsdamda K. Ettli) Tehron (1943), Yalta (1945-yil fevral) va Potsdam (1945-yil iyul-avgust) konferensiyalarida uchrashdilar. Ularda Ikkinchi frontni ochish, Germaniyani to‘rt okkupatsiya zonasiga bo‘lish, denatsifikatsiya va demilitarizatsiya qilish, urush jinoyatchilarini jazolash (Nyurnberg sudi) hamda BMTni tuzish masalalari kelishib olindi. 1945-yil 8–9-mayda Germaniya so‘zsiz taslim bo‘ldi, 1945-yil 2-sentabrda esa (Xirosima va Nagasakiga atom bombalari tashlangach) Yaponiya taslim bo‘lish aktini imzolab, Ikkinchi jahon urushi rasman yakunlandi. Urush insoniyat tarixidagi eng qonli fojia bo‘lib, 60 milliondan ortiq kishining umriga zomin bo‘ldi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: Birlashgan Millatlar Tashkiloti (BMT) qachon tuzilgan va uning asosiy organlari hamda vazifalari nimalardan iborat?</div>
+            <div class="t-a">Birlashgan Millatlar Tashkiloti (BMT) 1945-yil 24-oktabrda San-Fransiskoda 51 ta ta’sischi davlat tomonidan imzolangan BMT Nizomi kuchga kirishi bilan rasman tashkil topgan. Uning bosh maqsadi xalqaro tinchlik va xavfsizlikni saqlash, davlatlar o‘rtasida do‘stona hamkorlikni rivojlantirish hamda inson huquqlarini himoya qilishdir. BMTning asosiy organlariga Bosh Assambleya, 15 a’zodan (shundan 5 tasi doimiy veto huquqiga ega: AQSh, Buyuk Britaniya, Fransiya, Rossiya, Xitoy) iborat Xavfsizlik Kengashi, Iqtisodiy va Ijtimoiy Kengash, Xalqaro Sud va Kotibiyat kiradi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">10-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Urushdan keyingi yillarda (1946–1953) O‘zbekistonning ijtimoiy-iqtisodiy ahvoli va mafkuraviy tazyiqlar haqida ma’lumot bering.</div>
+            <div class="t-a">Ikkinchi jahon urushidan so‘ng O‘zbekiston iqtisodiyoti tinch davr iziga tushirilib, yangi elektr stansiyalari, kimyo va mashinasozlik korxonalari ishga tushirildi hamda Mirzacho‘lni o‘zlashtirish boshlandi. Shu bilan birga, markaziy hukumat paxta yetishtirish rejalarini keskin oshirib, dehqonlar mehnati juda past baholanar, qishloq aholisining turmush darajasi og‘irligicha qolardi. 1940-yillar oxiri – 1950-yillar boshlarida siyosiy-mafkuraviy ta’qiblarning yangi to‘lqini avj olib, «kosmopolitizm» va «burjua millatchiligi»da ayblangan Oybek, Maqsud Shayxzoda, Said Ahmad, Shuhrat kabi ko‘plab adib va olimlar qatag‘onga uchradi. Bu holat madaniy va ilmiy hayotda qo‘rquv va qoliplashuvni kuchaytirdi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: «Sovuq urush»ning boshlanishi, uning asosiy belgilari va harbiy-siyosiy bloklarning tuzilishini tushuntiring.</div>
+            <div class="t-a">Ikkinchi jahon urushidan keyin sobiq ittifoqchilar — AQSh boshchiligidagi G‘arb davlatlari va SSSR o‘rtasida dunyo miqyosida mafkuraviy, siyosiy va harbiy qarama-qarshilik — «Sovuq urush» boshlandi. Uning ramziy boshlanishi 1946-yil martda U. Cherchillning Fulton nutqi bo‘lib, AQSh 1947-yilda kommunizm tarqalishini to‘xtatishga qaratilgan Truman doktrinasi va Yevropani tiklashga mo‘ljallangan Marshall rejasini amalga oshirdi. Dunyo ikki harbiy-siyosiy lagerga bo‘lindi: 1949-yilda G‘arb davlatlari NATO blokini, 1955-yilda esa SSSR va Sharqiy Yevropa davlatlari Varshava shartnomasi tashkilotini tuzdilar. «Sovuq urush» davri yadro qurollari poygasi va Koreya, Vyetnam, Afg‘oniston kabi mintaqaviy mojarolar bilan kechdi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: «Sovuq urush» atamasi nimani anglatadi va nima uchun u «sovuq» deb atalgan?</div>
+            <div class="t-a">«Sovuq urush» (1946–1991) — AQSh va SSSR boshchiligidagi ikki qarama-qarshi tizim o‘rtasida to‘g‘ridan-to‘g‘ri keng ko‘lamli qurolli to‘qnashuvga aylanmagan global siyosiy, iqtisodiy, mafkuraviy va texnologik raqobat davridir. Uning «sovuq» deb atalishiga sabab ikki yirik yadroviy davlat o‘zaro halokatli yadro urushidan tiyilib, bevosita urush o‘rniga targ‘ibot, josuslik, iqtisodiy bosim va uchinchi davlatlar hududidagi bilvosita mojarolar orqali kurashganidir.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">11-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: 1953–1964-yillardagi «Iliq davr» siyosatining O‘zbekiston ijtimoiy-siyosiy hayotiga ta’sirini yoritib bering.</div>
+            <div class="t-a">1953-yilda Stalin vafotidan so‘ng va 1956-yilda KPSS XX syezdida shaxsga sig‘inish qoralangach, mamlakatda «Iliq davr» deb atalgan nisbiy yumshash davri boshlandi. O‘zbekistonda nohaq qatag‘on qilingan minglab kishilar, jumladan Fayzulla Xo‘jayev, Akmal Ikromov, Abdulla Qodiriy, Cho‘lpon va boshqa arboblarning bir qismi yuridik jihatdan oqlandi (biroq ularning asarlari to‘liq chop etilishiga hali ruxsat berilmadi). 1959-yilda O‘zbekiston Kompartiyasi Markaziy Qo‘mitasining birinchi kotibi etib Sharof Rashidov saylandi va uning davrida yangi shaharlar, irrigatsiya inshootlari hamda madaniy obyektlar barpo etildi. Shunga qaramay, markazga qaramlik va ma’muriy-buyruqbozlik tizimi saqlanib qoldi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Ikkinchi jahon urushidan keyin G‘arbiy Yevropa davlatlarining tiklanishi va Yevropa integratsiyasining boshlanishini tushuntiring.</div>
+            <div class="t-a">Urushdan vayron bo‘lib chiqqan G‘arbiy Yevropa davlatlari AQShning Marshall rejasi yordami hamda ichki iqtisodiy islohotlar tufayli 1950-yillarga kelib iqtisodiyotni tikladi va tez sur’atlarda rivojlana boshladi (masalan, GFRda «iqtisodiy mo‘jiza»). Yangi urushlarning oldini olish va umumiy bozor yaratish maqsadida 1951-yilda Fransiya, GFR, Italiya, Belgiya, Niderlandiya va Lyuksemburg Yevropa ko‘mir va po‘lat birlashmasini tuzdilar. 1957-yilda shu olti davlat Rim shartnomasini imzolab, Yevropa iqtisodiy hamjamiyati (YeIH — «Umumiy bozor»)ga asos soldilar. Bu qadam bugungi Yevropa Ittifoqining mustahkam poydevori bo‘lib xizmat qildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: 1966-yilgi Toshkent zilzilasi va shaharning qayta tiklanishi O‘zbekiston tarixida qanday ahamiyatga ega?</div>
+            <div class="t-a">1966-yil 26-aprel tongida Toshkent shahrida 8 balli kuchli zilzila yuz berib, shahar markazidagi minglab uylar, maktablar va ma’muriy binolar vayron bo‘ldi, 300 mingga yaqin aholi boshpanasiz qoldi. Sharof Rashidov rahbarligida tashkil etilgan qutqaruv va bunyodkorlik ishlariga sobiq ittifoqning barcha respublikalaridan quruvchilar yetib kelib, atigi 3,5 yil ichida yangi, zamonaviy Toshkent barpo etildi. Bu fojea shahar me’moriy qiyofasini tubdan yangiladi va xalqlar o‘rtasidagi birdamlikning yorqin namunasiga aylandi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">12-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: 1960–1980-yillarda O‘zbekistonda paxta yakkahokimligi va uning ekologik hamda ijtimoiy oqibatlarini tahlil qiling.</div>
+            <div class="t-a">1960–1980-yillarda markaziy hukumat O‘zbekistonni asosan paxta xomashyosi bazasiga aylantirib, yillik paxta rejasini 5–6 million tonnagacha ko‘tardi. Ekin maydonlarining qariyb 75 foiziga paxta ekilishi natijasida oziq-ovqat mahsulotlari taqchilligi yuzaga keldi, tuproq unumdorligi pasaydi va zaharli kimyoviy moddalar (defoliantlar) ko‘p ishlatilishi aholi salomatligiga jiddiy zarar yetkazdi. Paxta yig‘im-terimiga talabalar, o‘quvchilar va davlat xizmatchilari ommaviy majburiy tarzda jalb qilinib, ta’lim sifatiga putur yetdi. Eng og‘ir oqibatlardan biri esa Amudaryo va Sirdaryo suvlarining haddan tashqari ko‘p sug‘orishga sarflanishi oqibatida Orol dengizining qurib borishi bo‘ldi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Hindistonning mustaqillikka erishishi (1947) va Mahatma Gandi hamda Javoharlal Neru faoliyati haqida so‘zlab bering.</div>
+            <div class="t-a">Ikkinchi jahon urushidan keyin Britaniya mustamlakachiligiga qarshi kurash kuchayib, Buyuk Britaniya Hindistonga mustaqillik berishga majbur bo‘ldi. Milliy-ozodlik harakatining ma’naviy rahnamosi Mahatma Gandi zo‘ravonliksiz qarshilik («satyagraxa») va ingliz tovarlarini boykot qilish yo‘li bilan xalqni birlashtirdi. 1947-yil 15-avgustda sobiq Britaniya Hindistoni diniy tamoyil asosida ikki davlatga — Hindiston va Pokistonga bo‘linib, mustaqillikka erishdi. Mustaqil Hindistonning birinchi bosh vaziri Javoharlal Neru demokratik islohotlar o‘tkazib, mamlakat sanoatini rivojlantirdi va tashqi siyosatda «Qo‘shilmaslik harakati» asoschilaridan biriga aylandi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: Orol dengizi fojiasining kelib chiqish sabablari va uning mintaqa uchun oqibatlarini izohlang.</div>
+            <div class="t-a">Orol dengizi inqirozi 1960-yillardan boshlab paxtachilikni kengaytirish maqsadida Amudaryo va Sirdaryo suvlarining nazoratsiz ravishda sug‘orish kanallariga burilishi natijasida yuzaga keldi. Dengiz suvi sathi keskin pasayib, uning o‘rnida 5,5 million gektardan ortiq maydonda zaharli tuz va changli Orolqum cho‘li paydo bo‘ldi. Natijada Orolbo‘yi mintaqasida iqlim keskinlashdi, qishloq xo‘jaligi yerlari sho‘rlandi, baliqchilik sanoati yo‘qoldi va aholi o‘rtasida turli kasalliklar ko‘paydi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">13-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: 1970–1980-yillarda O‘zbekiston sanoati, transporti va energetika tarmoqlaridagi o‘zgarishlarni bayon qiling.</div>
+            <div class="t-a">1970–1980-yillarda O‘zbekistonda energetika, kon-metallurgiya va transport infratuzilmasi sezilarli darajada rivojlandi. Navoiy va Olmaliq kon-metallurgiya kombinatlari, Sirdaryo va Yangi Angren issiqlik elektr stansiyalari, Muborak gazni qayta ishlash zavodi kabi yirik korxonalar ishga tushirildi. 1977-yil 6-noyabrda Markaziy Osiyoda ilk bor Toshkent metropoliteni ochildi, shuningdek Navoiy–Uchquduq–Nukus temiryo‘l liniyasi qurildi. Shunga qaramay, sanoat korxonalarining aksariyati umumittifoq vazirliklariga bo‘ysundirilgan bo‘lib, ulardan olinadigan foydaning asosiy qismi markazga ketar va ekologik xavfsizlik talablari e’tibordan chetda qolardi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Urushdan keyingi davrda Yaponiya «iqtisodiy mo‘jizasi» va Sharqiy Osiyo davlatlarining yuksalishi sabablarini tushuntiring.</div>
+            <div class="t-a">Ikkinchi jahon urushida vayron bo‘lgan Yaponiya 1950–1970-yillarda demokratik islohotlar, yer islohoti, harbiy xarajatlarning keskin cheklanishi va xorijiy ilg‘or texnologiyalarni sotib olish hisobiga jahonning ikkinchi yirik iqtisodiyotiga aylandi. Yaponiya muvaffaqiyatida ta’lim va fanga katta sarmoya kiritilishi, mehnat intizomi hamda davlat va xususiy biznesning yaqin hamkorligi hal qiluvchi rol o‘ynadi. 1960–1980-yillarda ushbu modelni Janubiy Koreya, Singapur, Tayvan va Gonkong («Osiyo yo‘lbarslari») muvaffaqiyatli qo‘llab, eksportga yo‘naltirilgan yuqori texnologik sanoatni rivojlantirdilar. Natijada Sharqiy Osiyo jahon iqtisodiyotining eng dinamik mintaqalaridan biriga aylandi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: «Turg‘unlik davri» tushunchasi nimani anglatadi va uning asosiy belgilari qanday edi?</div>
+            <div class="t-a">«Turg‘unlik davri» (1970-yillar – 1980-yillar o‘rtalari) SSSRda L. Brejnev rahbarligining keyingi yillari bilan bog‘liq bo‘lgan iqtisodiy o‘sish sur’atlarining pasayishi va siyosiy tizim inqirozi davridir. Uning asosiy belgilari ma’muriy-buyruqbozlik tizimining samarasizligi, texnologik qoloqlik, kundalik iste’mol mollarining doimiy taqchilligi (defitsit), korrupsiya, qo‘shib yozishlar hamda jamiyatda siyosiy loqaydlikning kuchayishi edi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">14-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: 1980-yillardagi «Paxta ishi» («O‘zbeklar ishi») kampaniyasining mohiyati va oqibatlari haqida gapirib bering.</div>
+            <div class="t-a">1983-yilda Sharof Rashidov vafotidan so‘ng markaziy hokimiyat O‘zbekistonda iqtisodiy jinoyatlar va qo‘shib yozishlarga qarshi kurash niqobi ostida «Paxta ishi» deb nomlangan siyosiy kampaniyani boshladi. SSSR Prokuraturasidan yuborilgan T. Gdlyan va N. Ivanov boshchiligidagi tergov guruhi qonun me’yorlarini qo‘pol ravishda buzib, tergov jarayonlarida ruhiy va jismoniy tazyiqlar qo‘lladi. Kampaniya davomida minglab rahbar xodimlar, kolxoz raislari, brigadirlar va oddiy mehnatkashlar nohaq qamoqqa olinib, «o‘zbeklar ishi» atamasi bilan butun bir xalq sha’niga dog‘ tushirishga urinildi. Keyinchalik, 1989–1991-yillarda O‘zbekiston rahbariyati tashabbusi bilan ushbu ishlar qayta ko‘rib chiqilib, nohaq jabrlangan minglab fuqarolar oqlandi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Afrikada mustamlakachilik tizimining yemirilishi (1960 — «Afrika yili») va mustaqillik davrining dastlabki muammolarini yoritib bering.</div>
+            <div class="t-a">Ikkinchi jahon urushidan keyin mustamlakachi Yevropa davlatlarining zaiflashishi va BMTning dekolonizatsiya tamoyillari Afrikada ozodlik harakatini kuchaytirdi. 1960-yil tarixga «Afrika yili» sifatida kirib, o‘sha yili qit’adagi 17 ta davlat (jumladan, Nigeriya, Kongo, Senegal, Kamerun va boshqalar) siyosiy mustaqillikka erishdi. Biroq mustamlakachilik davridan qolgan sun’iy chegaralar, iqtisodiy qoloqlik, qabilalararo nizolar va harbiy to‘ntarishlar ko‘plab Afrika davlatlari rivojini sekinlashtirdi. Janubiy Afrika Respublikasida esa irqiy ayirmachilik (aparteid) tuzumi faqat 1990-yillar boshida Nelson Mandela boshchiligidagi kurash natijasida tugatildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: 1985-yilda boshlangan «Qayta qurish» (Perestroyka) va «Oshkoralik» siyosati O‘zbekiston jamiyatiga qanday ta’sir ko‘rsatdi?</div>
+            <div class="t-a">1985-yilda M. Gorbachyov tomonidan e’lon qilingan «Qayta qurish» va «Oshkoralik» siyosati dastlab sotsializmni isloh qilishni ko‘zlagan bo‘lsa-da, amalda jamiyatda uzoq yillar yashirib kelingan muammolar — Orol fojiasi, paxta yakkahokimligi, tarixiy haqiqat va til masalalarini ochiq muhokama qilishga yo‘l ochdi. O‘zbekistonda ijtimoiy-siyosiy faollik kuchayib, milliy uyg‘onish jarayoni tezlashdi hamda mustaqillikka intilish g‘oyalari shakllandi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">15-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: 1989–1990-yillarda O‘zbekiston mustaqilligi sari qo‘yilgan hal qiluvchi siyosiy-huquqiy qadamlarni sanab bering.</div>
+            <div class="t-a">1989-yil iyunda respublika rahbarligiga Islom Karimov kelgach, O‘zbekistonning siyosiy va iqtisodiy mustaqilligini ta’minlashga qaratilgan muhim islohotlar boshlandi. 1989-yil 21-oktabrda O‘zbekiston SSR Oliy Kengashi «Davlat tili haqida»gi Qonunni qabul qilib, o‘zbek tiliga davlat tili maqomini berdi. 1990-yil 24-martda sobiq ittifoq respublikalari orasida birinchi bo‘lib O‘zbekistonda Prezidentlik lavozimi ta’sis etildi va Islom Karimov birinchi Prezident etib saylandi. 1990-yil 20-iyunda esa Oliy Kengash tomonidan «Mustaqillik deklaratsiyasi» qabul qilinib, O‘zbekistonning davlat suvereniteti huquqiy jihatdan e’lon qilindi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: SSSRning parchalanishi (1991) sabablari va uning jahon siyosiy xaritasiga ta’sirini tahlil qiling.</div>
+            <div class="t-a">1991-yilga kelib SSSR chuqur iqtisodiy inqiroz, iste’mol mollarining keskin taqchilligi, millatlararo mojarolar hamda markazning ittifoqdosh respublikalar suverenitetini cheklashga urinishlari sababli tanazzulga yuz tutdi. 1991-yil 19–21-avgustdagi GKChP davlat to‘ntarishiga urinishi muvaffaqiyatsiz yakunlangach, respublikalar birin-ketin mustaqilligini e’lon qildilar. 1991-yil 8-dekabrda Belovej kelishuvi, 21-dekabrda esa Olmaota deklaratsiyasi imzolanib, SSSR tugatilgani va Mustaqil Davlatlar Hamdo‘stligi (MDH) tuzilgani e’lon qilindi. Natijada sobiq ittifoq o‘rnida 15 ta mustaqil davlat paydo bo‘ldi va «Sovuq urush» rasman yakuniga yetdi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: 1990-yil 20-iyunda qabul qilingan «Mustaqillik deklaratsiyasi»ning tarixiy ahamiyati nimada?</div>
+            <div class="t-a">O‘zbekiston SSR Oliy Kengashining II sessiyasida qabul qilingan «Mustaqillik deklaratsiyasi» mamlakat tarixida ilk bor O‘zbekistonning ichki va tashqi siyosatda to‘liq suvereniteti hamda o‘z taqdirini o‘zi belgilash huquqini rasman e’lon qildi. Unda O‘zbekiston qonunlarining ittifoq qonunlaridan ustunligi va hududining daxlsizligi mustahkamlab qo‘yildi. Ushbu hujjat 1991-yil 31-avgustda davlat mustaqilligining e’lon qilinishiga bevosita huquqiy zamin yaratdi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">16-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: 1991-yil 31-avgustda O‘zbekiston davlat mustaqilligining e’lon qilinishi va umumxalq referendumi haqida gapirib bering.</div>
+            <div class="t-a">1991-yil 31-avgustda Toshkentda bo‘lib o‘tgan O‘zbekiston Oliy Kengashining navbatdan tashqari VI sessiyasida Prezident Islom Karimov O‘zbekiston Respublikasining davlat mustaqilligini e’lon qildi va 1-sentabr Mustaqillik kuni deb belgilandi. Shu kuniyoq «O‘zbekiston Respublikasining davlat mustaqilligi asoslari to‘g‘risida»gi Konstitutsiyaviy qonun qabul qilinib, yangi davlatning siyosiy, iqtisodiy va huquqiy asoslari belgilab berildi. 1991-yil 29-dekabrda o‘tkazilgan umumxalq referendumida saylovchilarning 98,2 foizi O‘zbekistonning davlat mustaqilligini yoqlab ovoz berdi hamda muqobillik asosidagi ilk umumxalq saylovida Islom Karimov O‘zbekiston Respublikasi Prezidenti etib saylandi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: 1989–1991-yillarda Sharqiy Yevropadagi demokratik inqiloblar va Germaniyaning birlashishini yoritib bering.</div>
+            <div class="t-a">1980-yillar oxirida SSSRning Sharqiy Yevropa ishlariga harbiy aralashuvdan voz kechishi (Sinyatra doktrinasi) mintaqada kommunistik tuzumlarning qulashiga olib keldi. 1989-yilda Polsha, Vengriya, Chexoslovakiya («Baxmal inqilobi»), Bolgariya va Ruminiyada demokratik o‘zgarishlar yuz berib, ko‘ppartiyaviylik va bozor iqtisodiyotiga o‘tish boshlandi. 1989-yil 9-noyabrda sovuq urush ramzi bo‘lgan Berlin devori quladi va GFR hamda GDR o‘rtasidagi to‘siq olib tashlandi. 1990-yil 3-oktabrda esa ikki nemis davlati rasman birlashib, yagona Germaniya Federativ Respublikasi tashkil topdi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: O‘zbekiston Respublikasi davlat ramzlari qachon qabul qilingan va ularning ma’naviy-huquqiy ahamiyati nimadan iborat?</div>
+            <div class="t-a">Mustaqil O‘zbekistonning davlat suverenitetini ifodalovchi asosiy ramzlar ketma-ket qabul qilingan: 1991-yil 18-noyabrda Davlat bayrog‘i, 1992-yil 2-iyulda Davlat gerbi va 1992-yil 10-dekabrda Davlat madhiyasi (matni Abdulla Oripov, musiqasi Mutal Burhonov) tasdiqlangan. Bu ramzlar xalqimizning qadimiy tarixi, tinchliksevarligi, bunyodkorlik ruhi va ezgu orzu-umidlarini o‘zida mujassam etib, fuqarolarda vatanparvarlik va milliy g‘urur tuyg‘ularini tarbiyalaydi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">17-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: O‘zbekiston Respublikasi Konstitutsiyasining qabul qilinishi (1992) va 2023-yildagi yangilanishining asosiy mazmunini tushuntiring.</div>
+            <div class="t-a">1992-yil 8-dekabrda Oliy Kengashning XI sessiyasida mustaqil O‘zbekistonning birinchi Konstitutsiyasi qabul qilinib, u inson huquqlari ustuvorligi, xalq hokimiyatchiligi va demokratik davlat asoslarini mustahkamladi. Mamlakat taraqqiyotining yangi bosqichi talablaridan kelib chiqib, 2023-yil 30-aprelda o‘tkazilgan umumxalq referendumida (90,21 foiz ovoz bilan) yangi tahrirdagi Konstitutsiya qabul qilindi. Yangilangan Konstitutsiyada O‘zbekiston «suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat» deb e’lon qilinib, inson huquq va erkinliklariga oid moddalar soni sezilarli darajada ko‘paytirildi (128 moddadan 155 moddaga yetdi). Shuningdek, sud-huquq kafolatlari («Miranda qoidasi», «Xabeas korpus» institutlari) kengaytirilib, parlamentning nazorat vakolatlari kuchaytirildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: 1990-yillardan boshlab Yevropa integratsiyasining chuqurlashuvi: Maastrixt shartnomasi va Yevropa Ittifoqining tuzilishi haqida ma’lumot bering.</div>
+            <div class="t-a">1992-yil 7-fevralda Niderlandiyaning Maastrixt shahrida 12 ta Yevropa davlati tomonidan imzolangan va 1993-yil 1-noyabrdan kuchga kirgan shartnoma Yevropa hamjamiyatini Yevropa Ittifoqi (YeI)ga aylantirdi. Maastrixt shartnomasi yagona fuqarolik, umumiy tashqi va xavfsizlik siyosati hamda iqtisodiy-valyuta ittifoqini yaratishni ko‘zda tutdi. 1999-yilda hisob-kitoblarda, 2002-yilda esa naqd muomalada yagona yevro valyutasi joriy qilindi. 2004–2013-yillarda Markaziy va Sharqiy Yevropa mamlakatlari qo‘shilishi bilan YeI a’zolari soni kengaydi, 2020-yilda esa Buyuk Britaniya ittifoq tarkibidan chiqdi («Brexit»).</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: O‘zbekiston Konstitutsiyasida hokimiyatlar bo‘linishi prinsipi qanday belgilangan?</div>
+            <div class="t-a">O‘zbekiston Respublikasi Konstitutsiyasining 11-moddasiga muvofiq, davlat hokimiyatining tizimi hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi prinsipiga asoslanadi. Qonun chiqaruvchi hokimiyatni ikki palatali Oliy Majlis (Qonunchilik palatasi va Senat), ijro etuvchi hokimiyatni Vazirlar Mahkamasi, sud hokimiyatini esa mustaqil sud tizimi amalga oshiradi. Bu prinsip hokimiyatning bir qo‘lda to‘planishiga yo‘l qo‘ymay, o‘zaro tiyib turish va muvozanat mexanizmini ta’minlaydi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">18-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Mustaqillik yillarida O‘zbekistonda bozor iqtisodiyotiga o‘tish va milliy valyuta — so‘mning joriy etilishi qanday kechdi?</div>
+            <div class="t-a">Mustaqillikning dastlabki yillarida O‘zbekiston ma’muriy-buyruqbozlik tizimidan ijtimoiy yo‘naltirilgan bozor iqtisodiyotiga bosqichma-bosqich o‘tish yo‘lini tanladi. Ko‘p ukladli iqtisodiyotni shakllantirish maqsadida davlat mulkini xususiylashtirish boshlandi, savdo, maishiy xizmat va uy-joylar fuqarolarga berildi, qishloq xo‘jaligida esa fermer xo‘jaliklari tizimi qaror topdi. Iqtisodiy mustaqillikni ta’minlash uchun 1993-yil noyabrda vaqtinchalik so‘m-kupon, 1994-yil 1-iyulda esa O‘zbekistonning to‘laqonli milliy valyutasi — so‘m muomalaga kiritildi. Milliy valyutaning joriy etilishi mustaqil moliya-kredit va pul siyosatini yuritish imkonini berdi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Xitoy Xalq Respublikasida Den Syaopin islohotlari va mamlakatning XXI asrda jahon iqtisodiy yetakchilaridan biriga aylanishini tahlil qiling.</div>
+            <div class="t-a">1978-yildan boshlab Xitoy rahbari Den Syaopin tashabbusi bilan «islohotlar va ochiqlik» siyosati boshlanib, qishloq xo‘jaligida oilaviy pudrat tizimi joriy etildi va dehqonlar bozorga mahsulot sotish huquqini oldilar. Shuningdek, dengizbo‘yi hududlarda Shenchjen kabi erkin iqtisodiy zonalar tashkil etilib, chet el sarmoyasi va ilg‘or texnologiyalar jalb qilindi hamda xususiy tadbirkorlikka keng yo‘l ochildi. Davlat nazorati va bozor mexanizmlarining uyg‘unlashuvi natijasida Xitoy bir necha o‘n yil ichida yuz millionlab aholini qashshoqlikdan chiqardi. XXI asrga kelib Xitoy «dunyo fabrikasi» va YIM hajmi bo‘yicha jahonning ikkinchi yirik iqtisodiyotiga aylandi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: «Bozor iqtisodiyoti» va «xususiylashtirish» atamalarini izohlab, ularning ahamiyatini tushuntiring.</div>
+            <div class="t-a">«Bozor iqtisodiyoti» — mulkchilik shakllarining xilma-xilligi, erkin narx shakllanishi, raqobat hamda talab va taklif qonunlari asosida ishlaydigan iqtisodiy tizimdir. «Xususiylashtirish» esa davlat mulkida bo‘lgan korxona, yer yoki obyektlarni xususiy shaxslar va jamoalar mulkiga aylantirish jarayoni bo‘lib, u samarali mulkdorlar sinfini shakllantiradi. Bu ikki jarayon ishlab chiqarish samaradorligini oshirish, tashabbuskorlikni rivojlantirish va aholi farovonligini yuksaltirishga xizmat qiladi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">19-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Mustaqillik davrida O‘zbekistonda sanoat va transport-kommunikatsiya tarmoqlarida amalga oshirilgan yirik loyihalar haqida so‘zlab bering.</div>
+            <div class="t-a">Mustaqillik yillarida O‘zbekiston o‘zining avtomobilsozlik, neft-kimyo va zamonaviy transport infratuzilmasini barpo etdi. 1996-yilda Asaka shahrida Markaziy Osiyoda ilk yengil avtomobillar ishlab chiqaruvchi zavod ishga tushirildi, Buxoro neftni qayta ishlash zavodi, Sho‘rtan va Ustyurt gaz-kimyo majmualari qurildi. Mamlakatning barcha hududlarini yagona transport tarmog‘iga bog‘lash maqsadida Qamchiq dovoni orqali zamonaviy avtomobil yo‘li hamda 2016-yilda Angren–Pop elektrlashtirilgan temiryo‘li (Qamchiq tunneli bilan), shuningdek Toshguzar–Boysun–Qumqo‘rg‘on va Navoiy–Uchquduq–Sultonuizdog–Nukus temiryo‘llari barpo etildi. 2011-yildan boshlab Toshkent–Samarqand, keyinchalik Buxoro va Qarshi yo‘nalishlarida yuqori tezlikdagi «Afrosiyob» poyezdlari qatnovi yo‘lga qo‘yildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Yaqin Sharq mojarosi (Isroil–Falastin masalasi)ning kelib chiqishi va hal etish yo‘lidagi asosiy urinishlarni yoritib bering.</div>
+            <div class="t-a">1947-yilda BMT Bosh Assambleyasi Falastin hududida yahudiy va arab davlatlarini tuzish haqida rezolyutsiya qabul qildi va 1948-yil 14-mayda Isroil davlati e’lon qilinishi bilan arab-isroil urushlari boshlandi. 1948–1949, 1956, 1967 («Olti kunlik urush») va 1973-yillardagi harbiy to‘qnashuvlar mintaqadagi keskinlikni yanada kuchaytirdi va millionlab falastinliklar qochqinga aylandi. Tinchlikka erishish yo‘lida 1978-yilgi Kemp-Devid bitimi (Isroil–Misr) va 1993-yilgi Oslo kelishuvlari (Falastin milliy ma’muriyati tuzilishi) muhim qadam bo‘ldi. Biroq chegaralar, Quddus maqomi, qochqinlar va xavfsizlik masalalari to‘liq hal etilmagani sababli mojaro hozirgi kunga qadar davom etmoqda.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: Mustaqil O‘zbekistonda g‘alla va yonilg‘i-energetika mustaqilligiga erishish uchun qanday chora-tadbirlar ko‘rildi?</div>
+            <div class="t-a">1991-yilda O‘zbekiston oziq-ovqat donining va neft mahsulotlarining katta qismini chetdan keltirar edi. Bu qaramlikdan chiqish uchun paxta ekin maydonlari qisqartirilib, boshoqli don ekinlari maydoni kengaytirildi va natijada mamlakat don mustaqilligiga erishdi. Energetika sohasida esa Ko‘kdumaloq va Sho‘rtan konlari o‘zlashtirilib, Buxoro va Farg‘ona neftni qayta ishlash zavodlari quvvati oshirildi hamda yonilg‘i importidan ichki ishlab chiqarishga o‘tildi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">20-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: O‘zbekiston Respublikasining BMT va boshqa nufuzli xalqaro tashkilotlardagi faoliyati haqida ma’lumot bering.</div>
+            <div class="t-a">1992-yil 2-martda O‘zbekiston Respublikasi BMTga teng huquqli a’zo sifatida qabul qilinib, dunyo hamjamiyatining to‘laqonli subyektiga aylandi. O‘zbekiston BMT minbaridan Markaziy Osiyoni yadro qurolidan xoli hududga aylantirish (2006-yilda Semipalatinsk shartnomasi imzolandi), Orolbo‘yi muammosini hal etish, Afg‘onistonda tinchlik o‘rnatish hamda yoshlar huquqlari va ma’rifatga oid muhim tashabbuslarni ilgari surdi. Shuningdek, respublikamiz MDH, Islom hamkorlik tashkiloti, Shanxay hamkorlik tashkiloti (ShHT), YXHT va 2019-yildan boshlab Turkiy davlatlar tashkilotida faol ishtirok etib kelmoqda. O‘zbekiston bu tashkilotlar doirasida mintaqaviy xavfsizlik, savdo-iqtisodiy va madaniy-gumanitar hamkorlikni rivojlantirishga hissa qo‘shmoqda.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: XX asr oxiri – XXI asr boshlarida fan-texnika inqilobi va raqamli texnologiyalarning jamiyatga ta’sirini tahlil qiling.</div>
+            <div class="t-a">XX asrning ikkinchi yarmidan boshlangan ilmiy-texnika inqilobi 1990-yillardan e’tiboran internet, shaxsiy kompyuterlar va mobil aloqa vositalarining ommalashuvi bilan axborot jamiyatini shakllantirdi. XXI asr boshlarida sun’iy intellekt, katta ma’lumotlar (Big Data), biotexnologiya, robototexnika va muqobil energetika sohalarida keskin sakrash yuz berdi. Bu o‘zgarishlar ishlab chiqarish unumdorligini oshirdi, masofaviy ta’lim va xizmatlarni rivojlantirdi hamda insonlar o‘rtasidagi axborot almashinuvini bir necha soniyaga qisqartirdi. Shu bilan birga, kiberxavfsizlik, shaxsiy ma’lumotlar himoyasi va mehnat bozoridagi kasblarning o‘zgarishi kabi yangi muammolar ham paydo bo‘ldi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: Shanxay hamkorlik tashkiloti (ShHT) qachon tuzilgan, uning asosiy maqsadlari va O‘zbekistonning undagi o‘rni nimadan iborat?</div>
+            <div class="t-a">Shanxay hamkorlik tashkiloti (ShHT) 2001-yil 15-iyunda Shanxay shahrida O‘zbekiston, Qozog‘iston, Xitoy, Qirg‘iziston, Rossiya va Tojikiston rahbarlari tomonidan ta’sis etilgan (keyinchalik Hindiston, Pokiston, Eron va Belarus ham qo‘shilgan). Tashkilotning asosiy maqsadlari mintaqaviy tinchlik, barqarorlik va xavfsizlikni mustahkamlash, terrorizm, separatizm va ekstremizmga qarshi kurashish hamda iqtisodiy-madaniy hamkorlikni kengaytirishdir. O‘zbekiston ShHTning ta’sischi a’zosi sifatida tashkilotda faol rol o‘ynaydi va Toshkent shahrida ShHTning Mintaqaviy aksilterror tuzilmasi (MATT) Ijroiya qo‘mitasi faoliyat ko‘rsatmoqda.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">21-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Mustaqillik yillarida O‘zbekistonda ma’naviy merosni tiklash va buyuk allomalar xotirasini abadiylashtirish bo‘yicha qanday ishlar qilindi?</div>
+            <div class="t-a">Mustaqillikdan so‘ng xalqimizning boy tarixiy va ma’naviy merosini tiklash davlat siyosati darajasiga ko‘tarildi. Amir Temur, Alisher Navoiy, Mirzo Ulug‘bek, Ahmad al-Farg‘oniy, Imom al-Buxoriy, Imom al-Moturidiy, Bahouddin Naqshband, Jaloliddin Manguberdi kabi buyuk ajdodlarimizning yubileylari xalqaro miqyosda nishonlanib, majmualari obod etildi va asarlari chop etildi. Navro‘z va Ro‘za hamda Qurbon hayitlari milliy-diniy bayramlar sifatida tiklandi. Samarqand, Buxoro, Xiva va Shahrisabz shaharlarining tarixiy markazlari hamda «Shashmaqom» kabi nomoddiy madaniy meros namunalari YUNESKOning Jahon merosi ro‘yxatiga kiritildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: XX asr ikkinchi yarmi – XXI asr boshlarida Lotin Amerikasi davlatlarining ijtimoiy-siyosiy va iqtisodiy taraqqiyoti haqida gapirib bering.</div>
+            <div class="t-a">XX asrning 1950–1970-yillarida Lotin Amerikasining ko‘plab davlatlarida (Argentina, Braziliya, Chili va boshqalar) harbiy diktaturalar hukmronlik qilgan bo‘lsa, 1980–1990-yillarda demokratik boshqaruvga o‘tish jarayoni yuz berdi. Mintaqada iqtisodiy barqarorlikni ta’minlash uchun bozor islohotlari o‘tkazildi hamda MERKOSUR kabi mintaqaviy savdo birlashmalari tuzildi. Braziliya va Meksika yirik sanoat va agrar davlatlar sifatida jahon iqtisodiyotida muhim o‘rin egalladi. Shunga qaramay, ijtimoiy tengsizlik, inflyatsiya va siyosiy beqarorlik ayrim mamlakatlarda hamon dolzarb muammo bo‘lib qolmoqda.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: «Milliy o‘zlikni anglash» va «ma’naviy meros» tushunchalarining mustaqil davlat barpo etishdagi ahamiyatini tushuntiring.</div>
+            <div class="t-a">Milliy o‘zlikni anglash — xalqning o‘z tarixi, tili, madaniyati, qadriyatlari va dunyodagi o‘rnini chuqur his etishi hamda umumiy maqsad yo‘lida birlashishidir. Ma’naviy meros esa ajdodlar tomonidan yaratilgan ilmiy, adabiy, axloqiy va me’moriy boyliklar majmuidir. O‘z tarixi va ma’naviy ildizlariga tayangan jamiyat tashqi mafkuraviy tahdidlarga chidamli bo‘ladi va mustaqil davlatchilikni mustahkamlash uchun kuchli ma’naviy tayanchga ega bo‘ladi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">22-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Mustaqillik yillarida va Yangi O‘zbekiston davrida ta’lim tizimida amalga oshirilgan islohotlarni yoritib bering.</div>
+            <div class="t-a">1997-yilda qabul qilingan «Ta’lim to‘g‘risida»gi Qonun va Kadrlar tayyorlash milliy dasturi mustaqil ta’lim tizimini shakllantirishning dastlabki bosqichi bo‘ldi. 2017-yildan keyin ta’lim sohasida tub burilish yuz berib, 11 yillik umumiy o‘rta ta’lim qayta tiklandi, 2020-yilda yangi tahrirdagi «Ta’lim to‘g‘risida»gi Qonun qabul qilindi. Iqtidorli yoshlar uchun Prezident maktablari, ijod va ixtisoslashtirilgan maktablar tashkil etildi, maktabgacha ta’lim qamrovi keskin oshirildi. Oliy ta’limda esa davlat va nodavlat oliygohlar hamda xorijiy universitetlar filiallari soni ko‘payib, yoshlarning oliy ta’limga qamrov darajasi bir necha barobar oshdi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: XXI asr boshlarida global xavfsizlikka tahdid solayotgan omillar va xalqaro terrorizmga qarshi kurash haqida so‘zlab bering.</div>
+            <div class="t-a">XXI asr boshlarida xalqaro xavfsizlikka an’anaviy davlatlararo nizolardan tashqari xalqaro terrorizm, diniy ekstremizm, narkotrafik, noqonuniy qurol savdosi va kiberjinoyatchilik kabi transmilliy tahdidlar jiddiy xavf sola boshladi. 2001-yil 11-sentabrda AQShda sodir etilgan yirik terrorchilik xurujlari jahon hamjamiyatini terrorizmga qarshi keng ko‘lamli xalqaro koalitsiya tuzishga undadi. BMT Xavfsizlik Kengashi terrorizmni moliyalashtirishni to‘xtatish va davlatlararo razvedka-huquqiy hamkorlikni kuchaytirishga qaratilgan rezolyutsiyalar qabul qildi. Xavfsizlikni ta’minlash uchun kuch ishlatish bilan birga qashshoqlik, ishsizlik va jaholatga qarshi ma’rifiy kurash olib borish muhimligi e’tirof etilmoqda.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: «Globallashuv» atamasini izohlang va uning ijobiy hamda salbiy jihatlarini tahlil qiling.</div>
+            <div class="t-a">Globallashuv — dunyo davlatlari va xalqlarining iqtisodiy, siyosiy, axborot va madaniy jihatdan o‘zaro bog‘liqligining keskin kuchayish jarayonidir. Uning ijobiy jihatlari savdo-investitsiya almashinuvining tezlashishi, ilg‘or texnologiya va bilimlarning keng tarqalishi hamda xalqaro hamkorlik imkoniyatlarining ortishidir. Salbiy jihatlariga esa iqtisodiy tengsizlikning chuqurlashishi, global moliyaviy inqirozlarning tez tarqalishi, milliy madaniyat va tillarga nisbatan «ommaviy madaniyat» bosimining kuchayishi kiradi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">23-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: 2017–2021-yillarga mo‘ljallangan Harakatlar strategiyasining asosiy yo‘nalishlari va tarixiy natijalarini bayon eting.</div>
+            <div class="t-a">2017-yil 7-fevralda O‘zbekiston Respublikasi Prezidenti Shavkat Mirziyoyev farmoni bilan «2017–2021-yillarda O‘zbekiston Respublikasini rivojlantirishning beshta ustuvor yo‘nalishi bo‘yicha Harakatlar strategiyasi» tasdiqlandi. U davlat va jamiyat qurilishini takomillashtirish, qonun ustuvorligi, iqtisodiyotni liberallashtirish, ijtimoiy sohani rivojlantirish hamda xavfsizlik va konstruktiv tashqi siyosat yuritishni qamrab oldi. Strategiya doirasida Prezidentning Xalq qabulxonalari ochildi, 2017-yil sentabrdan valyuta bozori liberallashtirildi, naqd pul va konvertatsiya muammolari hal etildi hamda ko‘plab davlatlar uchun vizasiz rejim joriy qilindi. Tashqi siyosatda esa qo‘shni Markaziy Osiyo mamlakatlari bilan munosabatlar tubdan yaxshilanib, chegara va savdo to‘siqlari olib tashlandi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: XXI asr boshlarida xalqaro munosabatlarda ko‘p qutblilik tamoyilining kuchayishi va yangi iqtisodiy markazlar haqida gapirib bering.</div>
+            <div class="t-a">«Sovuq urush» tugagach, 1990-yillarda AQSh dunyodagi yagona superdavlat sifatida ko‘rilgan bo‘lsa, XXI asrga kelib jahon siyosati va iqtisodiyotida ko‘p qutblilik tendensiyasi kuchaydi. Xitoy, Yevropa Ittifoqi, Hindiston, Yaponiya, Braziliya va mintaqaviy qudratli davlatlar global qarorlar qabul qilishda tobora muhim rol o‘ynay boshladi. G20 («Katta yigirmatalik») va BRIKS kabi formatlar rivojlanayotgan yirik iqtisodiyotlarning jahon boshqaruvidagi ta’sirini oshirdi. Natijada xalqaro munosabatlar tizimi bir markazli tizimdan murakkab ko‘p qutbli muvozanat modeliga o‘tmoqda.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: 2017-yilda valyuta bozorining liberallashtirilishi va chegara punktlarining ochilishi O‘zbekiston hayotiga qanday ta’sir ko‘rsatdi?</div>
+            <div class="t-a">2017-yil sentabrdan boshlab milliy valyutaning bozor kursi bo‘yicha erkin konvertatsiyasi joriy etilishi «qora bozor»ga barham berib, xorijiy investorlar va mahalliy tadbirkorlar uchun teng sharoit yaratdi. Shu bilan birga, qo‘shni Qozog‘iston, Qirg‘iziston, Tojikiston va Turkmaniston bilan o‘nlab chegara o‘tkazish punktlarining ochilishi qarindosh-urug‘chilik aloqalarini tikladi hamda mintaqaviy savdo va turizm hajmini keskin oshirdi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">24-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Yangi O‘zbekistonning taraqqiyot strategiyasi (2022–2026) va «O‘zbekiston — 2030» strategiyasining bosh maqsadlarini tushuntiring.</div>
+            <div class="t-a">Harakatlar strategiyasining mantiqiy davomi sifatida 2022-yil 28-yanvarda «2022–2026-yillarga mo‘ljallangan Yangi O‘zbekistonning taraqqiyot strategiyasi» qabul qilinib, unda «Inson qadri uchun» tamoyili asosida 7 ta ustuvor yo‘nalish va 100 ta maqsad belgilandi. 2023-yil 11-sentabrda esa uzoq muddatli «O‘zbekiston — 2030» strategiyasi tasdiqlandi. Ushbu strategiyalarning bosh maqsadi erkin fuqarolik jamiyatini rivojlantirish, barqaror iqtisodiy o‘sish orqali daromadi o‘rtachadan yuqori bo‘lgan davlatlar qatoriga kirish, ta’lim va tibbiyot sifatini xalqaro standartlarga yetkazishdir. Shuningdek, suv resurslarini tejash, «yashil» energetikani rivojlantirish va adolatli huquqiy davlat qurish asosiy vazifalar sifatida belgilangan.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: Zamonaviy dunyoning global ekologik muammolari va BMTning Barqaror rivojlanish maqsadlari haqida ma’lumot bering.</div>
+            <div class="t-a">XXI asrda global iqlim isishi, muzliklarning erishi, atmosfera va okeanlarning ifloslanishi, cho‘llanish hamda bioxilma-xillikning kamayishi insoniyat kelajagiga jiddiy xavf tug‘dirmoqda. Ushbu muammolarga qarshi kurashish uchun 2015-yilda BMT tomonidan 2030-yilgacha mo‘ljallangan 17 ta Barqaror rivojlanish maqsadi (BRM) hamda Parij iqlim kelishuvi qabul qilindi. Parij kelishuviga ko‘ra, davlatlar issiqxona gazlari chiqindilarini kamaytirish va global harorat o‘sishini cheklash majburiyatini oldilar. Shu doirada dunyo bo‘ylab quyosh, shamol va vodorod kabi qayta tiklanuvchi «yashil» energetika manbalariga o‘tish jarayoni jadallashmoqda.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: BMT Bosh Assambleyasining 2021-yil 18-maydagi Orolbo‘yi mintaqasi bo‘yicha maxsus rezolyutsiyasining ahamiyati nimada?</div>
+            <div class="t-a">O‘zbekiston Prezidenti Shavkat Mirziyoyevning BMT Bosh Assambleyasining 75-sessiyasida ilgari surgan tashabbusi asosida 2021-yil 18-mayda «Orolbo‘yi mintaqasini ekologik innovatsiyalar va texnologiyalar hududi deb e’lon qilish to‘g‘risida»gi maxsus rezolyutsiya bir ovozdan qabul qilindi. Ushbu hujjat Orol muammosiga xalqaro hamjamiyat e’tiborini qaratib, mintaqada ekologik toza texnologiyalarni joriy etish, «yashil» qoplamalar barpo qilish va donor mamlakatlar sarmoyasini jalb etishga keng yo‘l ochdi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">25-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Yangi O‘zbekiston tashqi siyosatida Markaziy Osiyo mintaqasining ustuvor o‘rni va erishilgan natijalarni yoritib bering.</div>
+            <div class="t-a">2017-yildan boshlab O‘zbekiston tashqi siyosatining bosh ustuvor yo‘nalishi sifatida Markaziy Osiyo davlatlari bilan yaxshi qo‘shnichilik, o‘zaro ishonch va strategik sheriklik munosabatlarini mustahkamlash belgilandi. Qozog‘iston, Qirg‘iziston va Tojikiston bilan uzoq yillar davomida hal etilmay kelgan davlat chegaralarini delimitatsiya va demarkatsiya qilish masalalari konstruktiv muloqot orqali muvaffaqiyatli hal etildi. Shavkat Mirziyoyev tashabbusi bilan yo‘lga qo‘yilgan Markaziy Osiyo davlatlari rahbarlarining Maslahat uchrashuvlari (2018-yildan boshlab) mintaqaviy hamkorlikning muhim mexanizmiga aylandi. Natijada qo‘shni davlatlar bilan tovar ayirboshlash, transport-logistika, suv-energetika va madaniy aloqalar yangi bosqichga ko‘tarildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: 1990-yillardan keyingi davrda Sharqiy Yevropa va Yevroatlantika makonidagi geosiyosiy o‘zgarishlarni tahlil qiling.</div>
+            <div class="t-a">SSSR va Varshava shartnomasi tashkiloti (1991-yil iyulda) tarqatilgandan so‘ng Sharqiy Yevropa va Boltiqbo‘yi davlatlari g‘arbga integratsiyalashuv yo‘lini tanladilar. 1999-yilda Polsha, Chexiya va Vengriya, 2004-yilda esa Boltiqbo‘yi hamda yana bir qator Sharqiy Yevropa mamlakatlari NATO va Yevropa Ittifoqiga a’zo bo‘ldilar. Bu kengayish Yevropada yagona iqtisodiy va huquqiy hududni kengaytirgan bo‘lsa-da, keyinchalik Rossiya va G‘arb davlatlari o‘rtasidagi xavfsizlik masalalarida jiddiy ziddiyatlarni keltirib chiqardi. Sobiq Yugoslaviya hududida esa 1990-yillarda etnik-hududiy urushlar yuz berib, uning o‘rnida bir nechta mustaqil davlatlar vujudga keldi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: Markaziy Osiyo davlatlari o‘rtasidagi yaxshi qo‘shnichilik mintaqaviy barqarorlik va taraqqiyot uchun nima uchun muhim?</div>
+            <div class="t-a">Markaziy Osiyo davlatlari umumiy tarix, madaniyat, yagona suv havzalari (Amudaryo va Sirdaryo) hamda o‘zaro bog‘langan transport yo‘llariga ega bo‘lib, mintaqadagi muammolarni faqat birgalikda hal etish mumkin. Yaxshi qo‘shnichilik chegara nizolarining oldini oladi, dengizga chiqish imkoni bo‘lmagan mintaqada tranzit va savdo xarajatlarini kamaytiradi hamda tashqi xavf-xatarlarga qarshi umumiy barqarorlik muhitini yaratadi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">26-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Yangi O‘zbekistonda inson huquqlari, gender tengligi va ijtimoiy himoya sohasida olib borilayotgan islohotlarni bayon qiling.</div>
+            <div class="t-a">So‘nggi yillarda O‘zbekistonda inson huquqlarini ta’minlash bo‘yicha tub o‘zgarishlar amalga oshirilib, paxtachilikda va boshqa sohalarda bolalar mehnati hamda majburiy mehnatga to‘liq barham berildi (bu 2022-yilda xalqaro «Cotton Campaign» koalitsiyasi tomonidan tan olindi). Gender tengligini ta’minlash to‘g‘risidagi qonun qabul qilinib, xotin-qizlarning davlat boshqaruvi, parlament va tadbirkorlikdagi ishtiroki sezilarli darajada oshdi. Aholining ehtiyojmand qatlamlarini manzilli qo‘llab-quvvatlash maqsadida «Temir daftar», «Ayollar daftari» va «Yoshlar daftari» tizimlari joriy etilib, kambag‘allikni qisqartirish bo‘yicha davlat siyosati yo‘lga qo‘yildi. 2023-yilda esa Ijtimoiy himoya milliy agentligi tashkil etilib, yordam ko‘rsatish tizimi yanada takomillashtirildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: XX asrning ikkinchi yarmi – XXI asrda xalqaro inson huquqlari tizimining shakllanishi va asosiy hujjatlari haqida so‘zlab bering.</div>
+            <div class="t-a">Ikkinchi jahon urushidagi dahshatli jinoyatlardan so‘ng xalqaro hamjamiyat inson huquqlarini umumjahon darajasida himoya qilish zarurligini anglab yetdi. 1948-yil 10-dekabrda BMT Bosh Assambleyasi tomonidan «Inson huquqlari umumjahon deklaratsiyasi» qabul qilinib, unda barcha insonlarning tengligi, yashash, erkinlik va sha’n huquqlari e’tirof etildi. Keyinchalik 1966-yilda Fuqarolik va siyosiy huquqlar hamda Iqtisodiy, ijtimoiy va madaniy huquqlar to‘g‘risidagi xalqaro paktlar, 1989-yilda esa «Bola huquqlari to‘g‘risida»gi konvensiya qabul qilindi. Bugungi kunda ushbu xalqaro huquq me’yorlari ko‘pchilik davlatlar konstitutsiyalari va milliy qonunchiligining asosini tashkil etadi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: 2023-yilgi O‘zbekiston Konstitutsiyasida mustahkamlangan «Ijtimoiy davlat» tamoyili nimani anglatadi?</div>
+            <div class="t-a">«Ijtimoiy davlat» — har bir inson uchun munosib turmush sharoitini yaratish, ijtimoiy tengsizlikni kamaytirish va aholining ehtiyojmand qatlamlariga yordam ko‘rsatish majburiyatini o‘z zimmasiga olgan davlatdir. Yangilangan Konstitutsiyaga ko‘ra, davlat fuqarolarning bandligini ta’minlash, bepul umumiy o‘rta ta’lim, tibbiy yordamning kafolatlangan hajmi, pensiya va ijtimoiy nafaqalarning yashash minimumidan kam bo‘lmasligini kafolatlaydi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">27-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: O‘zbekistonda millatlararo totuvlik va diniy bag‘rikenglik siyosati qanday amalga oshirilmoqda?</div>
+            <div class="t-a">O‘zbekiston ko‘p millatli va ko‘p konfessiyali davlat bo‘lib, bugungi kunda mamlakatda 130 dan ortiq millat va elat vakillari ahil-inoq yashab kelmoqda. Konstitutsiya va qonunlarimiz barcha fuqarolarga millati, tili va dinidan qat’i nazar teng huquq va erkinliklarni kafolatlaydi; maktablarda ta’lim 7 tilda olib boriladi hamda 150 dan ziyod milliy madaniy markazlar faoliyat yuritadi. Diniy sohada vijdon erkinligi ta’minlanib, Islom sivilizatsiyasi markazi, Imom Buxoriy, Imom Termiziy va Imom Moturidiy xalqaro ilmiy-tadqiqot markazlari tashkil etildi. 16-noyabr — Xalqaro bag‘rikenglik kuni mamlakatimizda keng nishonlanib, tinchlik va hamjihatlik muhiti mustahkamlanmoqda.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: XX asrning ikkinchi yarmida Koreya yarimoroli va Vyetnam masalalari qanday rivojlanganini tushuntiring.</div>
+            <div class="t-a">Ikkinchi jahon urushidan keyin Yaponiyadan ozod bo‘lgan Koreya yarimoroli 38-parallel bo‘ylab ikki davlatga — Shimoliy (KXDR) va Janubiy Koreyaga (Koreya Respublikasi) bo‘linib qoldi. 1950–1953-yillardagi Koreya urushi «Sovuq urush»ning ilk yirik qurolli to‘qnashuvi bo‘lib, sulh bilan yakunlandi, biroq yarimorol hozirgacha bo‘lingan holda qolmoqda. Vyetnamda ham 1954-yilda mamlakat shimol va janubga bo‘lingach, 1965–1975-yillarda AQShning faol harbiy aralashuvi bilan kechgan qonli Vyetnam urushi bo‘lib o‘tdi. Urush AQSh qo‘shinlarining olib chiqilishi va 1976-yilda yagona Vyetnam Sotsialistik Respublikasining tashkil topishi bilan yakunlandi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: BMTning 2018-yil 12-dekabrdagi «Ma’rifat va diniy bag‘rikenglik» rezolyutsiyasi qaysi davlat tashabbusi bilan qabul qilingan va uning mazmuni nimadan iborat?</div>
+            <div class="t-a">«Ma’rifat va diniy bag‘rikenglik» maxsus rezolyutsiyasi O‘zbekiston Prezidenti Shavkat Mirziyoyevning 2017-yil sentabrda BMT Bosh Assambleyasining 72-sessiyasida ilgari surgan tashabbusi asosida 2018-yil 12-dekabrda barcha a’zo davlatlar tomonidan yakdillik bilan qabul qilingan. Hujjatning bosh maqsadi ta’lim va ma’rifatdan hamma uchun teng foydalanish imkoniyatini yaratish, jaholatga qarshi ma’rifat bilan kurashish hamda dunyo miqyosida dinlararo va madaniyatlararo hurmat, tinchlik va bag‘rikenglikni qaror toptirishdir.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">28-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: O‘zbekistonda iqtisodiyotni modernizatsiya qilish, erkin iqtisodiy zonalar va raqamli iqtisodiyot rivojini yoritib bering.</div>
+            <div class="t-a">Mustaqillik va ayniqsa Yangi O‘zbekiston davrida iqtisodiyotni xomashyo yo‘nalishidan yuqori qo‘shilgan qiymatli sanoat ishlab chiqarishiga o‘tkazish bo‘yicha izchil islohotlar olib borildi. Mamlakatda «Navoiy», «Angren», «Jizzax», «Urgut» kabi o‘nlab erkin iqtisodiy zonalar (EIZ) tashkil etilib, xorijiy va mahalliy investorlarga soliq hamda bojxona imtiyozlari berildi. Shuningdek, «Raqamli O‘zbekiston — 2030» strategiyasi doirasida elektron hukumat, davlat xizmatlari markazlari, «Yagona interaktiv davlat xizmatlari portali» (my.gov.uz) va IT Parklar tarmog‘i rivojlantirildi. IT-eksport hajmi va dasturiy mahsulotlar ishlab chiqarish so‘nggi yillarda jadal sur’atlarda o‘smoqda.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: 1990–2020-yillarda Rossiya Federatsiyasi va MDH mamlakatlarining ijtimoiy-iqtisodiy taraqqiyoti haqida ma’lumot bering.</div>
+            <div class="t-a">SSSR parchalangach, Rossiya Federatsiyasi va MDH davlatlari rejali iqtisodiyotdan bozor iqtisodiyotiga o‘tishning murakkab davrini boshdan kechirdilar. 1990-yillarda Rossiyada «shok terapiyasi» usulidagi xususiylashtirish va iqtisodiy islohotlar dastlab ishlab chiqarishning pasayishi va inflyatsiyaga sabab bo‘ldi, biroq 2000-yillarda energiya resurslari eksporti va moliyaviy barqarorlashuv hisobiga iqtisodiyot tiklandi. MDH doirasida a’zo davlatlar o‘rtasida erkin savdo, mehnat migratsiyasi, transport va gumanitar sohalarda ko‘p tomonlama hamkorlik mexanizmlari shakllandi. Shu bilan birga, har bir mustaqil davlat o‘z milliy manfaatlaridan kelib chiqib, alohida rivojlanish modelini tanladi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: «Raqamli iqtisodiyot» va «Erkin iqtisodiy zona» (EIZ) atamalarining mazmunini izohlang.</div>
+            <div class="t-a">«Raqamli iqtisodiyot» — raqamli axborot-kommunikatsiya texnologiyalari, elektron tijorat, sun’iy intellekt va avtomatlashtirilgan ma’lumotlar almashinuvi asosida tovar ishlab chiqarish va xizmat ko‘rsatish tizimidir. «Erkin iqtisodiy zona» (EIZ) esa xorijiy investitsiyalar, zamonaviy texnologiyalar va eksportbop ishlab chiqarishni jalb etish maqsadida maxsus soliq, bojxona va huquqiy imtiyozlar joriy etilgan alohida hududdir. Har ikkala mexanizm mamlakatning raqobatbardoshligini va iqtisodiy o‘sish sur’atlarini oshirishga xizmat qiladi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">29-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: Mustaqillik yillarida O‘zbekiston madaniyati, sporti va turizmining rivojlanishini misollar bilan yoritib bering.</div>
+            <div class="t-a">Mustaqillik yillarida O‘zbekiston madaniyati, san’ati, sporti va turizmi xalqaro miqyosda keng tanildi. Samarqandda o‘tkaziladigan «Sharq taronalari» xalqaro musiqa festivali, Shahrisabzdagi «Maqom san’ati» forumi hamda 2022-yilda Samarqandda bo‘lib o‘tgan ShHT sammiti va «Ipak yo‘li» turizm markazining ochilishi mamlakatimiz nufuzini oshirdi. Sport sohasida o‘zbek sportchilari Olimpiya o‘yinlari va jahon chempionatlarida ulkan g‘alabalarga erishmoqda; xususan, 2024-yilgi Parij yozgi Olimpiya o‘yinlarida O‘zbekiston delegatsiyasi 8 ta oltin, 2 ta kumush va 3 ta bronza medali bilan umumjamoa hisobida 13-o‘rinni egallab, tarixiy rekord o‘rnatdi. Turizm infratuzilmasining rivojlanishi va viza tartibining soddalashtirilishi natijasida mamlakatimizga kelayotgan xorijiy sayyohlar soni yildan-yilga ortib bormoqda.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: XX–XXI asrlarda jahon madaniyati, adabiyoti va me’morchiligining asosiy yo‘nalishlari haqida so‘zlab bering.</div>
+            <div class="t-a">XX asr jahon madaniyatida texnika taraqqiyoti va ijtimoiy silsilalar ta’sirida modernizm, kubizm, syurrealizm va abstraksionizm kabi yangi badiiy oqimlar vujudga keldi (P. Pikasso, S. Dali). Adabiyotda E. Xeminguey, G. Garsia Markes, Ch. Aytmatov kabi yozuvchilar inson ruhiyati va davr fojealarini teran aks ettirdilar; kinematografiya va televideniye ommaviy madaniyatning yetakchi tarmog‘iga aylandi. Me’morchilikda konstruktivizm va funksionalizm o‘rnini XXI asr boshlarida «hay-tek» (high-tech) va ekologik («yashil») me’morchilik egalladi. Ayni paytda YUNESKO tashkiloti butun dunyodagi moddiy va nomoddiy madaniy meros yodgorliklarini saqlab qolishda markaziy rol o‘ynamoqda.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: Madaniy meros obidalarini asrab-avaylash va turizmni rivojlantirish O‘zbekistonga qanday foyda keltirmoqda?</div>
+            <div class="t-a">Samarqand, Buxoro, Xiva va boshqa qadimiy shaharlardagi me’moriy obidalarni restavratsiya qilish va asrash milliy tarixiy xotirani kelajak avlodga yetkazish bilan birga, mamlakatning xalqaro imijini mustahkamlaydi. Turizmning rivojlanishi esa yangi ish o‘rinlari yaratadi, hunarmandchilik, mehmonxona va transport xizmatlarini rivojlantiradi hamda mamlakat iqtisodiyotiga katta valyuta tushumini ta’minlaydi.</div>
+          </div>
+      </div>
+      <div class="ticket-card">
+        <div class="ticket-head">30-BILET</div>
+        
+          <div class="t-item">
+            <div class="t-q">1-savol: O‘zbekiston Respublikasi Qurolli Kuchlarining tashkil topishi (1992) va mudofaa salohiyatining mustahkamlanishini tushuntiring.</div>
+            <div class="t-a">1992-yil 14-yanvarda O‘zbekiston Respublikasi Oliy Kengashining qarori bilan mamlakat hududida joylashgan barcha harbiy qism va muassasalar O‘zbekiston yurisdiksiyasiga olindi va shu sana «Vatan himoyachilari kuni» sifatida nishonlanadi. Mustaqillik yillarida ixcham, tezkor va zamonaviy qurol-yarog‘lar bilan ta’minlangan professional milliy armiya shakllantirildi, Qurolli Kuchlar akademiyasi va harbiy ta’lim tizimi yo‘lga qo‘yildi. 2018-yilda qabul qilingan yangi Mudofaa doktrinasi O‘zbekiston harbiy siyosatining mudofaa xarakteriga ega ekanligini va harbiy-siyosiy bloklarga qo‘shilmaslik tamoyilini belgilab berdi. So‘nggi yillarda harbiy xizmatchilarning jangovar tayyorgarligi, mudofaa sanoati va ijtimoiy himoyasi sezilarli darajada kuchaytirildi.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">2-savol: XXI asrning 20-yillarida jahon iqtisodiyoti va xalqaro munosabatlardagi asosiy jarayonlarni tahlil qiling.</div>
+            <div class="t-a">XXI asrning 20-yillari 2020-yilda boshlangan COVID-19 pandemiyasi va uning global iqtisodiyot, sog‘liqni saqlash hamda ta’lim tizimiga ko‘rsatgan chuqur ta’siri bilan boshlandi. Pandemiyadan keyingi tiklanish davrida ta’minot zanjirlarini diversifikatsiya qilish, sun’iy intellektni barcha sohalarga joriy etish va «yashil» energiyaga o‘tish jahon taraqqiyotining asosiy yo‘nalishlariga aylandi. Shu bilan birga, dunyoning turli mintaqalarida geosiyosiy keskinlik va qurolli mojarolarning kuchayishi xalqaro huquq me’yorlariga qat’iy amal qilish zarurligini ko‘rsatmoqda. Bunday sharoitda ko‘p tomonlama diplomatiya, oziq-ovqat va energetika xavfsizligini ta’minlash hamda tinchliksevar muloqot hal qiluvchi ahamiyat kasb etmoqda.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-q">3-savol: Yangi O‘zbekiston tashqi siyosatining bosh tamoyillarini sanab, ularning mazmunini izohlab bering.</div>
+            <div class="t-a">O‘zbekiston Konstitutsiyasi va Tashqi siyosiy faoliyat konsepsiyasiga ko‘ra, davlatimizning tashqi siyosati suveren tenglik, kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik, chegaralarning buzilmasligi, davlatlarning hududiy yaxlitligi va ichki ishlariga aralashmaslik tamoyillariga asoslanadi. Shuningdek, O‘zbekiston harbiy-siyosiy bloklarga qo‘shilmaslik, o‘z hududida xorijiy harbiy bazalarni joylashtirmaslik va barcha nizolarni faqat tinch, diplomatik yo‘l bilan hal etish tarafdoridir. Bu tamoyillar mamlakatimizning xavfsizligi va barcha davlatlar bilan o‘zaro manfaatli hamkorligini ta’minlaydi.</div>
+          </div>
+      </div>
+    <div class="ans-page">
+      <h1 class="page-title">Muhim tarixiy sanalar xronologiyasi</h1>
+      <table class="data-tbl">
+        <thead><tr><th>Sana / Yil</th><th>Tarixiy voqea</th></tr></thead>
+        <tbody><tr><td style="width:140px;font-weight:700;color:#065f46;">1917-yil 27-noyabr</td><td>Qo‘qon shahrida Butunturkiston musulmonlarining IV Favqulodda qurultoyida Turkiston muxtoriyati e’lon qilindi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1919-yil 28-iyun</td><td>Parij tinchlik konferensiyasida Germaniya bilan Versal tinchlik shartnomasi imzolandi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1920-yil 8-oktabr</td><td>Buxoro Xalq Sovet Respublikasi (BXSR) tashkil topganligi e’lon qilindi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1923-yil 29-oktabr</td><td>Turkiya Respublikasi e’lon qilindi va Mustafo Kamol Otaturk uning birinchi prezidenti bo‘ldi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1924-yil 27-oktabr</td><td>O‘rta Osiyoda milliy-hududiy chegaralanish natijasida O‘zbekiston SSR tashkil etildi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1929-yil 24-oktabr</td><td>AQSh fond birjasi qulashi («Qora payshanba») bilan Jahon iqtisodiy inqirozi («Buyuk depressiya») boshlandi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1939-yil 1-sentabr</td><td>Germaniyaning Polshaga hujumi bilan Ikkinchi jahon urushi boshlandi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1943-yil 4-noyabr</td><td>O‘zbekiston SSR Fanlar akademiyasi tashkil etildi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1945-yil 9-may</td><td>Ikkinchi jahon urushida fashistik Germaniya ustidan G‘alaba kuni (2-sentabrda Yaponiya taslim bo‘lishi bilan urush yakunlandi)</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1945-yil 24-oktabr</td><td>Birlashgan Millatlar Tashkiloti (BMT) Nizomi kuchga kirdi va tashkilot rasman tuzildi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1947-yil 15-avgust</td><td>Hindiston Buyuk Britaniya mustamlakachiligidan ozod bo‘lib, davlat mustaqilligiga erishdi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1960-yil</td><td>«Afrika yili»: Afrika qit’asidagi 17 ta davlat mustaqillikka erishdi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1966-yil 26-aprel</td><td>Toshkent shahrida kuchli zilzila yuz berdi va shahar umumxalq hasharida qayta tiklandi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1989-yil 21-oktabr</td><td>O‘zbekiston Respublikasining «Davlat tili haqida»gi Qonuni qabul qilindi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1989-yil 9-noyabr</td><td>Berlin devori quladi va Germaniyaning birlashish jarayoni boshlandi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1990-yil 20-iyun</td><td>O‘zbekiston Oliy Kengashi tomonidan «Mustaqillik deklaratsiyasi» qabul qilindi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1991-yil 31-avgust</td><td>O‘zbekiston Respublikasi davlat mustaqilligi e’lon qilindi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1992-yil 2-mart</td><td>O‘zbekiston Respublikasi Birlashgan Millatlar Tashkilotiga (BMT) teng huquqli a’zo bo‘ldi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1992-yil 8-dekabr</td><td>O‘zbekiston Respublikasi Konstitutsiyasi qabul qilindi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">1994-yil 1-iyul</td><td>O‘zbekiston Respublikasining milliy valyutasi — so‘m muomalaga kiritildi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">2001-yil 15-iyun</td><td>Shanxay hamkorlik tashkiloti (ShHT) ta’sis etildi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">2017-yil 7-fevral</td><td>2017–2021-yillarga mo‘ljallangan Harakatlar strategiyasi tasdiqlandi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">2022-yil 28-yanvar</td><td>2022–2026-yillarga mo‘ljallangan Yangi O‘zbekistonning taraqqiyot strategiyasi qabul qilindi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">2023-yil 30-aprel</td><td>Umumxalq referendumida yangi tahrirdagi O‘zbekiston Respublikasi Konstitutsiyasi qabul qilindi</td></tr><tr><td style="width:140px;font-weight:700;color:#065f46;">2024-yil avgust</td><td>O‘zbekiston sportchilari Parij-2024 Olimpiya o‘yinlarida rekord natija (8 oltin medal, umumjamoa hisobida 13-o‘rin) qayd etdilar</td></tr></tbody>
+      </table>
+    </div>
+  </body></html>

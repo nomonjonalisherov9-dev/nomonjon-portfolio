@@ -1,0 +1,1005 @@
+{
+  "moduleTitle": "3-bo‘lim. «Davlat fuqarolik xizmati to‘g‘risida»gi Qonun va ARGOS faoliyati",
+  "questions": [
+    {
+      "q": "«Davlat fuqarolik xizmati to‘g‘risida»gi O‘RQ-788-sonli Qonun qachon qabul qilingan?",
+      "options": [
+        "2019-yil 3-oktabrda",
+        "2021-yil 15-dekabrda",
+        "2022-yil 8-avgustda",
+        "2023-yil 1-yanvarda"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonun rasmiy e’lon qilingan kundan e’tiboran qancha muddat o‘tgach kuchga kirgan?",
+      "options": [
+        "Uch oy o‘tgach",
+        "Bir oy o‘tgach",
+        "Olti oy o‘tgach",
+        "Rasmiy e’lon qilingan kundan boshlab"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonunning asosiy maqsadi nimadan iborat?",
+      "options": [
+        "Faqat xususiy sektor kadrlarini attestatsiyadan o‘tkazish",
+        "Barcha korxonalarda ish haqi stavkalarini birxillashtirish",
+        "Harbiy xizmatni o‘tash shartlarini belgilash",
+        "Davlat fuqarolik xizmati sohasidagi munosabatlarni tartibga solish"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Qonun bilan tartibga solinmagan qismi bo‘yicha davlat fuqarolik xizmatchilarining mehnat munosabatlariga qaysi hujjat tatbiq etiladi?",
+      "options": [
+        "Fuqarolik kodeksi",
+        "Mehnat to‘g‘risidagi qonunchilik",
+        "Ma’muriy javobgarlik to‘g‘risidagi kodeks",
+        "Jamoa shartnomalari to‘g‘risidagi nizom"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonun kimlarga nisbatan tatbiq etiladi?",
+      "options": [
+        "Barcha davlat korxonalarining texnik xodimlariga",
+        "Davlat fuqarolik xizmati lavozimlarining davlat reyestriga kiritilgan lavozimlardagi xizmatchilarga",
+        "Faqat vazirliklar rahbarlari va ularning o‘rinbosarlariga",
+        "Xususiy tadbirkorlik subyektlari rahbarlariga"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Quyidagilarning qaysi biriga «Davlat fuqarolik xizmati to‘g‘risida»gi Qonunning amal qilishi tatbiq etilmaydi?",
+      "options": [
+        "Vazirlik boshqarma boshlig‘iga",
+        "Tuman hokimligi bosh mutaxassisiga",
+        "Agentlik bo‘lim boshlig‘iga",
+        "Sudyalar, deputatlar va harbiy xizmatchilarga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat organlarida texnik, ishlab chiqarish va xizmat ko‘rsatish xodimlarining faoliyati qaysi toifaga kiradi?",
+      "options": [
+        "Davlat fuqarolik xizmatiga kirmaydi",
+        "Yordamchi davlat fuqarolik xizmati lavozimlariga kiradi",
+        "Boshqaruv guruhiga kiradi",
+        "Maxsus davlat xizmati toifasiga kiradi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Davlat fuqarolik xizmati» tushunchasiga Qonunda qanday ta’rif berilgan?",
+      "options": [
+        "Fuqarolarning jamoatchilik asosida bepul amalga oshiradigan faoliyati",
+        "Tijorat tashkilotlarida boshqaruv qarorlarini qabul qilish faoliyati",
+        "Davlat organlarining vakolatlari amalga oshirilishini ta’minlashga qaratilgan haq to‘lanadigan kasbiy faoliyat",
+        "Faqat saylov organlarida vakillik qilish faoliyati"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Kimlar davlat fuqarolik xizmatchisi bo‘la oladi?",
+      "options": [
+        "Har qanday xorijiy davlat fuqarosi",
+        "Fuqaroligi bo‘lmagan shaxslar",
+        "Davlat fuqarolik xizmati lavozimini egallab turgan O‘zbekiston Respublikasi fuqarosi",
+        "Faqat yuridik oliy ma’lumotga ega shaxslar"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qonunga ko‘ra «manfaatlar to‘qnashuvi» deganda nima tushuniladi?",
+      "options": [
+        "Shaxsiy manfaatdorlik xizmat majburiyatlarini lozim darajada bajarishga ta’sir ko‘rsatadigan yoki ta’sir ko‘rsatishi mumkin bo‘lgan vaziyat",
+        "Ikki davlat organi o‘rtasidagi vakolatlar bo‘yicha kelishmovchilik",
+        "Xodim va ish beruvchi o‘rtasidagi ish haqi bo‘yicha nizo",
+        "Bo‘limlar o‘rtasida byudjet mablag‘larini taqsimlash jarayoni"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "«Davlat fuqarolik xizmatining barqarorligi» tamoyili nimani anglatadi?",
+      "options": [
+        "Xodimlarning umrbod bitta lavozimda ishlashini",
+        "Xizmatchilar tarkibining doimiy yangilanib turishi va siyosiy o‘zgarishlardan qat’i nazar davlat apparatining uzluksiz ishlashini",
+        "Ish haqining hech qachon o‘zgarmasligini",
+        "Har yili barcha xodimlarni qayta tayinlashni"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Qonunning 4-moddasiga ko‘ra «malaka talablari» nima?",
+      "options": [
+        "Faqat xorijiy til bilish sertifikati",
+        "Xodimning yoshi va oilaviy ahvoliga oid cheklovlar",
+        "Davlat organining ichki tartib qoidalari",
+        "Muayyan malaka darajasi berilishi va (yoki) lavozimni egallash uchun nomzodlarga qo‘yiladigan ish tajribasi va kasbiy kompetensiyaga doir talablar"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri davlat fuqarolik xizmatining asosiy prinsiplaridan biri hisoblanmaydi?",
+      "options": [
+        "Qonuniylik",
+        "Fuqarolarning davlat fuqarolik xizmatiga kirishdagi teng huquqliligi",
+        "Tijorat siri va yopiq kadrlar siyosati",
+        "Hisobdorlik va faoliyatning shaffofligi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatida meritokratiya tamoyili nimani nazarda tutadi?",
+      "options": [
+        "Kadrlarni qarindoshlik rishtalari asosida tanlashni",
+        "Eng munosib, bilimli va kasbiy jihatdan tayyor kadrlarni adolatli saralab olish va lavozimga ko‘tarishni",
+        "Faqat ish stajiga qarab rahbar tayinlashni",
+        "Lavozimlarni navbat bilan egallashni"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat fuqarolik xizmati sohasida yagona davlat siyosatini kim belgilaydi?",
+      "options": [
+        "O‘zbekiston Respublikasi Prezidenti",
+        "Oliy Majlis Senati",
+        "Adliya vazirligi",
+        "Kasaba uyushmalari federatsiyasi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmati sohasidagi maxsus vakolatli davlat organi qaysi?",
+      "options": [
+        "Kambag‘allikni qisqartirish va bandlik vazirligi",
+        "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+        "Adliya vazirligi huzuridagi davlat xizmatlari agentligi",
+        "O‘zbekiston Respublikasi Prezidenti huzuridagi Davlat xizmatini rivojlantirish agentligi (ARGOS)"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Prezidenti huzuridagi Davlat xizmatini rivojlantirish agentligi (ARGOS) qaysi hujjat bilan tashkil etilgan?",
+      "options": [
+        "2022-yil 8-avgustdagi O‘RQ-788-son Qonun bilan",
+        "2020-yil 1-maydagi PQ-4700-son qaror bilan",
+        "2019-yil 3-oktabrdagi PF-5843-son Farmon bilan",
+        "2018-yil 13-apreldagi PQ-3666-son qaror bilan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "ARGOS (Davlat xizmatini rivojlantirish agentligi) o‘z faoliyatida kimga bo‘ysunadi va hisobot beradi?",
+      "options": [
+        "O‘zbekiston Respublikasi Prezidentiga",
+        "Oliy Majlis Qonunchilik palatasiga",
+        "Vazirlar Mahkamasiga",
+        "Adliya vazirligiga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmati sohasida Vazirlar Mahkamasining vakolatlariga nimalar kiradi?",
+      "options": [
+        "Siyosiy guruh lavozimlarini yakka tartibda tasdiqlash",
+        "Davlat dasturlarini amalga oshirishni ta’minlash va mehnatga haq to‘lash tizimi bo‘yicha takliflar kiritish",
+        "Maxsus vakolatli davlat organini tugatish",
+        "Sudyalarga malaka darajasi berish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Maxsus vakolatli davlat organi (ARGOS)ning asosiy vakolatlaridan biri qaysi?",
+      "options": [
+        "Davlat organlari xodimlariga jinoiy jazo tayinlash",
+        "Byudjet xarajatlarini nazorat qilish",
+        "Qonunlarni qabul qilish",
+        "Davlat fuqarolik xizmati sohasida yagona kadrlar siyosatini amalga oshirish va monitoring qilish"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchilarining huquq va qonuniy manfaatlarini himoya qilishda ARGOS qanday rol o‘ynaydi?",
+      "options": [
+        "Faqat sud qarorlarini ijro etadi",
+        "Xizmatchilarning huquqlari buzilishi holatlarini ko‘rib chiqadi va ularning himoya qilinishiga ko‘maklashadi",
+        "Faqat xususiy sektorda mehnat nizolarini hal qiladi",
+        "Xizmatchilarning shaxsiy huquqiy himoyasi bilan shug‘ullanmaydi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat organlarida inson resurslarini boshqarish bo‘linmalari (HR) o‘z faoliyatida uslubiy jihatdan kimga muvofiqlashtiriladi?",
+      "options": [
+        "Moliya organlariga",
+        "Mahalliy hokimliklarga",
+        "Maxsus vakolatli davlat organi (ARGOS)ga",
+        "Soliq qo‘mitasiga"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisi o‘z huquqlari doirasida quyidagilarning qaysi biriga haqli?",
+      "options": [
+        "O‘ziga nisbatan asossiz ayblovlar qo‘yilganda xizmat tekshiruvi o‘tkazilishini talab qilishga",
+        "Tijorat banklarining boshqaruv kengashida haq evaziga a’zo bo‘lishga",
+        "Xizmat vazifasini bajarish uchun sovg‘a talab qilishga",
+        "Ikki davlat fuqaroligiga ega bo‘lishga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisining majburiyatlariga quyidagilardan qaysi biri kiradi?",
+      "options": [
+        "Xorijiy davlatlarda ko‘chmas mulk sotib olish",
+        "Tadbirkorlik subyektini tashkil etish",
+        "Ommaviy axborot vositalarida davlat sirlarini oshkor qilish",
+        "Konstitutsiya va qonunlarga rioya qilish, xizmat intizomi hamda odob-axloq qoidalariga amal qilish"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisiga qaysi qo‘shimcha haq to‘lanadigan faoliyat bilan shug‘ullanishga ruxsat etiladi?",
+      "options": [
+        "Yakka tartibdagi tadbirkorlik bilan",
+        "Xususiy korxonada direktorlik bilan",
+        "Pedagogik, ilmiy va ijodiy faoliyat bilan",
+        "Birja vositachiligi bilan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatini o‘tashda yaqin qarindoshlar bilan birga ishlashga doir qanday cheklov belgilangan?",
+      "options": [
+        "Yaqin qarindoshlar bir tumanda yashashi mumkin emas",
+        "O‘zaro yaqin qarindoshlikda yoki quda-andachilikda bo‘lgan shaxslarning bevosita bo‘ysunuvida yoki nazorati ostida xizmat qilish taqiqlanadi",
+        "Qarindoshlar turli vazirliklarda ham ishlay olmaydi",
+        "Faqat aka-ukalarga bir binoda ishlash taqiqlangan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisiga xorijiy banklarda hisobvaraqlar ochish va chet elda ko‘chmas mulkka ega bo‘lishga munosabat qanday?",
+      "options": [
+        "Qonunchilikda nazarda tutilgan hollardan tashqari taqiqlanadi",
+        "Cheklovsiz ruxsat etiladi",
+        "Faqat rahbarning og‘zaki roziligi bilan ruxsat etiladi",
+        "Faqat mutaxassislar guruhiga ruxsat etiladi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisi yuzaga kelgan manfaatlar to‘qnashuvi to‘g‘risida qanday yo‘l tutishi shart?",
+      "options": [
+        "Vaziyatni sir saqlashi kerak",
+        "Yil yakunida hisobotda ko‘rsatishi kifoya",
+        "O‘z xohishiga ko‘ra qaror qabul qilishi mumkin",
+        "Bevosita rahbariga yoki maxsus bo‘linmaga darhol yozma ravishda xabar berishi shart"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisi xizmat vazifalarini bajarishi munosabati bilan jismoniy va yuridik shaxslardan sovg‘a olishi mumkinmi?",
+      "options": [
+        "Agar qiymati bazaviy hisoblash miqdoridan oshmasa mumkin",
+        "Faqat bayram kunlari ruxsat etiladi",
+        "Taqiqlanadi (xizmat safarlari, xalqaro va boshqa rasmiy tadbirlarda olingan sovg‘alar bundan mustasno)",
+        "Har doim rahbar bilan bo‘lishilsa mumkin"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Xizmat safarlari va xalqaro tadbirlarda olingan sovg‘alar belgilangan tartibda qayerga topshiriladi?",
+      "options": [
+        "Xizmatchining oila a’zolariga",
+        "Davlat organi balansiga",
+        "Mahalliy hokimlikka",
+        "Xayriya jamg‘armasiga majburan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchilari o‘z daromadlari va mol-mulkini qanday tartibda deklaratsiya qiladilar?",
+      "options": [
+        "Qonunchilikda belgilangan tartibda majburiy deklaratsiya qiladilar",
+        "Faqat ishdan bo‘shaganda ixtiyoriy ravishda",
+        "Faqat soliq tekshiruvi bo‘lganda",
+        "Hech qachon deklaratsiya qilmaydilar"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchilarining odob-axloq namunaviy qoidalari qaysi organ tomonidan tasdiqlangan?",
+      "options": [
+        "Adliya vazirligi",
+        "Oliy Majlis Qonunchilik palatasi",
+        "Kasaba uyushmalari kengashi",
+        "O‘zbekiston Respublikasi Vazirlar Mahkamasi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisi noqonuniy topshiriq olganda nima qilishi lozim?",
+      "options": [
+        "So‘zsiz bajarishi shart",
+        "Topshiriqning noqonuniyligini rahbarga yozma asoslantirib ma’lum qilishi va bajarishdan bosh tortishi lozim",
+        "Boshqa xodimga o‘tkazishi kerak",
+        "Hech kimga aytmay ishdan ketishi kerak"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisi siyosiy partiyalarga a’zolik borasida qanday huquqqa ega?",
+      "options": [
+        "Ish vaqtida partiya topshiriqlarini bajarish huquqiga",
+        "Davlat organi binosida partiya bo‘linmasi tuzish huquqiga",
+        "Qonunda taqiqlanmagan hollarda a’zo bo‘lishi mumkin, ammo xizmat faoliyatida partiya manfaatlaridan xoli va betaraf bo‘lishi shart",
+        "Umuman hech qanday jamoat birlashmasiga kira olmaydi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘RQ-788-son Qonunning 23-moddasiga ko‘ra, davlat fuqarolik xizmati lavozimlari nechta guruhga bo‘linadi?",
+      "options": [
+        "3 ta guruhga",
+        "2 ta guruhga",
+        "4 ta guruhga",
+        "5 ta guruhga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmati lavozimlarining uchta guruhi to‘g‘ri ko‘rsatilgan javobni toping:",
+      "options": [
+        "Oliy, o‘rta va quyi guruhlar",
+        "Rahbarlar, hisobchilar va texnik xodimlar",
+        "Ma’muriy, xo‘jalik va ilmiy guruhlar",
+        "Siyosiy, boshqaruv va yordamchi guruhlar"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat fuqarolik xizmati lavozimlarining davlat reyestri kim tomonidan tasdiqlanadi?",
+      "options": [
+        "Vazirlar Mahkamasi tomonidan",
+        "O‘zbekiston Respublikasi Prezidenti tomonidan",
+        "Oliy Majlis Senati tomonidan",
+        "Adliya vaziri tomonidan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat fuqarolik xizmati lavozimlarining davlat reyestrini yuritish vazifasi kimga yuklatilgan?",
+      "options": [
+        "Maxsus vakolatli davlat organi (ARGOS)ga",
+        "Davlat statistika agentligiga",
+        "Moliya vazirligiga",
+        "Bandlik vazirligiga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Siyosiy guruhga taalluqli davlat fuqarolik xizmatchilarini lavozimga tayinlash va ozod qilish tartibi qanday belgilanadi?",
+      "options": [
+        "Faqat vacancy.argos.uz orqali ochiq tanlov asosida",
+        "Kasaba uyushmasi qarori bilan",
+        "Alohida qonunlar va O‘zbekiston Respublikasi Prezidentining qarorlari bilan",
+        "Bo‘lim boshliqlari yig‘ilishi bilan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Boshqaruv va yordamchi guruhlarga taalluqli davlat fuqarolik xizmati lavozimlariga xodimlar qanday asosda tayinlanadi?",
+      "options": [
+        "Faqat rahbarning shaxsiy tanishi sifatida",
+        "Meros bo‘yicha",
+        "Siyosiy partiya yo‘llanmasi bilan",
+        "Tanlov asosida tayinlanadi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatining boshqaruv guruhi lavozimlariga qanday lavozimlar kiradi?",
+      "options": [
+        "Faqat texnik xodimlar",
+        "Davlat organlarida boshqaruv funksiyalarini amalga oshiruvchi rahbarlik va tegishli mas’ul lavozimlar",
+        "Faqat deputatlar",
+        "Faqat vaqtinchalik shartnoma xodimlari"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat fuqarolik xizmati lavozimlarining toifalari qaysi hujjatda belgilanadi?",
+      "options": [
+        "Davlat fuqarolik xizmati lavozimlarining davlat reyestrida",
+        "Xodimning mehnat daftarchasida",
+        "Mahalla fuqarolar yig‘ini nizomida",
+        "Solik kodeksida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchilariga malaka darajalarini berish tartibi va shartlari kim tomonidan belgilanadi?",
+      "options": [
+        "Vazirlik kadrlar bo‘limi tomonidan",
+        "Oliy attestatsiya komissiyasi tomonidan",
+        "O‘zbekiston Respublikasi Prezidenti tomonidan",
+        "Tuman hokimi tomonidan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘RQ-788 Qonunning 24-moddasi (malaka darajalari to‘g‘risida) qaysi xizmatchilarga nisbatan tatbiq etilmaydi?",
+      "options": [
+        "Boshqaruv guruhi xizmatchilariga",
+        "Mahalliy hokimlik xodimlariga",
+        "Agentlik xodimlariga",
+        "Diplomatiya xizmati xodimlariga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Malaka darajalari, qoida tariqasida, qanday tartibda beriladi?",
+      "options": [
+        "Izchil tartibda, malaka talablariga javob berganda va malaka komissiyasining ijobiy xulosasi asosida",
+        "Har bir xodimga ishga kirgan kunidayoq eng yuqori daraja beriladi",
+        "Faqat yoshga qarab avtomatik tarzda",
+        "Tanlov komissiyasisiz faqat ariza asosida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisiga berilgan malaka darajasi uning qaysi hujjatida aks ettiriladi?",
+      "options": [
+        "Pasportida",
+        "Xizmat guvohnomasida",
+        "Haydovchilik guvohnomasida",
+        "Diplom ilovasida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Malaka darajasiga ega bo‘lish davlat fuqarolik xizmatchisi uchun qanday moliyaviy ahamiyatga ega?",
+      "options": [
+        "Hech qanday moliyaviy ahamiyatga ega emas",
+        "Faqat soliq stavkasini oshiradi",
+        "Lavozim maoshiga qo‘shimcha ustama haq belgilanishiga asos bo‘ladi",
+        "Faqat pensiyaga chiqqanda hisobga olinadi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Siyosiy guruhdagi rahbar kadrlar uchun qanday malaka darajalari nazarda tutilgan?",
+      "options": [
+        "Kichik, o‘rta va katta referent",
+        "1, 2 va 3-toifali texnik",
+        "Oddiy va faxriy xizmatchi",
+        "Oliy darajali maslahatchi hamda 1, 2, 3-darajali maslahatchi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Malaka darajasidan mahrum qilish yoki uni pasaytirish qaysi hollarda qo‘llanilishi mumkin?",
+      "options": [
+        "Intizomiy jazo chorasi sifatida yoki qonunda belgilangan asoslarga ko‘ra",
+        "Xodim ta’tilga chiqqanda",
+        "Xodim rotatsiya qilinganda",
+        "Xodim malaka oshirishga yuborilganda"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatida navbatdagi malaka darajasini olish uchun nimalar talab etiladi?",
+      "options": [
+        "Faqat ikki nafar hamkasbning tavsiyanomasi",
+        "Tegishli lavozimdagi ish staji, malaka oshirish sertifikati va samarali xizmat ko‘rsatkichlari",
+        "Xorijiy safarga chiqqanlik haqida ma’lumotnoma",
+        "Faqat yosh chegarasiga yetish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchilarining vakant lavozimlariga ochiq tanlov o‘tkazish uchun yaratilgan yagona elektron portal qaysi?",
+      "options": [
+        "my.gov.uz",
+        "lex.uz",
+        "vacancy.argos.uz",
+        "soliq.uz"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Nomzodlar `vacancy.argos.uz` portalida shaxsiy kabinetga kirish va ariza topshirish uchun qaysi identifikatsiya tizimidan foydalanadilar?",
+      "options": [
+        "Xorijiy pasport raqami orqali",
+        "Bank plastik kartasi PIN-kodi orqali",
+        "Elektron pochta paroli orqali ro‘yxatdan o‘tib",
+        "OneID (id.egov.uz) Yagona identifikatsiya tizimi orqali"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "`vacancy.argos.uz` portali joriy etilishi natijasida nomzodlar uchun qanday qulaylik yaratildi?",
+      "options": [
+        "Qog‘ozbozlik va ko‘plab ma’lumotnomalarni qo‘lda yig‘ish bekor qilindi, ma’lumotlar elektron bazalardan integratsiya qilindi",
+        "Test sinovlari butunlay bekor qilindi",
+        "Nomzodlar bir vaqtning o‘zida 10 ta lavozimni egallashi mumkin bo‘ldi",
+        "Suhbat bosqichi o‘tkazilmaydigan bo‘ldi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ochiq tanlovning birinchi saralash bosqichida inson resurslarini rivojlantirish bo‘linmasi nimani tekshiradi?",
+      "options": [
+        "Nomzodning moliyaviy ahvolini",
+        "Nomzodlarning taqdim etgan hujjatlari e’lon qilingan malaka talablariga muvofiqligini",
+        "Nomzodning siyosiy qarashlarini",
+        "Nomzodning yaqin qarindoshlari sonini"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Ochiq tanlovda nomzodlarning bilim va salohiyatini baholash uchun test sinovlari qayerda va qay tarzda o‘tkaziladi?",
+      "options": [
+        "Nomzodning uyida onlayn tarzda",
+        "Qog‘oz variantda komissiyasiz",
+        "ARGOSning maxsus test tizimi (test.argos.uz) orqali kuzatuv kameralari ostida maxsus jihozlangan xonalarda",
+        "Telefon orqali og‘zaki so‘rov shaklida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Test sinovlaridan muvaffaqiyatli o‘tgan nomzodlar tanlovning keyingi qaysi bosqichiga taklif etiladi?",
+      "options": [
+        "Qayta hujjat topshirish bosqichiga",
+        "Darhol ish haqi olish bosqichiga",
+        "Tibbiy ko‘rikka",
+        "Tanlov komissiyasi bilan suhbat (intervyu) bosqichiga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Ochiq tanlovning suhbat bosqichida nomzodda qaysi jihatlar baholanadi?",
+      "options": [
+        "Kasbiy bilimlari, tahliliy va boshqaruv qobiliyati, dunyoqarashi hamda shaxsiy-axloqiy fazilatlari",
+        "Faqat tashqi ko‘rinishi",
+        "Faqat diploma baholari",
+        "Faqat avvalgi ish joyidagi maoshi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ochiq tanlov yakunlariga ko‘ra kim g‘olib deb topiladi?",
+      "options": [
+        "Birinchi bo‘lib ariza topshirgan nomzod",
+        "Test va suhbat bosqichlari yakunlari bo‘yicha eng yuqori ball to‘plagan nomzod",
+        "Eng katta yoshdagi nomzod",
+        "Tanlov komissiyasi kotibi tanlagan nomzod"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatiga ilk bor kirayotgan xodim uchun dastlabki sinov muddati umumiy qoidaga ko‘ra necha oydan oshmasligi kerak?",
+      "options": [
+        "Bir oydan",
+        "Olti oydan",
+        "Uch oydan",
+        "O‘n ikki oydan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Dastlabki sinov muddatiga qaysi davrlar qo‘shilmaydi?",
+      "options": [
+        "Xizmat safarida bo‘lgan kunlar",
+        "Dam olish kunlari",
+        "Ish vaqtidan tashqari ishlagan soatlar",
+        "Vaqtincha mehnatga qobiliyatsizlik davri va xodim haqiqatda ishda bo‘lmagan boshqa davrlar"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Qaysi toifadagi shaxslar uchun Mehnat kodeksiga muvofiq dastlabki sinov muddati olti oygacha belgilanishi mumkin?",
+      "options": [
+        "Tashkilot rahbarlari, ularning o‘rinbosarlari, bosh buxgalterlar va alohida bo‘linma rahbarlari uchun",
+        "Faqat yordamchi xodimlar uchun",
+        "Faqat amaliyotchilar uchun",
+        "Barcha mutaxassislar uchun"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ochiq tanlov natijalaridan norozi bo‘lgan nomzod qayerga shikoyat qilish huquqiga ega?",
+      "options": [
+        "Faqat ommaviy axborot vositalariga",
+        "Davlat organi rahbariga, maxsus vakolatli davlat organiga (ARGOS) yoki sudga",
+        "Shikoyat qilish huquqiga ega emas",
+        "Faqat mahalla qo‘mitasiga"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘RQ-788 Qonunning 25-moddasiga ko‘ra, «Milliy kadrlar zaxirasi» nima?",
+      "options": [
+        "Ishdan bo‘shatilgan xodimlarning arxivi",
+        "Talabalarning amaliyot o‘tash ro‘yxati",
+        "Davlat fuqarolik xizmatchilarining rahbarlik lavozimlarini malakali kadrlar bilan to‘ldirish maqsadida kadrlarni markazlashtirilgan holda saralash, tayyorlash va malakasini oshirish tizimi",
+        "Faqat nafaqaga chiqqan rahbarlar kengashi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Milliy kadrlar zaxirasini shakllantirish va yuritish qaysi organ vakolatiga kiradi?",
+      "options": [
+        "Bandlik vazirligiga",
+        "Oliy ta’lim, fan va innovatsiyalar vazirligiga",
+        "Adliya vazirligiga",
+        "Davlat xizmatini rivojlantirish agentligi (ARGOS)ga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Milliy kadrlar zaxirasi faoliyatini raqamlashtirish uchun ARGOS tomonidan qaysi elektron platforma joriy etilgan?",
+      "options": [
+        "zaxira.argos.uz",
+        "budget.gov.uz",
+        "stat.uz",
+        "edu.uz"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Milliy kadrlar zaxirasiga nomzodlar qaysi mezonlar asosida saralab olinadi?",
+      "options": [
+        "Faqat ish staji yillariga qarab",
+        "Ochiq va shaffof baholash, test sinovlari, kompetensiyalar diagnostikasi hamda samaradorlik ko‘rsatkichlari asosida",
+        "Faqat rahbarning tavsiyasi bilan sinovsiz",
+        "Qur’a tashlash yo‘li bilan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Milliy kadrlar zaxirasiga kiritilgan nomzodlar uchun qanday tadbirlar tashkil etiladi?",
+      "options": [
+        "Ular majburiy ta’tilga chiqariladi",
+        "Ular barcha xizmat vazifalaridan ozod qilinadi",
+        "Individual rivojlanish rejalari asosida o‘qitish, stajirovka va malaka oshirish dasturlari tashkil etiladi",
+        "Ularning maoshi kamaytiriladi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Milliy kadrlar zaxirasining asosiy maqsadi nimadan iborat?",
+      "options": [
+        "Xodimlar sonini qisqartirish",
+        "Faqat xorijga kadrlar yuborish",
+        "Ish haqi fondini tejash",
+        "Rahbar kadrlar tarkibining barqarorligini ta’minlash va munosib kadrlarni yuqori lavozimlarga tayyorlab borish"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "KPI (EMSK) qisqartmasi davlat fuqarolik xizmatida nimani anglatadi?",
+      "options": [
+        "Kadrlarning pensiya indeksi",
+        "Faoliyatning eng muhim samaradorlik ko‘rsatkichlari",
+        "Komissiyaning protokol ijrosi",
+        "Kasaba uyushmasining yillik hisoboti"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisi faoliyatining eng muhim samaradorlik ko‘rsatkichlari (KPI)ga erishishi nimaga ta’sir ko‘rsatadi?",
+      "options": [
+        "Faqat ish vaqti davomiyligiga",
+        "Faqat xizmat guvohnomasi rangiga",
+        "Moddiy rag‘batlantirish, qo‘shimcha ustamalar belgilash va lavozimda o‘sishga",
+        "Hech qanday huquqiy oqibat keltirib chiqarmaydi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisi mehnatiga haq to‘lash tizimi nimalardan tashkil topadi?",
+      "options": [
+        "Faqat bazaviy lavozim maoshidan",
+        "Faqat yillik mukofotdan",
+        "Faqat shartnomaviy komissiyadan",
+        "Bazaviy lavozim maoshi, ko‘p yillik xizmat va malaka darajasi uchun qo‘shimchalar, KPI ustamalari va rag‘batlantirish to‘lovlaridan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Eng muhim samaradorlik ko‘rsatkichlari (KPI) qanday xususiyatlarga ega bo‘lishi kerak?",
+      "options": [
+        "Aniq, o‘lchanadigan, erishish mumkin bo‘lgan, dolzarb va muddatli bo‘lishi kerak",
+        "Mavhum va umumiy so‘zlardan iborat bo‘lishi kerak",
+        "Faqat og‘zaki belgilanishi kerak",
+        "Xodimning o‘ziga ma’lum qilinmasligi kerak"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "KPI ko‘rsatkichlari bo‘yicha baholash natijasi past bo‘lgan rahbar yoki xodimga nisbatan qanday chora ko‘rilishi mumkin?",
+      "options": [
+        "Avtomatik ravishda jinoiy javobgarlikka tortiladi",
+        "Malaka darajasi avtomatik oshiriladi",
+        "Rag‘batlantirish to‘lovlari kamaytiriladi yoki bekor qilinadi, shuningdek malaka oshirish yo‘llanmasi berilishi mumkin",
+        "Darhol xorijga yuboriladi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Hisobot davri (oy, chorak, yil) yakunlari bo‘yicha KPI ko‘rsatkichlarini oshirib bajargan xizmatchilar qanday taqdirlanadi?",
+      "options": [
+        "Ta’til kunlari qisqartiriladi",
+        "Xizmat tekshiruviga tortiladi",
+        "Soliqdan butunlay ozod qilinadi",
+        "Qo‘shimcha ustamalar va rag‘batlantirish to‘lovlari bilan taqdirlanadi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "«Rotatsiya» tushunchasi O‘RQ-788 Qonunda nimani anglatadi?",
+      "options": [
+        "Davlat fuqarolik xizmatchisini teng darajadagi boshqa lavozimga o‘tkazishni",
+        "Xodimni ishdan butunlay bo‘shatishni",
+        "Xodimning lavozimini pasaytirishni",
+        "Xodimga hayfsan e’lon qilishni"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatida rotatsiya qilishning asosiy maqsadi nima?",
+      "options": [
+        "Ish haqini kamaytirish",
+        "Boshqaruv samaradorligini oshirish, kadrlar salohiyatidan oqilona foydalanish va korrupsiyaning oldini olish",
+        "Xodimlar sonini ko‘paytirish",
+        "Mehnat shartnomasini bekor qilish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Majburiy tartibda rotatsiya qilinishi lozim bo‘lgan lavozimlar ro‘yxati va ularda bo‘lish muddati kim tomonidan belgilanadi?",
+      "options": [
+        "Har bir bo‘lim boshlig‘i tomonidan",
+        "Kasaba uyushmasi tomonidan",
+        "O‘zbekiston Respublikasi Prezidenti tomonidan",
+        "Tuman kengashi tomonidan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisi rotatsiya qilish to‘g‘risidagi qarordan norozi bo‘lsa, qayerga shikoyat qilishga haqli?",
+      "options": [
+        "Shikoyat qilishga haqli emas",
+        "Faqat mahalla fuqarolar yig‘iniga",
+        "Faqat o‘z bo‘limi xodimlariga",
+        "Yuqori turuvchi organga, maxsus vakolatli davlat organiga (ARGOS) yoki sudga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Rotatsiya shartlari qaysi hujjatda aks ettirilishi mumkin?",
+      "options": [
+        "Mehnat shartnomasida va qonunchilik hujjatlarida",
+        "Faqat og‘zaki kelishuvda",
+        "Xodimning pasportida",
+        "Soliq deklaratsiyasida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Xizmat tekshiruvi nima maqsadda o‘tkaziladi?",
+      "options": [
+        "Xodimning yillik ta’tilini hisoblash uchun",
+        "Intizomiy qilmish faktini, uning sabablarini, xizmatchining aybini va yetkazilgan zarar miqdorini aniqlash uchun",
+        "Ish haqini indeksatsiya qilish uchun",
+        "Lavozim reyestrini yangilash uchun"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Xizmat tekshiruvini o‘tkazish muddati umumiy qoidaga ko‘ra necha ish kunidan oshmasligi kerak?",
+      "options": [
+        "Besh ish kunidan",
+        "O‘ttiz kalendar kunidan",
+        "O‘n besh ish kunidan",
+        "Ikki oydan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Zarur hollarda komissiyaning asoslantirilgan vajlariga ko‘ra xizmat tekshiruvi muddati yana necha ish kunigacha uzaytirilishi mumkin?",
+      "options": [
+        "Besh ish kunigacha",
+        "Yigirma ish kunigacha",
+        "Uch oygacha",
+        "O‘n besh ish kunigacha"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Xizmat tekshiruvi o‘tkazish davrida davlat organi rahbari xizmatchini lavozim majburiyatlarini bajarishdan vaqtincha chetlatganda ish haqi masalasi qanday hal etiladi?",
+      "options": [
+        "Xizmatchining o‘rtacha ish haqi saqlab qolinadi",
+        "Ish haqi umuman to‘lanmaydi",
+        "Faqat 50 foiz ish haqi to‘lanadi",
+        "Xodimdan jarima undiriladi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Xizmat tekshiruvi o‘tkazuvchi komissiya tarkibiga odatda qaysi bo‘linmalar va tuzilmalar vakillari kiritiladi?",
+      "options": [
+        "Faqat buxgalteriya xodimlari",
+        "Kadrlar bo‘linmasi, yuridik xizmat va kasaba uyushmasi vakillari",
+        "Faqat tashqi auditorlar",
+        "Faqat tekshirilayotgan xodimning yaqinlari"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘RQ-788 Qonunning 46-moddasiga ko‘ra, davlat fuqarolik xizmatchilariga nisbatan nechta turdagi intizomiy jazo choralari qo‘llanilishi mumkin?",
+      "options": [
+        "3 ta",
+        "4 ta",
+        "5 ta",
+        "7 ta"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qonunga ko‘ra, davlat fuqarolik xizmatchisiga intizomiy jazo chorasi sifatida qancha miqdorgacha jarima qo‘llanilishi mumkin?",
+      "options": [
+        "O‘rtacha oylik ish haqining 10 foizigacha",
+        "O‘rtacha oylik ish haqining 50 foizigacha",
+        "Bir yillik ish haqining 20 foizigacha",
+        "O‘rtacha oylik ish haqining 30 foizidan ko‘p bo‘lmagan miqdorda"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Quyidagilarning qaysi biri O‘RQ-788 Qonunida nazarda tutilgan intizomiy jazo choralariga kirmaydi?",
+      "options": [
+        "Qamoqqa olish",
+        "Hayfsan",
+        "Malaka darajasini pasaytirish",
+        "Davlat fuqarolik xizmati lavozimini pasaytirish"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Har bir intizomiy qilmish uchun nechta intizomiy jazo chorasi qo‘llanilishi mumkin?",
+      "options": [
+        "Ikkita jazo chorasi",
+        "Faqat bitta intizomiy jazo chorasi",
+        "Uchtacha jazo chorasi",
+        "Rahbar xohishiga ko‘ra cheksiz"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Intizomiy jazo chorasi qilmish aniqlangan kundan boshlab qancha muddatdan kechiktirmay qo‘llanilishi kerak?",
+      "options": [
+        "Bir haftadan kechiktirmay",
+        "Olti oydan kechiktirmay",
+        "Bir oydan kechiktirmay",
+        "Bir yildan kechiktirmay"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Intizomiy jazo chorasini qo‘llash to‘g‘risidagi qaror qabul qilingan kundan e’tiboran necha ish kuni ichida xizmatchiga imzo qo‘ydirib e’lon qilinadi?",
+      "options": [
+        "O‘n ish kuni ichida",
+        "Bir oy ichida",
+        "Yigirma ish kuni ichida",
+        "Uch ish kuni ichida (ishda bo‘lmagan vaqt hisobga olinmagan holda)"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisiga beriladigan yillik asosiy mehnat ta’tilining eng kam davomiyligi necha kalendar kunni tashkil etadi?",
+      "options": [
+        "27 kalendar kunidan kam bo‘lmagan",
+        "15 kalendar kunidan kam bo‘lmagan",
+        "21 kalendar kunidan kam bo‘lmagan",
+        "36 kalendar kunidan kam bo‘lmagan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisiga yillik asosiy ta’tildan tashqari yana qanday qo‘shimcha mehnat ta’tillari beriladi?",
+      "options": [
+        "Qo‘shimcha ta’tillar umuman berilmaydi",
+        "Ko‘p yillik xizmati va alohida mehnat sharoitlari uchun yillik qo‘shimcha mehnat ta’tillari",
+        "Faqat xorijga chiqish uchun qo‘shimcha ta’til",
+        "Faqat siyosiy guruh xodimlari uchun qo‘shimcha ta’til"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchilarining ijtimoiy himoyasi doirasida pensiya ta’minoti qanday kafolatlanadi?",
+      "options": [
+        "Xizmatchilarga davlat pensiyasi to‘lanmaydi",
+        "Faqat xususiy pensiya jamg‘armalari orqali amalga oshiriladi",
+        "Qonunchilikka muvofiq davlat pensiya ta’minotini olish huquqi kafolatlanadi",
+        "Faqat 70 yoshdan keyin tayinlanadi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Xizmat vazifalarini bajarish chog‘ida vafot etgan davlat fuqarolik xizmatchisining oila a’zolariga qanday kafolat nazarda tutilgan?",
+      "options": [
+        "Hech qanday kafolat nazarda tutilmagan",
+        "Faqat ma’naviy rag‘bat beriladi",
+        "Faqat bir oylik maosh to‘lanadi",
+        "Qaramog‘idagi oila a’zolariga qonunchilikda belgilangan tartibda ijtimoiy himoya va to‘lov kafolatlari beriladi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisining hayoti va sog‘lig‘ini himoya qilish davlat tomonidan qanday ta’minlanadi?",
+      "options": [
+        "Xizmat vazifasini bajarish bilan bog‘liq holda hayoti, sog‘lig‘i va mol-mulki qonunchilikda belgilangan tartibda davlat himoyasida bo‘ladi",
+        "Faqat xodimning o‘z hisobidan",
+        "Faqat xizmat safarlari vaqtida",
+        "Faqat siyosiy lavozimlar uchun"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatchisi lavozimi qisqartirilgan yoki davlat organi tugatilgan taqdirda qanday ijtimoiy kafolat qo‘llaniladi?",
+      "options": [
+        "Xodim hech qanday ogohlantirishsiz ishdan bo‘shatiladi",
+        "Xizmatchiga mehnat to‘g‘risidagi qonunchilikka muvofiq boshqa lavozim taklif etilishi, ishdan bo‘shatish nafaqasi va kompensatsiyalar to‘lanishi kafolatlanadi",
+        "Xodimning oxirgi oylik maoshi ushlab qolinadi",
+        "Xodim bir yil davomida boshqa joyda ishlay olmaydi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "ARGOS tomonidan davlat organlarida kadrlar ishini raqamlashtirish maqsadida joriy etilgan Yagona elektron axborot-tahlil tizimi qaysi?",
+      "options": [
+        "lex.uz",
+        "my.gov.uz",
+        "hrm.argos.uz",
+        "soliq.uz"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Davlat fuqarolik xizmati to‘g‘risidagi qonunchilik hujjatlarining ijrosi ustidan monitoring olib borish vakolati qaysi organga tegishli?",
+      "options": [
+        "Qurilish vazirligiga",
+        "Markaziy bankka",
+        "Statistika agentligiga",
+        "Maxsus vakolatli davlat organi (ARGOS)ga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "ARGOSning hududiy bo‘linmalari qaysi darajada faoliyat yuritadi?",
+      "options": [
+        "Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahrida filiallar shaklida",
+        "Faqat Toshkent shahrida",
+        "Faqat tuman markazlarida",
+        "Faqat xorijiy elchixonalarda"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Davlat fuqarolik xizmatini o‘tashni tugatish asoslariga quyidagilardan qaysi biri kiradi?",
+      "options": [
+        "Xodimning navbatdagi malaka darajasini olishi",
+        "O‘z xohishiga ko‘ra, tomonlarning kelishuviga ko‘ra, yoshga yetganda, intizomiy jazo sifatida ozod qilinganda yoki fuqaroligini yo‘qotganda",
+        "Xodimning yillik ta’tilga chiqishi",
+        "Xodimning xizmat safariga yuborilishi"
+      ],
+      "answer": "B"
+    }
+  ]
+}

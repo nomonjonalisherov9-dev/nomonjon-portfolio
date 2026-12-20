@@ -1,0 +1,1226 @@
+{
+  "title": "Temurbeklar maktabi va Prezident maktablariga tayyorlov — Matematika va Mantiqiy testlar",
+  "subtitle": "Kirish imtihonlariga tayyorlanuvchi o'quvchilar uchun 120 ta saralangan test savoli, javob kalitlari va qisqa yechim ko'rsatmalari",
+  "sections": [
+    {
+      "name": "1-bo‘lim. Sonlar, kasrlar, nisbat va foizlar",
+      "questions": [
+        {
+          "q": "Besh xonali 54a28 soni 9 ga qoldiqsiz bo‘linishi uchun a raqami nechaga teng bo‘lishi kerak?",
+          "options": [
+            "2",
+            "5",
+            "7",
+            "8"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "72x5y besh xonali soni 45 ga qoldiqsiz bo‘linsa, x + y yig‘indisining eng katta qiymatini toping.",
+          "options": [
+            "4",
+            "13",
+            "9",
+            "14"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "36 va 48 sonlarining EKUBi va EKUKi yig‘indisini toping.",
+          "options": [
+            "156",
+            "144",
+            "168",
+            "132"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "8 ga, 12 ga va 15 ga bo‘lganda 3 qoldiq qoladigan eng kichik uch xonali natural sonni toping.",
+          "options": [
+            "117",
+            "120",
+            "243",
+            "123"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "180 sonining nechta natural bo‘luvchisi bor?",
+          "options": [
+            "12",
+            "16",
+            "20",
+            "18"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "210 sonining barcha har xil tub ko‘paytuvchilari yig‘indisini toping.",
+          "options": [
+            "15",
+            "19",
+            "17",
+            "21"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Hisoblang: (3/4 + 5/6) · 24/19",
+          "options": [
+            "1.9999999999999998",
+            "1,5",
+            "3",
+            "4"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Ifodaning qiymatini toping: 1 / (1 + 1 / (2 + 1/3))",
+          "options": [
+            "3/10",
+            "7/10",
+            "10/7",
+            "4/7"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Hisoblang: 0,(27) + 0,1(6)",
+          "options": [
+            "13/33",
+            "29/66",
+            "25/66",
+            "17/45"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Ifodaning qiymatini hisoblang: (4,8 · 0,25 + 1,8) : 0,6",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "4,5"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Sayyoh birinchi kuni yo‘lning 2/5 qismini, ikkinchi kuni esa qolgan yo‘lning 3/4 qismini bosib o‘tdi. Shundan so‘ng yurilmagan 18 km yo‘l qoldi. Jami yo‘l uzunligi necha km?",
+          "options": [
+            "90 km",
+            "100 km",
+            "150 km",
+            "120 km"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Ikki sonning nisbati 5 : 8 ga, ayirmasi esa 27 ga teng. Bu sonlarning yig‘indisini toping.",
+          "options": [
+            "104",
+            "117",
+            "126",
+            "135"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "520 000 so‘m pul 2 : 3 : 5 nisbatda uch kishiga bo‘lib berildi. Eng katta ulush eng kichik ulushdan necha so‘m ko‘p?",
+          "options": [
+            "104 000 so‘m",
+            "208 000 so‘m",
+            "260 000 so‘m",
+            "156 000 so‘m"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Bir xil unumdorlikdagi 6 ta ishchi devorni 15 kunda qurib bitiradi. Xuddi shu devorni 10 ta ishchi necha kunda qurib bitiradi?",
+          "options": [
+            "10 kunda",
+            "12 kunda",
+            "9 kunda",
+            "25 kunda"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Mahsulot narxi avval 20% ga oshirildi, so‘ngra yangi narxi 20% ga arzonlashtirildi. Agar boshlang‘ich narx 250 000 so‘m bo‘lgan bo‘lsa, oxirgi narx necha so‘m bo‘ladi?",
+          "options": [
+            "250 000 so‘m",
+            "240 000 so‘m",
+            "245 000 so‘m",
+            "230 000 so‘m"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Do‘konda kurtka narxiga 15% chegirma qilinganidan so‘ng 340 000 so‘m bo‘ldi. Kurtkaning chegirmadan oldingi narxi necha so‘m bo‘lgan?",
+          "options": [
+            "391 000 so‘m",
+            "385 000 so‘m",
+            "400 000 so‘m",
+            "420 000 so‘m"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Agar A soni B sonidan 25% ga katta bo‘lsa, B soni A sonidan necha foizga kichik?",
+          "options": [
+            "25%",
+            "20%",
+            "15%",
+            "30%"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "300 gramm 20% li tuzli eritmaga 100 gramm toza suv qo‘shildi. Hosil bo‘lgan yangi eritmaning konsentratsiyasi necha foiz bo‘ladi?",
+          "options": [
+            "12%",
+            "16%",
+            "15%",
+            "18%"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "200 gramm 10% li shakar eritmasi bilan 300 gramm 30% li shakar eritmasi aralashtirildi. Hosil bo‘lgan aralashmada shakar necha foizni tashkil qiladi?",
+          "options": [
+            "22%",
+            "20%",
+            "24%",
+            "25%"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Beshta sonning o‘rta arifmetigi 24 ga teng. Bu sonlarga oltinchi son qo‘shilganda, oltita sonning o‘rta arifmetigi 26 ga teng bo‘ldi. Qo‘shilgan sonni toping.",
+          "options": [
+            "28",
+            "32",
+            "38",
+            "36"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "7²⁰²⁶ soni qaysi raqam bilan tugaydi?",
+          "options": [
+            "1",
+            "3",
+            "9",
+            "7"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Kasrni qisqartiring va qiymatini toping: (2¹⁰ · 3⁵) / (6⁴ · 2⁵)",
+          "options": [
+            "6",
+            "3",
+            "12",
+            "18"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Quyidagi kasrlardan qaysi biri eng katta: 5/7, 7/10, 11/15, 19/28?",
+          "options": [
+            "11/15",
+            "5/7",
+            "7/10",
+            "19/28"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Ikki natural sonning EKUBi 14 ga, EKUKi esa 210 ga teng. Agar bu sonlardan biri 42 bo‘lsa, ikkinchi sonni toping.",
+          "options": [
+            "56",
+            "70",
+            "60",
+            "84"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "20 dan katta va 40 dan kichik barcha tub sonlar yig‘indisini toping.",
+          "options": [
+            "111",
+            "121",
+            "130",
+            "120"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Masshtabi 1 : 500 000 bo‘lgan xaritada ikki shahar orasidagi masofa 6,4 sm ga teng. Shaharlar orasidagi haqiqiy masofa necha kilometr?",
+          "options": [
+            "32 km",
+            "3,2 km",
+            "320 km",
+            "64 km"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Sinfdagi 32 nafar o‘quvchidan 20 nafari o‘g‘il bola. Qiz bolalar sinfdagi jami o‘quvchilarning necha foizini tashkil qiladi?",
+          "options": [
+            "32,5%",
+            "40%",
+            "37,5%",
+            "62,5%"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Ketma-ket kelgan 5 ta juft natural sonning yig‘indisi 140 ga teng. Shu sonlarning eng kattasini toping.",
+          "options": [
+            "28",
+            "30",
+            "32",
+            "34"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Bo‘linuvchi 187 ga, to‘liqsiz bo‘linma 13 ga, qoldiq esa 5 ga teng. Bo‘luvchini toping.",
+          "options": [
+            "14",
+            "12",
+            "15",
+            "16"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Yig‘indini hisoblang: 1/(1·2) + 1/(2·3) + 1/(3·4) + ... + 1/(9·10)",
+          "options": [
+            "8/9",
+            "9/10",
+            "10/11",
+            "1/10"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "name": "2-bo‘lim. Tenglamalar, tengsizliklar va matnli masalalar (harakat, ish, yosh)",
+      "questions": [
+        {
+          "q": "Tenglamani yeching: 3(2x − 5) − 2(x + 4) = 17",
+          "options": [
+            "10",
+            "8",
+            "9",
+            "12"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Tenglamani yeching: (x + 3)/4 − (x − 1)/6 = 2",
+          "options": [
+            "11",
+            "13",
+            "15",
+            "9"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "|2x − 6| = 10 tenglama ildizlarining yig‘indisini toping.",
+          "options": [
+            "6",
+            "4",
+            "8",
+            "10"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "{ 3x + 2y = 29; 5x − 2y = 11 } tenglamalar sistemasidan x · y ko‘paytmani toping.",
+          "options": [
+            "28",
+            "35",
+            "30",
+            "42"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "−7 < 2x − 3 ≤ 9 qo‘sh tengsizlikning nechta butun yechimi bor?",
+          "options": [
+            "8",
+            "7",
+            "9",
+            "6"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "(3x − 2)/5 > (x + 4)/3 tengsizlikni qanoatlantiruvchi eng kichik natural sonni toping.",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "x² − 9x + 14 = 0 kvadrat tenglama ildizlari kvadratlarining yig‘indisini toping.",
+          "options": [
+            "53",
+            "49",
+            "65",
+            "81"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Orasidagi masofa 450 km bo‘lgan ikki shahardan bir vaqtda bir-biriga qarab 65 km/soat va 85 km/soat tezliklar bilan ikkita avtomobil yo‘lga chiqdi. Ular necha soatdan keyin uchrashadi?",
+          "options": [
+            "2,5 soatdan keyin",
+            "3,5 soatdan keyin",
+            "3 soatdan keyin",
+            "4 soatdan keyin"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Velosipedchi 18 km/soat tezlik bilan yo‘lga chiqdi. Oradan 2 soat o‘tgach, uning ortidan 45 km/soat tezlik bilan mototsiklchi quvib chiqdi. Mototsiklchi necha daqiqadan keyin velosipedchiga yetib oladi?",
+          "options": [
+            "60 daqiqadan keyin",
+            "80 daqiqadan keyin",
+            "90 daqiqadan keyin",
+            "75 daqiqadan keyin"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Avtomobil butun yo‘lning birinchi yarmini 60 km/soat tezlik bilan, ikkinchi yarmini esa 90 km/soat tezlik bilan bosib o‘tdi. Avtomobilning butun yo‘ldagi o‘rtacha tezligini toping.",
+          "options": [
+            "75 km/soat",
+            "72 km/soat",
+            "70 km/soat",
+            "78 km/soat"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Katerning turg‘un suvdagi tezligi 22 km/soat, daryo oqimining tezligi esa 3 km/soat. Kater oqim bo‘yicha 3 soat va oqimga qarshi 2 soat suzsa, jami necha kilometr masofani bosib o‘tadi?",
+          "options": [
+            "110 km",
+            "113 km",
+            "115 km",
+            "120 km"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Uzunligi 240 metr bo‘lgan poyezd 72 km/soat tezlik bilan harakatlanib, uzunligi 360 metr bo‘lgan ko‘prikdan to‘liq o‘tib ketishi uchun necha sekund kerak bo‘ladi?",
+          "options": [
+            "18 sekund",
+            "24 sekund",
+            "30 sekund",
+            "36 sekund"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Ali bir ishni yakka o‘zi 12 soatda, Vali esa xuddi shu ishni 24 soatda bajaradi. Agar ular birgalikda ishlashsa, bu ishni necha soatda tugatishadi?",
+          "options": [
+            "6 soatda",
+            "9 soatda",
+            "10 soatda",
+            "8 soatda"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Birinchi traktor dalani 10 soatda, ikkinchisi esa 15 soatda haydab bo‘ladi. Ular 4 soat birgalikda ishlaganidan so‘ng birinchi traktor ishni to‘xtatdi. Qolgan qismini ikkinchi traktor yakka o‘zi necha soatda haydab tugatadi?",
+          "options": [
+            "5 soatda",
+            "3 soatda",
+            "4 soatda",
+            "6 soatda"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Birinchi quvur bo‘sh hovuzni 6 soatda to‘ldiradi, ikkinchi quvur esa to‘la hovuzni 12 soatda bo‘shatadi. Agar ikkala quvur bir vaqtda ochib qo‘yilsa, bo‘sh hovuz necha soatda to‘ladi?",
+          "options": [
+            "8 soatda",
+            "9 soatda",
+            "18 soatda",
+            "12 soatda"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Ota o‘g‘lidan 28 yosh katta. 4 yildan keyin otaning yoshi o‘g‘lining yoshidan 3 marta katta bo‘ladi. O‘g‘il hozir necha yoshda?",
+          "options": [
+            "8 yoshda",
+            "12 yoshda",
+            "14 yoshda",
+            "10 yoshda"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Hozir ona 38 yoshda, qizi esa 14 yoshda. Necha yil oldin onaning yoshi qizining yoshidan 4 marta katta bo‘lgan?",
+          "options": [
+            "4 yil oldin",
+            "8 yil oldin",
+            "6 yil oldin",
+            "10 yil oldin"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Aka, uka va singilning hozirgi yoshlari yig‘indisi 31 ga teng. 3 yildan keyin ularning yoshlari yig‘indisi nechaga teng bo‘ladi?",
+          "options": [
+            "34",
+            "37",
+            "43",
+            "40"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Hovlida tovuqlar va qo‘ylar yuribdi. Ularning boshlari soni jami 24 ta, oyoqlari soni esa 68 ta. Hovlida nechta qo‘y bor?",
+          "options": [
+            "8",
+            "12",
+            "14",
+            "10"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "30 ta savoldan iborat olimpiadada har bir to‘g‘ri javob uchun 5 ball qo‘shiladi, har bir noto‘g‘ri javob uchun 2 ball ayriladi. Barcha savollarga javob berib 94 ball to‘plagan o‘quvchi nechta savolni to‘g‘ri yechgan?",
+          "options": [
+            "20",
+            "24",
+            "22",
+            "25"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Kassada faqat 5 000 so‘mlik va 10 000 so‘mlik jami 25 ta qog‘oz pul bor. Ularning umumiy qiymati 185 000 so‘m bo‘lsa, kassada nechta 10 000 so‘mlik pul bor?",
+          "options": [
+            "10",
+            "13",
+            "15",
+            "12"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Ikki xonali sonning raqamlari yig‘indisi 11 ga teng. Agar uning raqamlari o‘rnini almashtirsak, berilgan sondan 27 ga kichik son hosil bo‘ladi. Dastlabki sonni toping.",
+          "options": [
+            "47",
+            "74",
+            "65",
+            "83"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "To‘g‘ri to‘rtburchakning bo‘yi enidan 5 sm uzun, perimetri esa 46 sm ga teng. Bu to‘g‘ri to‘rtburchakning yuzasini toping.",
+          "options": [
+            "126 sm²",
+            "112 sm²",
+            "130 sm²",
+            "140 sm²"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "a parametrining qaysi qiymatida (a − 4)x = 12 tenglama yechimga ega bo‘lmaydi?",
+          "options": [
+            "0",
+            "-4",
+            "4",
+            "12"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Yangi uzilgan olmaning 80% ini suv tashkil qiladi, quritilgan olmada esa 20% suv bo‘ladi. 100 kg yangi olmadan necha kilogramm quritilgan olma olish mumkin?",
+          "options": [
+            "20 kg",
+            "30 kg",
+            "40 kg",
+            "25 kg"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "O‘quvchi kitobning 1/3 qismini va yana 12 betini o‘qiganidan so‘ng, kitobning roppa-rosa yarmi o‘qilmay qoldi. Kitob jami necha betdan iborat?",
+          "options": [
+            "60 bet",
+            "84 bet",
+            "96 bet",
+            "72 bet"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Piyoda uydan maktabga 4 km/soat tezlik bilan yursa darsga 15 daqiqa kechikadi, 6 km/soat tezlik bilan yursa 5 daqiqa erta yetib boradi. Uydan maktabgacha bo‘lgan masofa necha km?",
+          "options": [
+            "4 km",
+            "3 km",
+            "5 km",
+            "6 km"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Proporsiyadan x ni toping: (2x + 1) : 5 = (x + 4) : 3",
+          "options": [
+            "13",
+            "15",
+            "17",
+            "19"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Uch do‘st sovg‘a uchun jami 180 000 so‘m pul yig‘ishdi. Ikkinchi do‘st birinchisidan 2 marta ko‘p, uchinchisi esa ikkinchisidan 20 000 so‘m ko‘p pul berdi. Birinchi do‘st necha so‘m bergan?",
+          "options": [
+            "28 000 so‘m",
+            "36 000 so‘m",
+            "32 000 so‘m",
+            "40 000 so‘m"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "{ 5x − 3 ≥ 2x + 9; 4x + 1 < 3x + 9 } tengsizliklar sistemasining barcha butun yechimlari yig‘indisini toping.",
+          "options": [
+            "18",
+            "25",
+            "22",
+            "30"
+          ],
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "name": "3-bo‘lim. Geometriya (uchburchak, to‘rtburchak, aylana, yuza va perimetr)",
+      "questions": [
+        {
+          "q": "Qo‘shni burchaklarning nisbati 2 : 7 ga teng. Bu burchaklarning kichigini toping.",
+          "options": [
+            "40°",
+            "20°",
+            "50°",
+            "140°"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Ikki parallel to‘g‘ri chiziq uchinchi to‘g‘ri chiziq bilan kesishishidan hosil bo‘lgan ichki bir tomonli burchaklardan biri ikkinchisidan 36° ga katta. Katta burchakni toping.",
+          "options": [
+            "72°",
+            "96°",
+            "108°",
+            "114°"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Uchburchakning ichki burchaklari 3 : 4 : 5 nisbatda. Uchburchakning eng katta burchagini toping.",
+          "options": [
+            "60°",
+            "80°",
+            "90°",
+            "75°"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Uchburchakning ikkita ichki burchagi 48° va 67° ga teng. Uchinchi uchidagi tashqi burchak necha gradus?",
+          "options": [
+            "65°",
+            "115°",
+            "105°",
+            "125°"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Teng yonli uchburchakning uchidagi burchagi 52° ga teng. Uning asosidagi burchagini toping.",
+          "options": [
+            "64°",
+            "52°",
+            "62°",
+            "76°"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Teng yonli uchburchakning yon tomoni 13 sm, asosi esa 10 sm ga teng. Uchburchakning yuzasini toping.",
+          "options": [
+            "60 sm²",
+            "65 sm²",
+            "120 sm²",
+            "50 sm²"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Uchburchakning ikkita tomoni 7 sm va 11 sm ga teng. Uchinchi tomonining uzunligi eng ko‘pi bilan necha sm (butun son) bo‘lishi mumkin?",
+          "options": [
+            "17 sm",
+            "15 sm",
+            "16 sm",
+            "18 sm"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "To‘g‘ri burchakli uchburchakning gipotenuzasi 25 sm, bir kateti esa 15 sm ga teng. Ikkinchi katet uzunligini toping.",
+          "options": [
+            "10 sm",
+            "20 sm",
+            "18 sm",
+            "22 sm"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Katetlari 12 sm va 16 sm bo‘lgan to‘g‘ri burchakli uchburchakning gipotenuzasiga tushirilgan medianasi necha santimetr?",
+          "options": [
+            "8 sm",
+            "14 sm",
+            "20 sm",
+            "10 sm"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "To‘g‘ri burchakli uchburchakning gipotenuzasi 18 sm, o‘tkir burchaklaridan biri esa 30° ga teng. 30° li burchak qarshisida yotgan katet uzunligini toping.",
+          "options": [
+            "6 sm",
+            "12 sm",
+            "9 sm",
+            "15 sm"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Tomonlari 8 sm, 10 sm va 14 sm bo‘lgan uchburchakning o‘rta chiziqlaridan hosil bo‘lgan uchburchak perimetrini toping.",
+          "options": [
+            "12 sm",
+            "24 sm",
+            "16 sm",
+            "32 sm"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Perimetri 24 sm, gipotenuzasi 10 sm bo‘lgan to‘g‘ri burchakli uchburchakning yuzasini toping.",
+          "options": [
+            "20 sm²",
+            "30 sm²",
+            "48 sm²",
+            "24 sm²"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Kvadratning perimetri 36 sm ga teng. Bu kvadratning yuzasini toping.",
+          "options": [
+            "64 sm²",
+            "81 sm²",
+            "72 sm²",
+            "144 sm²"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Kvadratning diagonali 8 sm ga teng. Kvadratning yuzasi necha sm²?",
+          "options": [
+            "16 sm²",
+            "48 sm²",
+            "32 sm²",
+            "64 sm²"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "To‘g‘ri to‘rtburchakning bo‘yi 30% ga uzaytirilib, eni 10% ga qisqartirildi. Uning yuzasi necha foizga ortadi?",
+          "options": [
+            "20% ga",
+            "17% ga",
+            "15% ga",
+            "23% ga"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Tomonlari 9 sm va 12 sm bo‘lgan to‘g‘ri to‘rtburchakning diagonali necha santimetr?",
+          "options": [
+            "14 sm",
+            "16 sm",
+            "15 sm",
+            "21 sm"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Parallelogrammning bir tomoniga yopishgan ikkita burchagi 1 : 3 nisbatda. Parallelogrammning o‘tmas burchagini toping.",
+          "options": [
+            "135°",
+            "45°",
+            "120°",
+            "150°"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Parallelogrammning qo‘shni tomonlari 10 sm va 12 sm, ular orasidagi burchak esa 30° ga teng. Parallelogrammning yuzasini toping.",
+          "options": [
+            "30 sm²",
+            "80 sm²",
+            "120 sm²",
+            "60 sm²"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Rombning diagonallari 12 sm va 16 sm ga teng. Rombning perimetrini toping.",
+          "options": [
+            "28 sm",
+            "48 sm",
+            "56 sm",
+            "40 sm"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Diagonallari 14 sm va 18 sm bo‘lgan rombning yuzasini toping.",
+          "options": [
+            "64 sm²",
+            "112 sm²",
+            "126 sm²",
+            "252 sm²"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Trapetsiyaning o‘rta chizig‘i 16 sm, kichik asosi esa 11 sm ga teng. Trapetsiyaning katta asosini toping.",
+          "options": [
+            "18 sm",
+            "21 sm",
+            "22 sm",
+            "27 sm"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Asoslari 8 sm va 14 sm, balandligi 6 sm bo‘lgan trapetsiyaning yuzasini toping.",
+          "options": [
+            "44 sm²",
+            "66 sm²",
+            "56 sm²",
+            "132 sm²"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Doiraning yuzasi 49π sm² ga teng. Shu doirani chegaralab turgan aylananing uzunligini toping.",
+          "options": [
+            "14π sm",
+            "7π sm",
+            "21π sm",
+            "28π sm"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Doiraning radiusi 3 marta orttirilsa, uning yuzasi necha marta ortadi?",
+          "options": [
+            "9 marta",
+            "3 marta",
+            "6 marta",
+            "12 marta"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Aylanaga ichki chizilgan burchak 38° ga teng. Xuddi shu yoyga tiralgan markaziy burchakni toping.",
+          "options": [
+            "19°",
+            "57°",
+            "104°",
+            "76°"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Radiusi 6 sm, markaziy burchagi esa 60° bo‘lgan doira sektorining yuzasini toping.",
+          "options": [
+            "6π sm²",
+            "3π sm²",
+            "12π sm²",
+            "18π sm²"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Qavariq oltiburchakning barcha ichki burchaklari yig‘indisi necha gradusga teng?",
+          "options": [
+            "540°",
+            "900°",
+            "1080°",
+            "720°"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Ikkita o‘xshash uchburchakning mos tomonlari 2 : 5 nisbatda. Kichik uchburchakning yuzasi 16 sm² bo‘lsa, katta uchburchakning yuzasini toping.",
+          "options": [
+            "40 sm²",
+            "64 sm²",
+            "100 sm²",
+            "80 sm²"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Kubning barcha qirralari uzunliklari yig‘indisi 60 sm ga teng. Kubning to‘la sirti yuzasini toping.",
+          "options": [
+            "100 sm²",
+            "125 sm²",
+            "150 sm²",
+            "216 sm²"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Tomoni 10 sm bo‘lgan kvadratning ichiga eng katta aylana ichki chizildi. Kvadratning aylanadan tashqaridagi qismi yuzasini toping (π ≈ 3 deb oling).",
+          "options": [
+            "15 sm²",
+            "25 sm²",
+            "21,5 sm²",
+            "30 sm²"
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "name": "4-bo‘lim. Mantiqiy fikrlash, sonli ketma-ketliklar va kombinatorika",
+      "questions": [
+        {
+          "q": "Ketma-ketlikdagi keyingi sonni toping: 4, 7, 12, 19, 28, ...",
+          "options": [
+            "35",
+            "37",
+            "39",
+            "41"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Qonuniyatni aniqlab, so‘roq o‘rnidagi sonni toping: 2, 5, 11, 23, 47, ?",
+          "options": [
+            "93",
+            "94",
+            "95",
+            "97"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Sonli ketma-ketlikning navbatdagi hadini toping: 1, 3, 4, 7, 11, 18, 29, ...",
+          "options": [
+            "40",
+            "47",
+            "45",
+            "51"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Ketma-ketlikda tushirib qoldirilgan sonni toping: 3, 9, 7, 21, 19, 57, ?",
+          "options": [
+            "59",
+            "171",
+            "55",
+            "53"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Ketma-ketlik qonuniyatiga ko‘ra keyingi sonni toping: 0, 7, 26, 63, 124, ...",
+          "options": [
+            "215",
+            "185",
+            "216",
+            "225"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "5, 9, 13, 17, ... arifmetik progressiyaning 20-hadini toping.",
+          "options": [
+            "77",
+            "85",
+            "81",
+            "89"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Yig‘indini toping: 1 + 3 + 5 + ... + 49",
+          "options": [
+            "575",
+            "625",
+            "600",
+            "650"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "1, 2, 3, 4, 5 raqamlaridan raqamlari takrorlanmaydigan nechta uch xonali juft son tuzish mumkin?",
+          "options": [
+            "18",
+            "24",
+            "36",
+            "48"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Uchrashuvda 12 nafar kishi bir-biri bilan bir martadan qo‘l berib ko‘rishdi. Jami nechta qo‘l berib ko‘rishish bo‘lgan?",
+          "options": [
+            "66",
+            "60",
+            "72",
+            "132"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "7 nafar o‘quvchidan 3 kishilik navbatchilar guruhini necha xil usulda tanlab olish mumkin?",
+          "options": [
+            "21",
+            "42",
+            "210",
+            "35"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "A shahardan B shaharga 4 ta, B shahardan C shaharga 3 ta, shuningdek A shahardan to‘g‘ridan-to‘g‘ri C shaharga 2 ta yo‘l bor. A shahardan C shaharga necha xil usulda borish mumkin?",
+          "options": [
+            "9",
+            "12",
+            "24",
+            "14"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "“KITOB” so‘zidagi barcha harflarning o‘rnini almashtirib, nechta har xil 5 harfli so‘z (ma’nosi bo‘lishi shart emas) tuzish mumkin?",
+          "options": [
+            "25",
+            "120",
+            "60",
+            "100"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Qorong‘i xonadagi javonda 8 ta oq, 6 ta qora va 5 ta ko‘k paypoq aralashib yotibdi. Qaramasdan eng kamida nechta paypoq olinganda, ularning orasida albatta bir xil rangdagi juft paypoq bo‘ladi?",
+          "options": [
+            "4",
+            "3",
+            "7",
+            "10"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Qutida 10 ta qizil, 8 ta ko‘k va 5 ta sariq shar bor. Qaramasdan eng kamida nechta shar olinganda, ularning orasida albatta kamida bitta qizil shar bo‘ladi?",
+          "options": [
+            "11",
+            "13",
+            "15",
+            "14"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Qutida 5 ta oq va 7 ta qora shar bor. Qutidan qaramasdan olingan bitta sharning oq rangda chiqish ehtimoli nechaga teng?",
+          "options": [
+            "5/7",
+            "7/12",
+            "1/2",
+            "5/12"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Olti yoqli o‘yin kubigi bir marta tashlanganda, 4 dan katta son tushish ehtimoli qancha?",
+          "options": [
+            "1/6",
+            "1/2",
+            "2/3",
+            "1/3"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Sinfdagi 35 nafar o‘quvchidan 22 nafari ingliz tilini, 18 nafari rus tilini biladi, 3 nafari esa bu tillarning hech birini bilmaydi. Necha nafar o‘quvchi har ikkala tilni biladi?",
+          "options": [
+            "8",
+            "5",
+            "6",
+            "10"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Agar bugun haftaning chorshanba kuni bo‘lsa, roppa-rosa 100 kundan keyin haftaning qaysi kuni bo‘ladi?",
+          "options": [
+            "Payshanba",
+            "Shanba",
+            "Dushanba",
+            "Juma"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Soat roppa-rosa 04:00 ni ko‘rsatib turganda, soat va minut millari orasidagi kichik burchak necha gradus bo‘ladi?",
+          "options": [
+            "90°",
+            "120°",
+            "135°",
+            "150°"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Soat 03:30 ni ko‘rsatayotganda, soat va minut millari orasidagi o‘tkir burchak necha gradusga teng?",
+          "options": [
+            "60°",
+            "75°",
+            "85°",
+            "90°"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Agar yangi amal a ⊗ b = a² − 2b + 3 qoidasi bilan aniqlangan bo‘lsa, 5 ⊗ 4 ning qiymatini toping.",
+          "options": [
+            "20",
+            "17",
+            "19",
+            "23"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Ikki xonali AB va BA sonlari uchun AB + BA = 132 va A − B = 4 shartlari bajarilsa, A · B ko‘paytmani toping.",
+          "options": [
+            "32",
+            "28",
+            "35",
+            "36"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Chipta olish navbatida Dilshod oldindan hisoblaganda 9-o‘rinda, oxiridan hisoblaganda esa 14-o‘rinda turibdi. Navbatda jami nechta odam bor?",
+          "options": [
+            "21",
+            "23",
+            "24",
+            "22"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "Anvar Boburdan baland, lekin Sardordan past. Jasur Boburdan past, ammo Timurdan baland. Bu besh do‘st orasida bo‘yi eng balandi kim?",
+          "options": [
+            "Anvar",
+            "Sardor",
+            "Bobur",
+            "Jasur"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Shilliqqurt balandligi 12 metr bo‘lgan daraxt tanasiga kunduzi 3 metr yuqoriga ko‘tariladi, kechasi esa 2 metr pastga sirg‘alib tushadi. U nechanchi kuni daraxt uchiga yetib oladi?",
+          "options": [
+            "10-kuni",
+            "9-kuni",
+            "11-kuni",
+            "12-kuni"
+          ],
+          "answer": "A"
+        },
+        {
+          "q": "Yog‘och xodani 4 bo‘lakka arralash uchun 12 daqiqa vaqt sarflandi. Xuddi shunday xodani 7 bo‘lakka arralash uchun necha daqiqa kerak bo‘ladi?",
+          "options": [
+            "18 daqiqa",
+            "21 daqiqa",
+            "28 daqiqa",
+            "24 daqiqa"
+          ],
+          "answer": "D"
+        },
+        {
+          "q": "9 ta bir xil ko‘rinishdagi tangadan 1 tasi soxta bo‘lib, u qolganlaridan yengilroq. Ikki pallali tarozida qadoq toshlarsiz eng kamida necha marta tortish orqali soxta tangani aniq topish mumkin?",
+          "options": [
+            "3 marta",
+            "4 marta",
+            "2 marta",
+            "1 marta"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "3 × 3 o‘lchamli katakli kvadrat chizmasida jami nechta (turli o‘lchamdagi) kvadrat bor?",
+          "options": [
+            "9",
+            "12",
+            "14",
+            "16"
+          ],
+          "answer": "C"
+        },
+        {
+          "q": "Shaxmat turnirida har bir qatnashchi qolgan barcha ishtirokchilar bilan bittadan o‘yin o‘tkazdi. Agar turnirda jami 45 ta o‘yin o‘ynalgan bo‘lsa, unda nechta shaxmatchi qatnashgan?",
+          "options": [
+            "9",
+            "10",
+            "11",
+            "15"
+          ],
+          "answer": "B"
+        },
+        {
+          "q": "Akmal, Behruz va Sardordan faqat bittasi musobaqa g‘olibi bo‘ldi. Ularning g‘olib haqidagi gaplari: Akmal — «G‘olib men emasman», Behruz — «Sardor g‘olib bo‘lmadi», Sardor — «Men g‘olib bo‘ldim». Agar uchala fikrdan faqat bittasi rost bo‘lsa, musobaqada kim g‘olib chiqqan?",
+          "options": [
+            "Behruz",
+            "Sardor",
+            "Akmal",
+            "Aniqlab bo‘lmaydi"
+          ],
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}

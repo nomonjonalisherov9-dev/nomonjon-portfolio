@@ -1,0 +1,1005 @@
+{
+  "moduleTitle": "2-bo‘lim. O‘zbekiston Respublikasi Konstitutsiyasi (II qism: Davlat hokimiyati, Oliy Majlis, Prezident, Vazirlar Mahkamasi va Sud)",
+  "questions": [
+    {
+      "q": "O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi qaysi birliklardan iborat?",
+      "options": [
+        "Viloyatlar, tumanlar, shaharlar, shaharchalar, qishloqlar, ovullar, shuningdek Qoraqalpog‘iston Respublikasidan",
+        "Faqat viloyatlar, Toshkent shahri va Qoraqalpog‘iston Respublikasidan",
+        "Tumanlar, mahallalar, shaharchalar va iqtisodiy zonalardan",
+        "Respublika, viloyatlar va muxtor okruglardan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Qoraqalpog‘iston Respublikasining davlat-huquqiy maqomi O‘zbekiston Respublikasi Konstitutsiyasida qanday belgilangan?",
+      "options": [
+        "O‘zbekiston Respublikasi tarkibiga kiruvchi oddiy ma’muriy viloyat",
+        "O‘zbekiston Respublikasi tarkibiga kiruvchi suveren respublika",
+        "O‘zbekiston Respublikasi bilan konfederativ shartnoma asosidagi mustaqil davlat",
+        "Alohida iqtisodiy maqomga ega maxsus hududiy birlik"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Qoraqalpog‘iston Respublikasining suvereniteti kim tomonidan muhofaza etiladi?",
+      "options": [
+        "Faqat Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi tomonidan",
+        "Birlashgan Millatlar Tashkiloti tomonidan",
+        "O‘zbekiston Respublikasi tomonidan",
+        "O‘zbekiston Respublikasi Oliy sudi tomonidan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qoraqalpog‘iston Respublikasi O‘zbekiston Respublikasi tarkibidan qanday tartibda ajralib chiqish huquqiga ega?",
+      "options": [
+        "Vazirlar Kengashining qarori asosida",
+        "Oliy Majlis Senatining roziligi bilan Prezident farmoni asosida",
+        "Jo‘qorg‘i Kenges deputatlarining oddiy ko‘pchilik ovozi bilan",
+        "Qoraqalpog‘iston Respublikasi xalqining umumiy referendumi asosida"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Qoraqalpog‘iston Respublikasining Konstitutsiyasi va qonunlari qaysi hujjatlarga zid bo‘lishi mumkin emas?",
+      "options": [
+        "O‘zbekiston Respublikasining Konstitutsiyasi va qonunlariga",
+        "Vazirlar Mahkamasining barcha farmoyishlariga",
+        "Faqat xalqaro shartnomalarga",
+        "Viloyat hokimlarining qarorlariga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi qonunlarining Qoraqalpog‘iston Respublikasi hududida amal qilishi qanday tartibda belgilanadi?",
+      "options": [
+        "Faqat Jo‘qorg‘i Kenges tomonidan ratifikatsiya qilingandan keyin kuchga kiradi",
+        "Qoraqalpog‘iston Respublikasi hududida ham majburiydir",
+        "Faqat soliq va mudofaa masalalarida majburiydir",
+        "Qoraqalpog‘iston Vazirlar Kengashi tasdiqlagan taqdirdagina amal qiladi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi bilan Qoraqalpog‘iston Respublikasi o‘rtasidagi o‘zaro munosabatlar qanday hujjatlar doirasida tartibga solinadi?",
+      "options": [
+        "Faqat Prezident farmoyishlari bilan",
+        "Mahalliy Kengashlar qarorlari bilan",
+        "O‘zbekiston Respublikasi Konstitutsiyasi doirasida ikki tomonlama shartnomalar va bitimlar bilan",
+        "Vazirlar Mahkamasining yillik reglamentlari bilan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi va Qoraqalpog‘iston Respublikasi o‘rtasidagi nizolar qanday yo‘l bilan hal etiladi?",
+      "options": [
+        "Faqat xalqaro arbitraj sudida",
+        "Tashqi ishlar vazirligi vositachiligida",
+        "Viloyatlararo kengash ovoz berishi orqali",
+        "Murosaga keltiruvchi tartibotlar yo‘li bilan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Qoraqalpog‘iston Respublikasining hududi va chegaralari uning roziligisiz o‘zgartirilishi mumkinmi?",
+      "options": [
+        "Yo‘q, Qoraqalpog‘iston Respublikasining hududi va chegaralari uning roziligisiz o‘zgartirilishi mumkin emas",
+        "Ha, Oliy Majlisning bir tomonlama qarori bilan o‘zgartirilishi mumkin",
+        "Ha, Vazirlar Mahkamasi taklifi bilan o‘zgartirilishi mumkin",
+        "Ha, qo‘shni viloyat Kengashlari qarori bilan o‘zgartirilishi mumkin"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Qoraqalpog‘iston Respublikasi o‘zining ma’muriy-hududiy tuzilishi masalalarini qay tarzda hal etadi?",
+      "options": [
+        "Faqat O‘zbekiston Respublikasi Prezidentining ruxsati bilan",
+        "Mustaqil ravishda hal etadi",
+        "Oliy Majlis Senatining majburiy qarori bilan",
+        "Vazirlar Mahkamasining roziligi bilan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Oliy Majlisi davlat hokimiyati tizimida qanday organ hisoblanadi?",
+      "options": [
+        "Oliy ijro etuvchi organ",
+        "Oliy nazorat-taftish organi",
+        "Oliy davlat vakillik organi bo‘lib, qonun chiqaruvchi hokimiyatni amalga oshiradi",
+        "Sud va prokuratura organlarini boshqaruvchi ma’muriy organ"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi nechta deputatdan iborat?",
+      "options": [
+        "100 nafar deputatdan",
+        "120 nafar deputatdan",
+        "135 nafar deputatdan",
+        "150 nafar deputatdan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "2023-yilgi yangi tahrirdagi Konstitutsiyaga muvofiq Qonunchilik palatasi deputatlari qanday saylov tizimi asosida saylanadi?",
+      "options": [
+        "Aralash (majoritar va proporsional) saylov tizimi asosida",
+        "Faqat bir mandatli okruglar bo‘yicha majoritar tizim asosida",
+        "Faqat partiya ro‘yxatlari bo‘yicha proporsional tizim asosida",
+        "Mahalliy Kengashlar tomonidan bilvosita saylov yo‘li bilan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Yangi tahrirdagi Konstitutsiyaga ko‘ra, Oliy Majlis Senati a’zolari (senatorlar) soni jami necha nafardan iborat etib belgilangan?",
+      "options": [
+        "100 nafar",
+        "65 nafar",
+        "84 nafar",
+        "56 nafar"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Oliy Majlis Senatiga Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahridan necha nafardan senator saylanadi?",
+      "options": [
+        "6 nafardan",
+        "5 nafardan",
+        "4 nafardan",
+        "3 nafardan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Oliy Majlis Senatining necha nafar a’zosi Prezident tomonidan fan, san’at, adabiyot, ishlab chiqarish sohalarida hamda davlat va jamiyat faoliyatining boshqa tarmoqlarida katta amaliy tajribaga ega bo‘lgan hamda alohida xizmat ko‘rsatgan fuqarolar orasidan tayinlanadi?",
+      "options": [
+        "16 nafari",
+        "12 nafari",
+        "10 nafari",
+        "9 nafari"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining va Senatining vakolat muddati necha yil?",
+      "options": [
+        "5 yil",
+        "7 yil",
+        "4 yil",
+        "6 yil"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Oliy Majlis Qonunchilik palatasi deputati hamda Senat a’zosi bo‘lish uchun nomzodga qo‘yiladigan yosh va yashash muddati talabi qanday?",
+      "options": [
+        "Saylov kuniga qadar 21 yoshga to‘lgan, kamida 3 yil muqim yashagan",
+        "Saylov kuniga qadar 25 yoshga to‘lgan hamda kamida 5 yil O‘zbekiston hududida muqim yashayotgan",
+        "Saylov kuniga qadar 30 yoshga to‘lgan hamda kamida 10 yil muqim yashagan",
+        "Saylov kuniga qadar 35 yoshga to‘lgan hamda kamida 5 yil muqim yashagan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Ayni bir shaxs bir vaqtning o‘zida Qonunchilik palatasi deputati va Senat a’zosi bo‘lishi mumkinmi?",
+      "options": [
+        "Ha, palatalar raislari ruxsati bilan mumkin",
+        "Ha, agar u qo‘mita raisi bo‘lmasa mumkin",
+        "Yo‘q, ayni bir shaxs bir vaqtning o‘zida ham deputat, ham senator bo‘lishi mumkin emas",
+        "Faqat favqulodda holat davrida mumkin"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Qonunchilik palatasi deputatlari o‘z vakolatlari davrida qaysi haq to‘lanadigan faoliyat turlari bilan shug‘ullanishlari mumkin?",
+      "options": [
+        "Tijorat banklari boshqaruvi a’zoligi bilan",
+        "Tadbirkorlik va davlat boshqaruvi organlaridagi rahbarlik bilan",
+        "Advokatlik va notarial faoliyat bilan",
+        "Ilmiy, ijodiy va pedagogik faoliyatdan tashqari boshqa haq to‘lanadigan lavozimni egallashlari mumkin emas"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Qonunchilik palatasi Spikeri va Senat Raisi lavozimlariga nisbatan konstitutsiyaviy cheklov qanday?",
+      "options": [
+        "Ayni bir shaxs surunkasiga ikki muddatdan ortiq Spiker yoki Senat Raisi etib saylanishi mumkin emas",
+        "Ayni bir shaxs faqat bir muddatga saylanishi mumkin",
+        "Muddatlar soni cheklanmagan",
+        "Uch muddatdan ortiq saylanishi mumkin emas"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Vakolati tugashi munosabati bilan iste’foga chiqqan O‘zbekiston Respublikasi Prezidentining parlamentdagi maqomi Konstitutsiyada qanday belgilangan?",
+      "options": [
+        "Qonunchilik palatasining doimiy maslahatchisi bo‘ladi",
+        "Umrbod Oliy Majlis Senati a’zosi lavozimini egallaydi",
+        "Avtomatik ravishda Senat Raisi o‘rinbosari bo‘ladi",
+        "Parlament a’zosi maqomiga ega bo‘lmaydi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri Oliy Majlis Qonunchilik palatasining mutlaq vakolatiga kiradi?",
+      "options": [
+        "Konstitutsiyaviy sud sudyalarini saylash",
+        "Bosh prokuror lavozimiga nomzodni ma’qullash",
+        "O‘zbekiston Respublikasi Bosh vaziri nomzodini ko‘rib chiqish va ma’qullash",
+        "Mahalliy Kengashlarning qonunchilikka zid qarorlarini bekor qilish"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "2023-yilgi Konstitutsiyaga muvofiq Vazirlar Mahkamasi a’zoligiga nomzodlarni ko‘rib chiqish va ma’qullash qaysi organning mutlaq vakolatiga o‘tkazilgan?",
+      "options": [
+        "Oliy Majlis Senatining",
+        "Konstitutsiyaviy sudning",
+        "Markaziy saylov komissiyasining",
+        "Oliy Majlis Qonunchilik palatasining"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Davlat budjetining ijro etilishi ustidan nazoratni amalga oshirish hamda Hisob palatasining hisobotini ko‘rib chiqish qaysi organning mutlaq vakolatiga kiradi?",
+      "options": [
+        "Oliy Majlis Qonunchilik palatasining",
+        "Oliy Majlis Senatining",
+        "Oliy sud Plenumining",
+        "Markaziy bank boshqaruvining"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri Oliy Majlis Senatining mutlaq vakolatiga kiradi?",
+      "options": [
+        "Bosh vazir nomzodini ma’qullash",
+        "Prezident taqdimiga binoan Konstitutsiyaviy sud, Oliy sud va Sudyalar oliy kengashi rahbarlarini saylash",
+        "Vazirlar Mahkamasining har yilgi ma’ruzasini yakka tartibda eshitish",
+        "Deputatlik so‘rovi yuborish tartibini tasdiqlash"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Bosh prokuror va Hisob palatasi raisi lavozimlariga nomzodlarni ko‘rib chiqish hamda ma’qullash qaysi organning mutlaq vakolati hisoblanadi?",
+      "options": [
+        "Qonunchilik palatasining",
+        "Sudyalar oliy kengashining",
+        "Oliy Majlis Senatining",
+        "Vazirlar Mahkamasining"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Mahalliy davlat hokimiyati vakillik organlarining (xalq deputatlari Kengashlarining) qonunchilikka zid qarorlarini bekor qilish vakolati kimga tegishli?",
+      "options": [
+        "Qonunchilik palatasi Spikeriga",
+        "Bosh prokurorga",
+        "Vazirlar Mahkamasiga",
+        "Oliy Majlis Senatiga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining xorijiy davlatlardagi diplomatik va boshqa vakillarini tayinlash hamda chaqirib olish masalalarini qaysi palata ko‘rib chiqadi?",
+      "options": [
+        "Oliy Majlis Senati",
+        "Oliy Majlis Qonunchilik palatasi",
+        "Ikkala palata qo‘shma majlisida",
+        "Faqat Tashqi ishlar vazirligi hay’ati"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Yangi tahrirdagi Konstitutsiyaning 98-moddasiga ko‘ra, qonunchilik tashabbusi huquqiga ega bo‘lgan yangi subyekt kim?",
+      "options": [
+        "Markaziy bank boshqaruvi",
+        "Saylov huquqiga ega bo‘lgan, yuz ming nafardan kam bo‘lmagan O‘zbekiston fuqarolari",
+        "Xalq deputatlari tuman Kengashlari",
+        "O‘zbekiston Respublikasi Savdo-sanoat palatasi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Quyidagilardan qaysi biri Konstitutsiyaga muvofiq qonunchilik tashabbusi huquqiga ega emas?",
+      "options": [
+        "O‘zbekiston Respublikasi Prezidenti",
+        "Konstitutsiyaviy sud va Oliy sud",
+        "Bosh prokuror",
+        "Viloyat va tuman hokimlari"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Qonun Qonunchilik palatasi tomonidan qabul qilinib, Senatga yuborilgach, Senat uni necha kun ichida ko‘rib chiqadi?",
+      "options": [
+        "O‘ttiz kun ichida",
+        "O‘n besh kun ichida",
+        "Oltmish kun ichida",
+        "To‘qson kun ichida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Senat tomonidan rad etilgan qonunni Qonunchilik palatasi qayta ko‘rib chiqib, qanday ovoz bilan ma’qullasa, qonun Oliy Majlis tomonidan qabul qilingan hisoblanadi?",
+      "options": [
+        "Deputatlar umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchilik ovozi bilan",
+        "Majlisda hozir bo‘lgan deputatlarning oddiy ko‘pchilik ovozi bilan",
+        "Deputatlar umumiy sonining yarmidan ko‘p ovozi bilan",
+        "Deputatlar umumiy sonining kamida to‘rtdan uch qismi ovozi bilan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Prezidenti Oliy Majlis tomonidan yuborilgan qonunni necha kun ichida imzolaydi va e’lon qiladi?",
+      "options": [
+        "O‘n kun ichida",
+        "Oltmish kun ichida",
+        "Yigirma kun ichida",
+        "Yuz kun ichida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Oliy Majlisning Qonunchilik palatasi yoki Senati o‘zini o‘zi tarqatib yuborish to‘g‘risida qanday ovoz bilan qaror qabul qilishi mumkin?",
+      "options": [
+        "Tegishli palata a’zolari umumiy sonining yarmidan ko‘p ovozi bilan",
+        "Tegishli palata majlisida ishtirok etayotganlarning ko‘pchilik ovozi bilan",
+        "Tegishli palata deputatlari yoki senatorlari umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchilik ovozi bilan",
+        "Prezidentning roziligi va oddiy ko‘pchilik ovozi bilan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Prezidenti lavozimiga saylanish uchun nomzodga qo‘yiladigan konstitutsiyaviy talablar qaysilar?",
+      "options": [
+        "30 yoshdan kichik bo‘lmagan, kamida 5 yil O‘zbekistonda muqim yashagan fuqaro",
+        "35 yoshdan kichik bo‘lmagan, oliy yuridik ma’lumotli, kamida 5 yil yashagan fuqaro",
+        "40 yoshdan kichik bo‘lmagan, kamida 15 yil O‘zbekistonda muqim yashagan fuqaro",
+        "35 yoshdan kichik bo‘lmagan, davlat tilini yaxshi biladigan, bevosita saylovgacha kamida 10 yil O‘zbekiston hududida muqim yashayotgan fuqaro"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "2023-yilgi yangi tahrirdagi Konstitutsiyaga muvofiq O‘zbekiston Respublikasi Prezidenti necha yil muddatga saylanadi?",
+      "options": [
+        "7 yil muddatga",
+        "5 yil muddatga",
+        "6 yil muddatga",
+        "4 yil muddatga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Ayni bir shaxs surunkasiga necha muddatdan ortiq O‘zbekiston Respublikasining Prezidenti bo‘lishi mumkin emas?",
+      "options": [
+        "Bir muddatdan ortiq",
+        "Ikki muddatdan ortiq",
+        "Uch muddatdan ortiq",
+        "To‘rt muddatdan ortiq"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining Prezidenti o‘z lavozimiga kirishish chog‘ida qayerda qasamyod qiladi?",
+      "options": [
+        "Konstitutsiyaviy sud majlisida",
+        "Vazirlar Mahkamasi yig‘ilishida",
+        "Oliy Majlis yig‘ilishida",
+        "Markaziy saylov komissiyasi majlisida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Prezident o‘z vakolatlarini amalga oshirayotgan davrda qaysi harakatlarni bajarishi taqiqlanadi?",
+      "options": [
+        "Xalqaro shartnomalarni imzolashi",
+        "Oliy Majlisga murojaat qilishi",
+        "Qurolli Kuchlarga boshchilik qilishi",
+        "Boshqa haq to‘lanadigan lavozimni egallashi, vakillik organi deputati bo‘lishi va tadbirkorlik bilan shug‘ullanishi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Prezidenti qaysi organlarning kelishilgan holda faoliyat yuritishini hamda hamkorligini ta’minlaydi?",
+      "options": [
+        "Davlat hokimiyati organlarining",
+        "Faqat tijorat banklari va korxonalarning",
+        "Faqat siyosiy partiyalarning",
+        "Xususiy tadbirkorlik subyektlarining"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining Prezidenti davlatning qaysi qadriyatlariga rioya etilishining kafilidir?",
+      "options": [
+        "Faqat soliq va bojxona qoidalarining",
+        "Fuqarolarning huquqlari va erkinliklariga, Konstitutsiya va qonunlarga rioya etilishining, suverenitet, xavfsizlik va hududiy yaxlitlikning",
+        "Faqat nodavlat tashkilotlar ustavlarining",
+        "Faqat mahalliy Kengashlar reglamentlarining"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Respublika vazirliklari va boshqa ijro etuvchi hokimiyat organlarini tuzish hamda tugatish vakolati kimga tegishli va bu farmonlar qayerga kiritiladi?",
+      "options": [
+        "Bosh vazirga; Qonunchilik palatasiga tasdiqlash uchun kiritiladi",
+        "Vazirlar Mahkamasiga; Oliy sudga kiritiladi",
+        "Prezidentga; bu masalalarga doir farmonlarni Senat tasdig‘iga kiritadi",
+        "Senat Raisiga; Markaziy saylov komissiyasiga kiritiladi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Qurolli Kuchlarining Oliy Bosh qo‘mondoni kim?",
+      "options": [
+        "Mudofaa vaziri",
+        "Bosh vazir",
+        "Oliy Majlis Senati Raisi",
+        "O‘zbekiston Respublikasining Prezidenti"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Prezident favqulodda holat joriy etgan taqdirda, qabul qilingan qarorni necha kun ichida Oliy Majlis palatalarining tasdig‘iga kiritadi?",
+      "options": [
+        "Uch sutka ichida",
+        "O‘n kun ichida",
+        "Bir oy ichida",
+        "Yetmish ikki soatdan keyin, bir hafta ichida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining fuqaroligiga va siyosiy boshpana berishga oid masalalarni kim hal etadi?",
+      "options": [
+        "Ichki ishlar vazirligi",
+        "O‘zbekiston Respublikasining Prezidenti",
+        "Oliy Majlis Qonunchilik palatasi",
+        "Oliy sud Plenumi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Sudlar tomonidan hukm qilingan shaxslarni afv etish vakolati kimga tegishli?",
+      "options": [
+        "Oliy sud Raisiga",
+        "Bosh prokurorga",
+        "O‘zbekiston Respublikasining Prezidentiga",
+        "Adliya vaziriga"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Prezidenti qanday turdagi hujjatlarni chiqaradi?",
+      "options": [
+        "Qonunlar va kodekslarni",
+        "Yo‘riqnomalar va nizomlarni",
+        "Ajrimlar va hukmlarni",
+        "Farmonlar, qarorlar va farmoyishlarni"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining Prezidenti o‘z vazifalarini bajara olmay qolgan taqdirda (masalan, sog‘lig‘i holatiga ko‘ra), uning vazifa va vakolatlari vaqtincha kimning zimmasiga yuklatiladi?",
+      "options": [
+        "Oliy Majlis Senati Raisining zimmasiga",
+        "O‘zbekiston Respublikasi Bosh vazirining zimmasiga",
+        "Qonunchilik palatasi Spikerining zimmasiga",
+        "Konstitutsiyaviy sud Raisining zimmasiga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Prezident vakolatlari vaqtincha Senat Raisiga yuklatilgan holda, necha oy muddatda O‘zbekiston Respublikasi Prezidenti saylovi o‘tkazilishi shart?",
+      "options": [
+        "Ikki oy muddatda",
+        "Uch oy muddatda",
+        "Olti oy muddatda",
+        "Bir oy muddatda"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Qonunchilik palatasi va Senat faoliyatida ularning normal faoliyatiga tahdid soluvchi hal qilib bo‘lmaydigan ixtiloflar yuzaga kelganda Prezident ularni kim bilan maslahatlashib tarqatib yuborishi mumkin?",
+      "options": [
+        "Vazirlar Mahkamasi bilan maslahatlashib",
+        "Bosh prokuror bilan maslahatlashib",
+        "Konstitutsiyaviy sud bilan maslahatlashib",
+        "Markaziy saylov komissiyasi bilan maslahatlashib"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining amaldagi Prezidenti shaxsining daxlsizligi qanday tartibda himoya qilinadi?",
+      "options": [
+        "Faqat ma’muriy reglament bilan",
+        "Senatning yillik qarori bilan",
+        "Vazirlar Mahkamasi nizomi bilan",
+        "Prezidentning shaxsi daxlsizdir va qonun bilan muhofaza etiladi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Prezident Oliy Majlis palatalari tomonidan qayta ko‘rib chiqilib, ikkala palata a’zolarining kamida uchdan ikki qismi ovozi bilan avvalgi tahrirda tasdiqlangan qonunni qancha muddatda imzolashi shart?",
+      "options": [
+        "O‘n to‘rt kun ichida",
+        "Oltmish kun ichida",
+        "O‘ttiz kun ichida",
+        "Besh kun ichida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Vazirlar Mahkamasi davlat hokimiyatining qaysi tarmog‘ini amalga oshiradi?",
+      "options": [
+        "Qonun chiqaruvchi hokimiyatni",
+        "Ijro etuvchi hokimiyatni",
+        "Sud hokimiyatini",
+        "Prokuror nazoratini"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Vazirlar Mahkamasi tarkibiga kimlar kiradi?",
+      "options": [
+        "Bosh vazir, viloyat hokimlari va Senat qo‘mita raislari",
+        "Bosh vazir, Bosh prokuror va Markaziy bank raisi",
+        "Bosh vazir, uning o‘rinbosarlari va vazirlar, shuningdek lavozimi bo‘yicha Qoraqalpog‘iston Respublikasi hukumatining boshlig‘i",
+        "Bosh vazir va Qonunchilik palatasi fraksiya rahbarlari"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "2023-yilgi Konstitutsiyaning 118-moddasiga ko‘ra, Prezident Bosh vazir nomzodini Qonunchilik palatasiga kiritishidan oldin kimlar bilan maslahatlashuvlar o‘tkazadi?",
+      "options": [
+        "Faqat Senat a’zolari bilan",
+        "Faqat viloyat hokimlari bilan",
+        "Konstitutsiyaviy sud sudyalari bilan",
+        "Barcha siyosiy partiyalar fraksiyalari bilan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Qonunchilik palatasi Bosh vazir lavozimiga taqdim etilgan nomzodni necha kun ichida ko‘rib chiqadi?",
+      "options": [
+        "O‘n kun ichida",
+        "O‘ttiz kun ichida",
+        "Oltmish kun ichida",
+        "Uch kun ichida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Bosh vazir lavozimiga taqdim etilgan nomzod Qonunchilik palatasi tomonidan necha marta rad etilgan taqdirda Prezident Bosh vazirni tayinlaydi va Qonunchilik palatasini tarqatib yuborishga haqli?",
+      "options": [
+        "Ikki marta rad etilganda",
+        "Uch marta rad etilganda",
+        "Bir marta rad etilganda",
+        "To‘rt marta rad etilganda"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Bosh vazir nomzodi Qonunchilik palatasida ma’qullanishi uchun deputatlarning qancha ovozi talab etiladi?",
+      "options": [
+        "Majlisda hozir bo‘lgan deputatlarning uchdan bir qismi ovozi",
+        "Deputatlar umumiy sonining uchdan ikki qismi ovozi",
+        "Deputatlar umumiy sonining yarmidan ko‘p ovozi",
+        "Senat va Qonunchilik palatasi a’zolarining qo‘shma ovozi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Vazirlar Mahkamasi o‘z vakolatlarini kimning oldida zimmasidan soqit qiladi?",
+      "options": [
+        "Yangi saylangan Prezident oldida",
+        "Yangi tayinlangan Konstitutsiyaviy sud oldida",
+        "Oliy Majlis Senati oldida",
+        "Yangi saylangan Oliy Majlis Qonunchilik palatasi oldida"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Vazirlar Mahkamasi o‘z faoliyati uchun kimlarning oldida javobgardir?",
+      "options": [
+        "Oliy Majlis va O‘zbekiston Respublikasi Prezidenti oldida",
+        "Faqat Prezident oldida",
+        "Faqat Oliy Majlis Senati oldida",
+        "Oliy sud va Bosh prokuror oldida"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Vazirlar Mahkamasi qanday normativ va boshqaruv hujjatlarini chiqaradi?",
+      "options": [
+        "Farmonlar va qonunlar",
+        "Qarorlar va farmoyishlar",
+        "Kodekslar va ajrimlar",
+        "Dekretlar va buyruqlar"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "2023-yilgi Konstitutsiyaning 115-moddasiga ko‘ra, quyidagilardan qaysi biri Vazirlar Mahkamasining vakolatlari qatoriga kiritilgan?",
+      "options": [
+        "Qonunlarga rasmiy konstitutsiyaviy sharh berish",
+        "Sudyalarni intizomiy javobgarlikka tortish",
+        "Kambag‘allikni qisqartirish, oziq-ovqat xavfsizligini ta’minlash, iqlim o‘zgarishi hamda epidemiyalarga qarshi kurashish choralarini ko‘rish",
+        "Siyosiy boshpana berish masalasini hal etish"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Vazirlar Mahkamasi a’zoligiga (vazirliklarga) nomzodlarni kim taqdim etadi va kim tayinlaydi?",
+      "options": [
+        "Senat Raisi taqdim etadi, Qonunchilik palatasi tayinlaydi",
+        "Siyosiy partiyalar taqdim etadi, Bosh vazir tayinlaydi",
+        "Prezident taqdim etadi, Senat tayinlaydi",
+        "Bosh vazirning taqdimiga binoan Qonunchilik palatasi ma’qullaganidan keyin Prezident tayinlaydi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Vazirlar Mahkamasi o‘z faoliyatini ijro etuvchi hokimiyat faoliyatining kim tomonidan belgilanadigan asosiy yo‘nalishlari doirasida amalga oshiradi?",
+      "options": [
+        "O‘zbekiston Respublikasi Prezidenti tomonidan",
+        "Oliy Majlis Senati tomonidan",
+        "Oliy sud tomonidan",
+        "Markaziy saylov komissiyasi tomonidan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Viloyatlar, tumanlar va shaharlarda (tuman bo‘ysunishidagi shaharlardan tashqari) davlat hokimiyatining vakillik organlari qaysilar?",
+      "options": [
+        "Viloyat, tuman va shahar hokimliklari",
+        "Xalq deputatlari Kengashlari",
+        "Mahalla fuqarolar yig‘inlari",
+        "Hududiy ijroiya qo‘mitalari"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "2023-yilgi Konstitutsiyaning 120-moddasiga muvofiq mahalliy davlat hokimiyati tizimida qanday muhim ajratish amalga oshirildi?",
+      "options": [
+        "Xalq deputatlari Kengashlari tugatildi",
+        "Hokimlar faqat umumxalq saylovi orqali saylanadigan bo‘ldi",
+        "Viloyat, tuman yoki shahar hokimi lavozimini egallab turgan shaxs bir vaqtda xalq deputatlari Kengashining raisi lavozimini egallay olmaydi",
+        "Kengash deputatlari hokimlik apparatiga bo‘ysundirildi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Xalq deputatlari Kengashining raisi kimlar orasidan va qancha muddatga saylanadi?",
+      "options": [
+        "Hokim o‘rinbosarlari orasidan 3 yil muddatga",
+        "Tashqi nomzodlar orasidan 7 yil muddatga",
+        "Senat a’zolari orasidan 4 yil muddatga",
+        "Tegishli Kengash deputatlari orasidan 5 yil muddatga"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Viloyat, tuman va shahar hokimlarining vakolat muddati necha yil va ayni bir shaxs surunkasiga necha muddatdan ortiq hokim etib tayinlanishi mumkin emas?",
+      "options": [
+        "5 yil muddat; surunkasiga ikki muddatdan ortiq tayinlanishi mumkin emas",
+        "7 yil muddat; muddatlar soni cheklanmagan",
+        "5 yil muddat; surunkasiga uch muddatdan ortiq tayinlanishi mumkin emas",
+        "4 yil muddat; faqat bir muddatga tayinlanadi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Xalq deputatlari Kengashi raisi lavozimiga nisbatan konstitutsiyaviy muddat cheklovi qanday?",
+      "options": [
+        "Muddatlar soni cheklanmagan",
+        "Ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir viloyat, tuman, shahar xalq deputatlari Kengashining raisi etib saylanishi mumkin emas",
+        "Surunkasiga uch muddatgacha saylanishi mumkin",
+        "Faqat bir muddatga saylanadi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Viloyatlar va Toshkent shahar hokimlarini kim tayinlaydi va lavozimidan ozod qiladi?",
+      "options": [
+        "Bosh vazir yakka tartibda",
+        "Oliy Majlis Senati",
+        "O‘zbekiston Respublikasi Prezidenti tegishli xalq deputatlari Kengashlarining tasdig‘i bilan",
+        "Tegishli tuman hokimlari yig‘ilishi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Tuman va shahar hokimlarini tayinlash hamda ozod qilish tartibi qanday?",
+      "options": [
+        "Bosh vazir tomonidan to‘g‘ridan-to‘g‘ri",
+        "Adliya vaziri tomonidan Kengash roziligisiz",
+        "Qonunchilik palatasi Spikeri tomonidan",
+        "Tegishli viloyat hokimi tomonidan tegishli xalq deputatlari Kengashining tasdig‘i bilan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Tegishli mahalliy budjetlarni ko‘rib chiqish va qabul qilish, ularning ijrosi ustidan nazoratni amalga oshirish qaysi organning vakolatiga kiradi?",
+      "options": [
+        "Xalq deputatlari Kengashlarining",
+        "Faqat tuman moliya bo‘limlarining",
+        "Mahalla fuqarolar yig‘inlarining",
+        "Viloyat prokuraturalarining"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Fuqarolarning o‘zini o‘zi boshqarish organlari (shaharcha, qishloq, ovul va mahalla fuqarolar yig‘inlari) davlat hokimiyati tizimida qanday o‘rin tutadi?",
+      "options": [
+        "Mahalliy ijro hokimiyatining quyi bo‘g‘ini hisoblanadi",
+        "Davlat hokimiyati organlari tizimiga kirmaydi va mahalliy ahamiyatga molik masalalarni mustaqil hal etishga haqlidir",
+        "Xalq deputatlari Kengashlarining ijroiya bo‘linmasi hisoblanadi",
+        "Vazirlar Mahkamasining hududiy boshqarmasi hisoblanadi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Fuqarolarning o‘zini o‘zi boshqarish organlarini saylash tartibi, faoliyatini tashkil etish va vakolatlari nima bilan belgilanadi?",
+      "options": [
+        "Viloyat hokimining qarori bilan",
+        "Mahalliy Kengashning reglamentlari bilan",
+        "Qonun bilan",
+        "Markaziy saylov komissiyasining yo‘riqnomasi bilan"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi fuqarolari necha yoshdan boshlab davlat hokimiyati vakillik organlariga saylash huquqiga ega?",
+      "options": [
+        "16 yoshdan",
+        "21 yoshdan",
+        "25 yoshdan",
+        "18 yoshdan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasida saylovlar qanday prinsiplar asosida o‘tkaziladi?",
+      "options": [
+        "Umumiy, teng va to‘g‘ridan-to‘g‘ri saylov huquqi asosida yashirin ovoz berish yo‘li bilan",
+        "Kvalifikatsion senzlarga asoslangan ochiq ovoz berish yo‘li bilan",
+        "Ko‘p bosqichli bilvosita ovoz berish yo‘li bilan",
+        "Mulkiy va ta’lim senziga asoslangan ovoz berish yo‘li bilan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "2023-yilgi Konstitutsiyaning 128-moddasiga ko‘ra, qaysi shaxslargina saylovda ishtirok etish huquqidan faqat qonunga muvofiq hamda sudning qarori asosida mahrum etilishi mumkin?",
+      "options": [
+        "Barcha ma’muriy jazo olgan fuqarolar",
+        "Sud tomonidan muomalaga layoqatsiz deb topilgan fuqarolar hamda og‘ir va o‘ta og‘ir jinoyatlar sodir etganlik uchun sud hukmiga ko‘ra ozodlikdan mahrum etish joylarida saqlanayotgan shaxslar",
+        "Xorijda vaqtincha yashab turgan barcha fuqarolar",
+        "Har qanday jinoyat uchun shartli hukm qilingan shaxslar"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Prezident, Qonunchilik palatasi, Qoraqalpog‘iston Jo‘qorg‘i Kengesi va mahalliy vakillik organlariga saylovlar qachon o‘tkaziladi?",
+      "options": [
+        "Dekabr oyining birinchi yakshanbasida",
+        "Sentyabr oyining oxirgi yakshanbasida",
+        "Oktabr oyining uchinchi o‘n kunligining birinchi yakshanbasida",
+        "Mart oyining uchinchi yakshanbasida"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Markaziy saylov komissiyasining a’zolari kimning tavsiyasi bo‘yicha va kim tomonidan saylanadi?",
+      "options": [
+        "Vazirlar Mahkamasi tavsiyasi bo‘yicha Prezident tomonidan",
+        "Oliy sud tavsiyasi bo‘yicha Senat tomonidan",
+        "Siyosiy partiyalar tavsiyasi bo‘yicha Qonunchilik palatasi tomonidan",
+        "Qoraqalpog‘iston Jo‘qorg‘i Kengesi, viloyatlar va Toshkent shahar xalq deputatlari Kengashlarining tavsiyasi bo‘yicha Qonunchilik palatasi va Senat tomonidan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Markaziy saylov komissiyasi raisining vakolat muddati va qayta saylanish cheklovi qanday?",
+      "options": [
+        "Prezident taqdimiga binoan komissiya a’zolari orasidan 5 yil muddatga saylanadi; surunkasiga ikki muddatdan ortiq saylanishi mumkin emas",
+        "Senat tomonidan 7 yil muddatga tayinlanadi; cheklov yo‘q",
+        "Komissiya tomonidan 3 yil muddatga saylanadi; faqat bir muddatga",
+        "Qonunchilik palatasi tomonidan 10 yil muddatga tayinlanadi"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Markaziy saylov komissiyasi o‘z faoliyatini qanday asosda amalga oshiradi?",
+      "options": [
+        "Faqat saylov yillarida vaqtinchalik asosda",
+        "Doimiy asosda, mustaqil ravishda hamda faqat Konstitutsiya va qonunlarga bo‘ysungan holda",
+        "Adliya vazirligi tarkibidagi bo‘linma sifatida",
+        "Vazirlar Mahkamasi huzuridagi idora sifatida"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasida sud hokimiyatining mustaqilligi nimani anglatadi?",
+      "options": [
+        "Sudlar faqat mahalliy Kengashlarga hisobdorligini",
+        "Sudlar faqat Bosh prokurorga bo‘ysunishini",
+        "Sud hokimiyati qonun chiqaruvchi va ijro etuvchi hokimiyatlardan, siyosiy partiyalardan, fuqarolik jamiyatining boshqa institutlaridan mustaqil holda ish yuritishini",
+        "Sudlar Vazirlar Mahkamasi bilan kelishib qaror chiqarishini"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasida favqulodda sudlar tuzishga yo‘l qo‘yiladimi?",
+      "options": [
+        "Ha, Vazirlar Mahkamasi qarori bilan tuziladi",
+        "Ha, viloyat hokimlari qarori bilan tuziladi",
+        "Ha, Bosh prokuror buyrug‘i bilan tuziladi",
+        "Yo‘q, favqulodda sudlar tuzishga yo‘l qo‘yilmaydi"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Konstitutsiyaviy sudi sudyalari necha yil muddatga va qanday tartibda saylanadi?",
+      "options": [
+        "Qayta saylanish huquqisiz 10 yil muddatga, Prezident taqdimiga binoan Senat tomonidan",
+        "5 yil muddatga Qonunchilik palatasi tomonidan",
+        "7 yil muddatga umrbod uzaytirish huquqi bilan Prezident tomonidan",
+        "10 yil muddatga Vazirlar Mahkamasi tomonidan"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Konstitutsiyaviy sudining asosiy vakolatiga nima kiradi?",
+      "options": [
+        "Jinoyat ishlari bo‘yicha kassatsiya shikoyatlarini ko‘rish",
+        "Qonunlar va boshqa normativ-huquqiy hujjatlarning Konstitutsiyaga muvofiqligini aniqlash hamda Konstitutsiya va qonun normalariga sharh berish",
+        "Ma’muriy huquqbuzarliklar bo‘yicha jarima tayinlash",
+        "Tijorat nizolarini hal etish"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Konstitutsiyaviy sudning qarorlari qanday yuridik kuchga ega?",
+      "options": [
+        "Tavsiyaviy xarakterga ega",
+        "Oliy sud Plenumida bekor qilinishi mumkin",
+        "Qat’iy va ustidan shikoyat qilinmaydi",
+        "Faqat Senat tasdig‘idan so‘ng kuchga kiradi"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi Oliy sudi qaysi sud ishlarini yuritish sohasida sud hokimiyatining oliy organi hisoblanadi?",
+      "options": [
+        "Faqat jinoyat ishlari bo‘yicha",
+        "Faqat konstitutsiyaviy shikoyatlar bo‘yicha",
+        "Faqat harbiy va ma’muriy ishlar bo‘yicha",
+        "Fuqarolik, jinoiy, iqtisodiy va ma’muriy sud ishlarini yuritish sohasida"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Oliy sud raisi va uning o‘rinbosarlari kim tomonidan va necha yil muddatga saylanadi?",
+      "options": [
+        "Prezident taqdimiga binoan Senat tomonidan 5 yil muddatga (surunkasiga ikki muddatdan ortiq emas)",
+        "Qonunchilik palatasi tomonidan 7 yil muddatga",
+        "Sudyalar oliy kengashi tomonidan 10 yil muddatga",
+        "Prezident tomonidan yakka tartibda 5 yil muddatga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "Sudyalar oliy kengashi qanday organ hisoblanadi?",
+      "options": [
+        "Adliya vazirligi huzuridagi maslahat kengashi",
+        "Sudyalar hamjamiyatining mustaqil organi bo‘lib, sudyalar korpusining shakllantirilishini va sud hokimiyati mustaqilligiga rioya etilishini ta’minlaydi",
+        "Vazirlar Mahkamasi huzuridagi nazorat komissiyasi",
+        "Bosh prokuratura qoshidagi malaka hay’ati"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Sudyalar odil sudlovni amalga oshirishda kimga bo‘ysunadilar?",
+      "options": [
+        "Oliy sud raisiga va adliya organlariga",
+        "Mahalliy hokimlarga va Kengashlarga",
+        "Faqat O‘zbekiston Respublikasi Konstitutsiyasi va qonunga",
+        "Prokuratura organlariga"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Konstitutsiyaning 140-moddasiga muvofiq sudlarning faoliyatini moliyalashtirish qayerdan amalga oshiriladi?",
+      "options": [
+        "Mahalliy hokimliklarning qo‘shimcha jamg‘armalaridan",
+        "Sud jarimalari va homiylik mablag‘laridan",
+        "Tijorat banklari kreditlaridan",
+        "Faqat O‘zbekiston Respublikasining Davlat budjetidan"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "Jismoniy va yuridik shaxslarga malakali yuridik yordam ko‘rsatish uchun faoliyat yuritadigan institut Konstitutsiyada qanday nomlanadi va qaysi prinsiplarga asoslanadi?",
+      "options": [
+        "Advokatura; qonuniylik, mustaqillik va o‘zini o‘zi boshqarish prinsiplariga",
+        "Notariat; markazlashtirish va bo‘ysunish prinsiplariga",
+        "Adliya; ma’muriy buyruqbozlik prinsiplariga",
+        "Prokuratura; yagona bo‘ysunish prinsipiga"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasi hududida qonunlarning aniq va bir xilda bajarilishi ustidan nazoratni kim amalga oshiradi?",
+      "options": [
+        "Oliy sud va quyi sudlar",
+        "O‘zbekiston Respublikasining Bosh prokurori va unga bo‘ysunuvchi prokurorlar",
+        "Adliya vazirligi va mahalliy Kengashlar",
+        "Vazirlar Mahkamasi va Hisob palatasi"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining Bosh prokurori necha yil muddatga va qanday tartibda lavozimga tayinlanadi?",
+      "options": [
+        "7 yil muddatga Qonunchilik palatasi roziligi bilan",
+        "10 yil muddatga qayta tayinlanish huquqisiz",
+        "Senat ma’qullaganidan keyin Prezident tomonidan 5 yil muddatga (surunkasiga ikki muddatdan ortiq emas)",
+        "Vazirlar Mahkamasi tomonidan 5 yil muddatga"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining bank tizimi nimalardan iborat va Markaziy bankning asosiy maqomi qanday?",
+      "options": [
+        "Faqat xususiy banklardan; Moliya vazirligiga bo‘ysunadi",
+        "Davlat g‘aznachiligidan; Bosh vazirga bo‘ysunadi",
+        "Xalqaro banklar filiallaridan; Senatga bo‘ysunadi",
+        "Markaziy bankdan va tijorat banklaridan; Markaziy bank o‘z vazifalarini bajarishda mustaqildir"
+      ],
+      "answer": "D"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining Qurolli Kuchlari qanday maqsadda tuziladi?",
+      "options": [
+        "O‘zbekiston Respublikasining davlat suverenitetini va hududiy yaxlitligini, aholining tinch hayoti va xavfsizligini himoya qilish uchun",
+        "Xalqaro iqtisodiy shartnomalar ijrosini ta’minlash uchun",
+        "Faqat ichki soliq intizomini nazorat qilish uchun",
+        "Boshqa davlatlarning ichki siyosatiga ta’sir ko‘rsatish uchun"
+      ],
+      "answer": "A"
+    },
+    {
+      "q": "O‘zbekiston Respublikasining Konstitutsiyasiga o‘zgartish va qo‘shimchalar kiritish qaysi tartibda amalga oshiriladi?",
+      "options": [
+        "Vazirlar Mahkamasi qarori yoki Prezident farmoni bilan",
+        "Qonunchilik palatasi deputatlari va Senat a’zolari umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchiligi qabul qilgan konstitutsiyaviy qonun yoki referendum bilan",
+        "Faqat Oliy sud Plenumining qarori bilan",
+        "Parlament a’zolarining oddiy ko‘pchilik ovozi bilan"
+      ],
+      "answer": "B"
+    },
+    {
+      "q": "Konstitutsiyaning 154-moddasiga muvofiq Konstitutsiyaning qaysi qoidalari qayta ko‘rib chiqilishi mumkin emas?",
+      "options": [
+        "Soliq va budjet siyosatiga oid barcha moddalar",
+        "Vazirlar Mahkamasi tarkibiga oid moddalar",
+        "Konstitutsiyaning 1-moddasi va 154-modda ikkinchi qismidagi qoidalar",
+        "Mahalliy Kengashlar vakolat muddatiga oid moddalar"
+      ],
+      "answer": "C"
+    },
+    {
+      "q": "Agar Oliy Majlis Konstitutsiyani o‘zgartirish to‘g‘risidagi taklifni rad etsa, ushbu taklif qancha muddat o‘tgandan keyingina qayta kiritilishi mumkin?",
+      "options": [
+        "Olti oy o‘tgandan keyin",
+        "Uch oy o‘tgandan keyin",
+        "Ikki yil o‘tgandan keyin",
+        "Bir yil o‘tgandan keyingina"
+      ],
+      "answer": "D"
+    }
+  ]
+}
