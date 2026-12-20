@@ -2,6 +2,9 @@
 
 :root,
 [data-theme="dark"] {
+  --font-jakarta: 'Plus Jakarta Sans';
+  --font-inter: 'Inter';
+  --font-fira: 'Fira Code';
   --bg-canvas: #070A12;
   --bg-card: #0E1424;
   --bg-card-elevated: #131B2E;

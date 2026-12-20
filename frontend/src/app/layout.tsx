@@ -1,27 +1,8 @@
 import type { Metadata } from 'next';
-import { Fira_Code, Inter, Plus_Jakarta_Sans } from 'next/font/google';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import { AnimatedBackground } from '@/components/portfolio/AnimatedBackground';
 import { MouseSpotlight } from '@/components/portfolio/MouseSpotlight';
 import './globals.css';
-
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  weight: ['500', '600', '700', '800'],
-  variable: '--font-jakarta',
-});
-
-const inter = Inter({
-  subsets: ['latin', 'cyrillic'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-inter',
-});
-
-const fira = Fira_Code({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
-  variable: '--font-fira',
-});
 
 export const metadata: Metadata = {
   title: "No'monjon Alisherov — Web Developer",
@@ -37,12 +18,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="uz"
-      data-theme="dark"
-      suppressHydrationWarning
-      className={`${jakarta.variable} ${inter.variable} ${fira.variable}`}
-    >
+    <html lang="uz" data-theme="dark" suppressHydrationWarning>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body className="antialiased min-h-screen">
         <ThemeProvider>
           <AnimatedBackground />
