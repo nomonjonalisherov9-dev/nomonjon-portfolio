@@ -103,10 +103,10 @@
 - [ ] Mobile / Tablet / Desktop responsive tekshiruv
 
 ### Bosqich 7 — Deploy
-- [ ] PostgreSQL (Neon / Supabase) sozlash va migratsiya + seed
+- [x] PostgreSQL (Supabase `nomonjon-portfolio` / `pshnkacbbwnylidnvmfl`) sozlandi, migratsiya + seed bajarildi
 - [ ] Backend (NestJS) deploy (Render / Railway) + env o'zgaruvchilari
-- [ ] Frontend (Next.js) deploy (Vercel) + env o'zgaruvchilari + CORS ulash
-- [ ] Production yakuniy tekshiruv
+- [x] Frontend (Next.js) deploy (Vercel) — https://nomonjon-portfolio-cyki.vercel.app/
+- [ ] Production yakuniy tekshiruv (Backend Render URL ni Vercel `NEXT_PUBLIC_API_URL` ga ulash)
 
 ---
 

@@ -7,7 +7,7 @@ export class PrismaService
   implements OnModuleInit, OnModuleDestroy
 {
   async onModuleInit() {
-    await this.$connect();
+    // Lazy connect on first query (faster & resilient in serverless environments)
   }
 
   async onModuleDestroy() {
