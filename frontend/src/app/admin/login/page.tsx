@@ -21,6 +21,7 @@ export default function AdminLoginPage() {
         method: 'POST',
         body: JSON.stringify({ password }),
       });
+      setPassword('');
       router.replace('/admin');
       router.refresh();
     } catch (err) {
@@ -59,9 +60,10 @@ export default function AdminLoginPage() {
               />
               <input
                 type={showPass ? 'text' : 'password'}
+                name="admin_secret_key"
                 required
                 autoFocus
-                autoComplete="current-password"
+                autoComplete="new-password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••••••"

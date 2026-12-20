@@ -74,6 +74,15 @@ body {
   overflow-x: hidden;
 }
 
+/* Keep Dark/Light theme styling even if browser autofills an input */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px var(--bg-card-elevated) inset !important;
+  -webkit-text-fill-color: var(--text-primary) !important;
+  caret-color: var(--text-primary);
+}
+
 /* Hide native OS cursor on desktop so only our custom animated cursor is visible */
 @media (pointer: fine) {
   html,

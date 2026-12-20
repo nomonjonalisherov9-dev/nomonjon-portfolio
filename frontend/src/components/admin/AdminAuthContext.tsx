@@ -56,7 +56,7 @@ export function AdminAuthProvider({ children }: { children: React.ReactNode }) {
       // ignore
     }
     setUser(null);
-    router.replace('/admin/login');
+    router.replace('/uz');
   };
 
   return (
