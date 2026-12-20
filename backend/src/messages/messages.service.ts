@@ -28,8 +28,8 @@ export class MessagesService {
       },
     });
 
-    // Asinxron tarzda (asosiy javobni sekinlashtirmasdan) Telegram hook'ni chaqirish
-    void this.notificationService.notifyNewMessage(created);
+    // Vercel Serverless'da konteyner yopilib qolmasligi uchun await bilan kutamiz (~300ms)
+    await this.notificationService.notifyNewMessage(created);
 
     return {
       id: created.id,
